@@ -15,7 +15,7 @@ python -B tools/bootstrap_environment.py
 
 The bootstrap requires the historical distributions and audited base interpreter. Those sources are accessed only during setup. At runtime, NumPy, PyArrow, and Matplotlib load from `.venv`, as checked by a test. This local bootstrap is not claimed to be a cross-platform installer.
 
-[Offline environment content and hash inventory](offline_environment.json). Historical dependencies remain unchanged for reproducing earlier recipes.
+Offline environment content and hash inventory (authorized workspace: `docs/reproducibility/offline_environment.json`). Historical dependencies remain unchanged for reproducing earlier recipes.
 
 ## Standard installation when distributions are available
 
@@ -37,7 +37,7 @@ the relevant lock for narrower tasks. Use Python 3.10 for the pinned setup.
 | Package and contracts | With installed dependencies, run `python -B -m ip8 --help` or the synthetic [model example](../architecture/models.md). Many unit tests are synthetic. The full suite also reads representative historical and recovered sources. |
 | Native reconstruction | Needs the authorized originals, metadata and release layout specified by `configs/studies/`. See [recovery and resume](../usage.md#recovery-and-resume) and `recover --help`. Full conversion is I/O intensive and needs a new output directory and disk space for the development result. |
 | Feature extraction | Needs the recovered study, verified experimental linkage and admitted sources for the selected feature. Check the [release index](../analysis/README.md) for metric-specific gates. For example, `rebecca-rq3-prepare` uses recovered learning and verified JRD data, while the Rebecca event extension also needs the historical export. |
-| Association or prediction | For example, `ismini-rq3-phase3 --config configs/studies/ismini_rq3_phase3.json` consumes frozen learning and AOI tables. `rebecca-rq3-phase4` uses the prepared JRD table, temporal/fixation extension features and their admission record. These examples fit models on existing tables without native conversion. For Stage B dependencies see its pinned config and [release](../analysis/gaze_metrics_stage_b.md). |
+| Association or prediction | For example, `ismini-rq3-phase3 --config configs/studies/ismini_rq3_phase3.json` consumes frozen learning and AOI tables. `rebecca-rq3-phase4` uses the prepared JRD table, temporal/fixation extension features and their admission record. These examples fit models on existing tables without native conversion. For Stage B dependencies see its pinned config and [measurement results](../evidence/measurements.md). |
 | Figures and verification | `visualize --study all --from-run runs/repository_v1/quality` renders descriptive quality outputs from the named historical quality run without fitting. The legacy temporal-figure completion command is append-only in its source run and refuses an already completed figure set. It is unsuitable for routine replay against the sealed production directory. |
 
 Use an explicit fresh `--output runs/<name>` for analytical and rendering

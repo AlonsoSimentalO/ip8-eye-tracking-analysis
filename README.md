@@ -8,11 +8,15 @@ feature extraction and analytical infrastructure.
 
 | Study | Recovered archive | Current analytical scope |
 | --- | --- | --- |
-| Ismini Lokka | 264 recordings, 249 marked valid, 114,752,185 samples total | RQ1–RQ3, Mixed AOI dwell, Realistic transfer sensitivity, pupil and local turn-recall analyses. [Study evidence](Ismini/reports/README.md) |
-| Rebecca Meier | 59 recordings, 7,058,052 samples | JRD and scene recognition, age adjustment, pupil, centroid amplitude and exploratory K. [Study evidence](Rebecca/reports/README.md) |
-| Tobias Cervenka | 48 recordings, 4,711,223 samples | Gaze, experimental and response linkage, and quality assessment. VS performance modeling depends on verified scoring evidence; PS is auxiliary. [Study evidence](Tobias/reports/README.md) |
+| Ismini Lokka | 264 recordings, 249 marked valid, 114,752,185 samples total | RQ1–RQ3, Mixed AOI dwell, Realistic transfer sensitivity, pupil and local turn-recall analyses. [Study evidence](docs/evidence/ismini.md) |
+| Rebecca Meier | 59 recordings, 7,058,052 samples | JRD and scene recognition, age adjustment, pupil, centroid amplitude and exploratory K. [Study evidence](docs/evidence/rebecca.md) |
+| Tobias Cervenka | 48 recordings, 4,711,223 samples | Gaze, experimental and response linkage, and quality assessment. VS performance modeling depends on verified scoring evidence; PS is auxiliary. [Study evidence](docs/evidence/tobias.md) |
 
 ## Start here
+
+Read the [datasets and access guide](docs/data/README.md) for the core
+schemas, release inventory and workspace layout. The sample-level
+and behavioral releases require separately authorized access.
 
 From the IP8 directory in the authorized workspace:
 
@@ -35,7 +39,7 @@ and [CLI usage](docs/usage.md).
   and study-specific differences.
 - [Model integration](docs/architecture/models.md) shows how to work from
   verified analytical tables using the shared grouped evaluation code.
-- [Project progress log](docs/progress/README.md) preserves the scientific
+- [Project history](docs/evidence/history.md) summarizes the scientific
   chronology. [Repository audit](docs/audits/2026-11-29/README.md) records
   consolidation, verification and open dependencies.
 
@@ -45,7 +49,8 @@ and [CLI usage](docs/usage.md).
 scientific configurations and `runs/` stores new, separately versioned
 executions. The study directories retain original data, verified releases,
 historical scripts and interpretation reports at their established paths.
-Many linked files require a separate authorized copy of the research workspace.
+The linked evidence is included in a clone. Data-dependent commands
+require a separate authorized copy of the research workspace.
 
 [Git inclusion policy](docs/reproducibility/git.md) explains the local
 allowlist and the storage boundary for restricted data.

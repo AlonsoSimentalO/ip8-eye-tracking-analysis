@@ -30,7 +30,6 @@ Native clock cadence is approximately 300 Hz in Ismini and 60 Hz in the
 Rebecca and Tobias recovered recordings. No blanket resampling establishes
 metric or scientific comparability.
 
-[Quality policy](ismini_rq1_phase4.md) · [Rebecca quality audit](rebecca_rq3_quality_decision.md) ·
-[Spatial resolution checks](ismini_rq1_phase3.md) · [Temporal implementation](ismini_rq1_phase5_temporal.md) ·
-[Fixation validation](ismini_rq1_phase5_v3.md) · [AOI method](ismini_aoi_phase4.md) ·
-[Stage A measurement contracts](gaze_metrics_stage_a.md).
+[Measurement checks](../evidence/measurements.md) ·
+[Ismini coverage and AOI analyses](../evidence/ismini.md) ·
+[Rebecca eligibility and outcomes](../evidence/rebecca.md).

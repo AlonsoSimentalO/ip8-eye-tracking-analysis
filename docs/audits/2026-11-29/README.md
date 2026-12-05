@@ -2,7 +2,7 @@
 
 ## Audit and scope
 
-This consolidation extends the [initial inventory](../2026-11-26/README.md).
+This consolidation extends the initial inventory (authorized workspace: `docs/audits/2026-11-26/README.md`).
 The existing package, study adapters and protected run store already
 establish the main pipeline boundaries. The current surface contains 47 CLI
 subcommands and 34 study/analysis configurations. The active analysis now

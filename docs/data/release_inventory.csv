@@ -1,0 +1,4 @@
+study,core_release,recordings,main_valid_recordings,separate_invalid_recordings,total_native_samples,approximate_native_hz
+Ismini,Ismini/derived/tgd_core/v0.1,264,249,15,114752185,300
+Rebecca,Rebecca/derived/tgd_core/v1,59,59,0,7058052,60
+Tobias,Tobias/derived/tgd_core/v1,48,48,0,4711223,60
