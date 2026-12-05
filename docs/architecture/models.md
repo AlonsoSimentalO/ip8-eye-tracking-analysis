@@ -30,6 +30,21 @@ Reference implementations are [Ismini recall](../../code/ip8/analysis/rq3_phase4
 [Stage B with fold-local K transforms](../../code/ip8/analysis/gaze_metrics_stage_b.py).
 The studies' native reconstruction is outside these model interfaces.
 
+## Verified replay starting points
+
+After pulling the dataset files through Git LFS and installing
+[the statistics environment](../reproducibility/README.md), run these
+commands from the repository root. Each writes to a fresh directory.
+
+```powershell
+python -B -m ip8 ismini-rq3-phase4 --output runs/replay_ismini_prediction
+python -B -m ip8 rebecca-rq3-phase4 --output runs/replay_rebecca_prediction
+```
+
+The [data guide](../data/README.md) names the linked learning and route
+feature tables. The [validation report](../evidence/validation.md) records
+the comparison against the frozen prediction summaries.
+
 ## Minimal working example
 
 Run this in the statistics environment. It uses synthetic repeated episodes

@@ -13,5 +13,15 @@ storage. A clone supports review of the scientific evidence and code,
 and synthetic examples with the dependencies installed. Full replay
 requires the [authorized data handover](../data/README.md).
 
+## Replay from checkout artifacts
+
+The Ismini immediate-recall and Rebecca JRD participant-held-out
+benchmarks were replayed in an isolated directory using the pinned
+configuration, release manifests and hydrated analytical inputs from Git.
+The prediction summaries reproduced the frozen results for 164 Ismini
+rows and eight Rebecca rows within numerical tolerance. This check used
+the existing Windows Python environment. Full reconstruction and a fresh
+dependency installation on another machine remain separate checks.
+
 [Consolidation record](../audits/2026-11-29/verification.md) ·
 [Reproduction levels](../reproducibility/README.md#reproduction-levels).

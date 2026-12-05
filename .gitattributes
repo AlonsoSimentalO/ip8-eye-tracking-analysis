@@ -12,3 +12,11 @@
 *.zip filter=lfs diff=lfs merge=lfs -text
 *.gz filter=lfs diff=lfs merge=lfs -text
 *.asf filter=lfs diff=lfs merge=lfs -text
+
+# Preserve native and sealed release bytes across Windows and Unix checkouts.
+/Ismini/** -text
+/Rebecca/** -text
+/Tobias/** -text
+/runs/** -text
+/ResourcesFrom13Nov/** -text
+/data_delivery/** -text

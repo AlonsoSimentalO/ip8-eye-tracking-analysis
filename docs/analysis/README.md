@@ -13,5 +13,5 @@ and inputs for authorized reproduction.
 | Pupil and event metrics | [Admission and results](../evidence/measurements.md), including verified scope by study and association and prediction. | [Validation](../../configs/studies/gaze_metrics_stage_a.json), [analysis](../../configs/studies/gaze_metrics_stage_b.json), [stimulus-locked analysis](../../configs/studies/gaze_followup.json). |
 | Tobias | [Recovery, quality and outcome readiness](../evidence/tobias.md). | [Study configuration](../../configs/studies/tobias.json). |
 
-[Metric definitions](metrics.md) · [Models and evaluation](../architecture/models.md) ·
+[Metric definitions](metrics.md) · [EDA figures](../evidence/eda.md) · [Models and evaluation](../architecture/models.md) ·
 [Project history](../evidence/history.md) · [Verification scope](../evidence/validation.md).

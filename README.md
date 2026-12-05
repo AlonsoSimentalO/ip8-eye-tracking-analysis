@@ -35,6 +35,8 @@ and [CLI usage](docs/usage.md).
   feature, model and reporting stages.
 - [Scientific release index](docs/analysis/README.md) maps each result to its
   authoritative release, configuration and evidence.
+- [EDA figures](docs/evidence/eda.md) covers tracking quality, native clocks,
+  gaze distributions and task coverage for the three studies.
 - [Metric reference](docs/analysis/metrics.md) lists definitions, assumptions
   and study-specific differences.
 - [Model integration](docs/architecture/models.md) shows how to work from
