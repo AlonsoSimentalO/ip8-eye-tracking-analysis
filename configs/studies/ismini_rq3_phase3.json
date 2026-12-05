@@ -1,0 +1,12 @@
+{
+  "prepared": "runs/2026-11-22_ismini_rq3_phases1_2_v2",
+  "minimum_people": 20,
+  "minimum_ceiling_class": 8,
+  "feature_steps": {
+    "rms_spatial_dispersion": 0.05,
+    "normalized_grid_entropy": 0.10,
+    "temporal_rms_change": 0.02,
+    "mean_fixation_duration_ms": 25.0
+  },
+  "aoi_step": 0.10
+}

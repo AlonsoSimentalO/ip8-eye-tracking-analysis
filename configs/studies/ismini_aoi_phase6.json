@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-21",
+  "phase4": "runs/2026-11-21_ismini_aoi_phase4_v1",
+  "scores": "runs/2026-11-20_ismini_rq2_performance_v1",
+  "coverage": 0.5,
+  "minimum_visible_seconds": 1,
+  "minimum_observed_seconds": 1,
+  "minimum_per_age": 8,
+  "minimum_nonboundary_variation": 5,
+  "sensitivity_coverage": 0.8,
+  "stability_pp": 5,
+  "groups": {
+    "P1M": {
+      "B_union": ["B1","B2","B3","B4","B5","B6","B7"],
+      "Build_union": ["Build1","Build2","Build3","Build4"]
+    }
+  },
+  "group_evidence": "P1M atlas shows textured facades for sampled B frames and untextured facades for sampled Build frames. Unions are exploratory source label families, not exhaustive scene categories. T semantics open. No P2M equivalence assumed.",
+  "models": "Per stimulus/object fractional logit with HC3. RQ1 age, MRT and VSM, adjusted for local quality and presentation order. Separate RQ2 age comparisons at jointly supported MRT/VSM and at shared exact recall values. No subject appears twice in a model.",
+  "multiplicity": "BH and BY across stimuli and AOIs separately by predefined contrast, separating source label unions from individual objects. Strict tests are the primary family. Flexible and perturbations are sensitivity.",
+  "support": "At least eight people per age for a fitted model, at least five nonmodal dwell values and three distinct dwell values. RQ2 restricts to shared ability neighborhoods or exact recall scores, with at least three individuals per age locally. Thresholds are operational, not validated reliability guarantees."
+}

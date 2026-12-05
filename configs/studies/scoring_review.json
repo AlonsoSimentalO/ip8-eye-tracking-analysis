@@ -1,0 +1,34 @@
+{
+  "version": "scoring-methodology-review-v1",
+  "date": "2026-11-11",
+  "integration_run": "runs/2026-11-11_survey-integrate_v3",
+  "keywords": {
+    "measurement": "scor|punkt|bewert|berechn|accuracy|genauigkeit|efficiency|effizienz|reaction time|antwortzeit",
+    "response_handling": "missing|omit|incomplete|exclude|exclu|timeout|chance|outlier|ausreiss|ausreiß|median|penalt",
+    "instruments": "MRT|VSM|SBSOD|PT/SOT|FRS|confidence|sicherheit|difficulty|strategy|strateg|präferenz|preference|MMSE",
+    "keys_and_methods": "correct answer|solution|answer key|lösung|levenshtein|calibration|forgetting|normali|reverse"
+  },
+  "studies": {
+    "ismini": {
+      "directory": "Ismini",
+      "thesis": "Research&Management/Sources/lokka2020_PhD.pdf",
+      "reviewed_pdf_pages": "35-52,59,91-98,110-118,128-132,139-155",
+      "main_text_printed_offset": 12,
+      "additional_inputs": ["Ismini/reports/experimental_reconstruction/README.md", "Ismini/reports/experimental_reconstruction/metadata_evidence.json", "Ismini/reports/experimental_reconstruction/thesis_evidence.json"]
+    },
+    "tobias": {
+      "directory": "Tobias",
+      "thesis": "Research&Management/Sources/cervenka2016.pdf",
+      "reviewed_pdf_pages": "29-59,83-86,88-92,94-96,99-106,109-112",
+      "main_text_printed_offset": 12,
+      "additional_inputs": ["Tobias/reports/phase_a/protocol_notes.md", "Tobias/reports/phase_e/README.md", "Tobias/reports/phase_e_linkage/README.md"]
+    },
+    "rebecca": {
+      "directory": "Rebecca",
+      "thesis": "Research&Management/Sources/meier2018.pdf",
+      "reviewed_pdf_pages": "31-51,53-65,105-107,112-117,120-123",
+      "main_text_printed_offset": 12,
+      "additional_inputs": ["Rebecca/DATA_DICTIONARY.md", "Rebecca/reports/phase_e/README.md", "Rebecca/reports/phase_f/README.md", "Rebecca/reports/open_issues.csv", "Rebecca/MySQL workbench data/final_tests_with_V5.sql", "Rebecca/MySQL workbench data/Dump20170929-endofexperiment.sql", "Rebecca/scripts/reconstruct.py", "Rebecca/derived/experimental_structure/v1/participants.csv", "Rebecca/derived/experimental_structure/v1/sbsod_items.csv", "Rebecca/derived/experimental_structure/v1/vsm_responses.csv"]
+    }
+  }
+}

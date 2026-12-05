@@ -1,0 +1,18 @@
+{
+  "study": "ismini",
+  "source_directory": "ResourcesFrom13Nov",
+  "archive": "DocumentsForHandover-20261113T143439Z-1-001.zip",
+  "inspection_run": "runs/2026-11-14_resources_from_13nov_review_v1",
+  "destination": "Ismini/survey_data/raw/handover_2026-11-13",
+  "archive_root": "DocumentsForHandover/",
+  "retain_archive_prefixes": ["Data/", "StandardizedTests/", "Examples/"],
+  "retain_archive_files": ["READ_ME.docx"],
+  "loose_files": {
+    "MRT Scoring Key.doc": "StandardizedTests/MRT Scoring Key.doc",
+    "MRT-english.doc": "StandardizedTests/MRT-english.doc",
+    "Eye-movement Analysis Leticia Handover.docx": "References/Eye-movement Analysis Leticia Handover.docx",
+    "ET4S.pptx": "References/ET4S.pptx",
+    "lokka_coltekin_eucas2019_abstract.pdf": "References/lokka_coltekin_eucas2019_abstract.pdf",
+    "sena-y-ismini-main-findings-visuospatial.pptx": "References/sena-y-ismini-main-findings-visuospatial.pptx"
+  }
+}

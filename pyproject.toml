@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=65.5", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ip8-research"
+version = "0.1.0"
+description = "Versioned eye-tracking recovery, validation and study adapters for IP8"
+requires-python = ">=3.10,<3.11"
+dependencies = ["numpy==2.2.6", "pyarrow==22.0.0"]
+
+[project.optional-dependencies]
+visualization = ["matplotlib==3.10.8", "graphviz==0.21", "pypdf==6.10.2"]
+statistics = ["statsmodels==0.14.6", "scipy==1.15.3", "pandas==2.3.3", "patsy==1.0.2"]
+events = ["remodnav==1.1.2"]
+
+[project.scripts]
+ip8 = "ip8.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["ip8*"]
+
+[tool.setuptools.package-data]
+"ip8.visualization" = ["*.mjs"]

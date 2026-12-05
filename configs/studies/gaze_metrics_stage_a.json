@@ -1,0 +1,29 @@
+{
+  "ismini_prepared": "runs/2026-11-22_ismini_rq3_phases1_2_v2",
+  "ismini_native_registry": "runs/2026-11-16_ismini_rq1_phase5_v1",
+  "ismini_event_reference": "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2",
+  "ismini_imagery": "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery",
+  "rebecca_age": "runs/2026-11-28_rebecca_rq3_age_v1",
+  "rebecca_recognition": "runs/2026-11-28_rebecca_rq3_recognition_v2",
+  "rebecca_structure": "Rebecca/derived/experimental_structure/v1",
+  "rebecca_quality": "Rebecca/derived/quality_eda/v1",
+  "policies": {
+    "Strict": {"max_validity": 0, "overall": 0.8, "each_bin": 0.5},
+    "Flexible": {"max_validity": 1, "overall": 0.5, "each_bin": 0.3}
+  },
+  "temporal_bins": 10,
+  "pair_coverage": {"minimum_episode_pairs": 20, "minimum_per_temporal_bin": 5, "minimum_fixation_support": 0.8},
+  "export_direction_gate": {"median_error_deg": 0.1, "p95_error_deg": 0.5, "relative_mae_improvement": 0.5},
+  "native_transfer_gate": {"minimum_pair_recall": 0.8, "minimum_pair_precision": 0.8, "median_error_deg": 0.2, "p95_error_deg": 1.0},
+  "rebecca_centroid_gate": {"minimum_stable_episode_fraction": 0.9, "max_episode_median_difference_deg": 0.25, "max_episode_relative_difference": 0.2},
+  "rebecca_k_shape_gate": {"minimum_stable_bin_fraction": 0.9, "max_bin_mean_difference_z": 0.25},
+  "ismini_dynamic_followup": {
+    "stage_a_reference": "runs/2026-11-28_gaze_stage_a_ismini_events_v2",
+    "candidate": "REMoDNaV_dynamic",
+    "baseline": "IVT_default_conservative",
+    "minimum_reference_bin_coverage": 0.8,
+    "minimum_stable_comparable_bin_fraction": 0.9,
+    "max_bin_mean_difference_z": 0.25
+  },
+  "scope": "Pupil and event measurement, linkage, quality and preparation only. No behavioral, age or rendering association models and no prediction. Metrics with failed validation are retained as diagnostic outputs."
+}

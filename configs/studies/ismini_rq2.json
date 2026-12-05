@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-20",
+  "plan": "docs/analysis/ismini_rq2_feasibility_and_reuse.md",
+  "sources": {
+    "global": "runs/2026-11-16_ismini_rq1_phase5_v1",
+    "temporal": "runs/2026-11-18_ismini_rq1_phase5_temporal_v2",
+    "fixation": "runs/2026-11-19_ismini_rq1_phase5_v3_models"
+  },
+  "source_protocols": {"global": "protocol.json", "temporal": "applied_protocol.json", "fixation": "applied_protocol.json"},
+  "features": {"global": ["rms_spatial_dispersion", "normalized_grid_entropy"], "temporal": ["temporal_rms_change"], "fixation": ["mean_fixation_duration_ms"]},
+  "participants": "runs/2026-11-15_ismini_rq1_phase4_v2/Strict/participants_all.parquet",
+  "versions": ["Strict", "Flexible"],
+  "support_radii_points": [1, 2, 4],
+  "primary_support_radius_points": 2,
+  "minimum_local_people_per_age": 3,
+  "support_rule": "Unique people with both MRT40 and VSM24 within +/-radius of a profile, AND profile inside the two age-specific convex hulls. Three neighbors per age is only a minimal-redundancy display screen, not a validated power/reliability threshold. Primary radius2 uses native integer score units; radius1/4 are explicitly exploratory support sensitivities, never grounds to choose favorable gaze results.",
+  "support_timing": "Radius1/2/4 support was explored from scores/eligibility only before new contrast calculations; these are analyst operational choices, not preregistration or externally validated comparability thresholds.",
+  "anchor_rule": "For each feature family, select a medoid among Strict-supported observed score pairs using distances standardized by the frozen full81 score SDs; tie-break MRT then VSM. Flexible uses that same Strict anchor. Each focal-score curve holds the other score at the anchor and reports only grid values with local support; gaps stay gaps.",
+  "recover_models": ["M4_age_MRT", "M5_age_VSM"],
+  "reuse_age_coefficients": ["M3_quality", "S_common_M3", "S_no_realistic_M3"],
+  "reproduction_tolerance": 0.00001,
+  "scope": "Ability-conditioned RQ2 A-D. Reproduce original M4/M5 only to export missing full covariance, with exact frozen memberships/responses/scaling and coefficient/SE regression checks. No new model specification, restricted fit, raw gaze extraction, matching, score bins, route-performance analysis or equivalence test without an independently justified margin."
+}

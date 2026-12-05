@@ -1,0 +1,11 @@
+{
+  "structure": "Rebecca/derived/experimental_structure/v1",
+  "quality": "Rebecca/derived/quality_eda/v1",
+  "age_release": "runs/2026-11-28_rebecca_rq3_age_v1",
+  "primary": "Recognition accuracy on all scheduled trials, with timeouts scored incorrect",
+  "secondary": ["Original-scene hit rate", "Foil correct-rejection rate", "Reaction time on answered originals"],
+  "sensitivities": ["Flexible feature coverage", "Strict accuracy among answered trials", "Strict reaction time among hits"],
+  "maximum_answered_rt_ms": 15000,
+  "continuous_age": "Reuse the sealed age encoding and report matched models with and without age. Check one squared age term for Strict overall accuracy only.",
+  "diagnostics": "For Strict overall accuracy, use exact participant deletion and an exploratory within/between-participant decomposition for all four features."
+}

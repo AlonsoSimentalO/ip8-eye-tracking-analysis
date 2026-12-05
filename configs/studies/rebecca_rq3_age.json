@@ -1,0 +1,14 @@
+{
+  "prepared": "runs/2026-11-22_rebecca_rq3_phases1_2_v1",
+  "validated": "runs/2026-11-22_rebecca_rq3_phase35_validation_v1",
+  "previous_models": "runs/2026-11-22_rebecca_rq3_phase35_models_v1",
+  "age_center_years": 25,
+  "age_step_years": 5,
+  "feature_eligibility": {
+    "rms_spatial_dispersion": "eligible",
+    "normalized_grid_entropy": "eligible",
+    "temporal_rms_change": "temporal_eligible",
+    "mean_fixation_duration_ms": "fixation_eligible"
+  },
+  "contract": "Use continuous age on identical matched rows. Strict is primary, Flexible is a quality sensitivity, and the original Strict recognition restriction is retained for JRD only. The quadratic age term is a fixed exploratory check. Use the same linear age encoding for future scene recognition."
+}

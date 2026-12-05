@@ -1,0 +1,4 @@
+# Audited CPython 3.10.9 / Windows x64 numerical baseline; exact versions.
+# Local offline distribution content is fingerprinted separately.
+numpy==2.2.6
+pyarrow==22.0.0

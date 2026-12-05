@@ -1,0 +1,7 @@
+{
+  "dot": "dot",
+  "quarto_root": null,
+  "browser": null,
+  "ffprobe": "ffprobe",
+  "note": "Use native Graphviz on PATH, or supply Quarto and an optional local browser for fallback rendering. Runtime numerical workflows do not require these tools."
+}

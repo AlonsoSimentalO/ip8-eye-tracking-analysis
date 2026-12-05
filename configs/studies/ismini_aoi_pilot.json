@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-20",
+  "scope": "Phases 1-3 only, plus cross-rendering transfer feasibility before Phase4. No full-cohort extraction or association models.",
+  "windows_seconds": [[10,30],[45,65]],
+  "reference": "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references",
+  "imagery": "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery",
+  "extra_people": ["C0016","C0064"],
+  "definitions": {"P1M":"Ismini/data/P1M_All_AOIs_3Part1_DE.txt","P2M":"Ismini/data/P2M_All_AOIs.txt"},
+  "policies": {"Strict":0,"Flexible":1},
+  "temporal_offsets_ms": [-100,-41.708,0,41.708,100],
+  "spatial_offsets_px": [[0,0],[-10,0],[10,0],[0,-10],[0,10]],
+  "residence_ms": [0,60,100,150],
+  "primary_residence_ms": 100,
+  "reference_activation_target": 0.99,
+  "reference_positive_F1_target": 0.95,
+  "reference_specificity_target": 0.95,
+  "dwell_fraction_absolute_sensitivity_flag": 0.05,
+  "transition_relative_sensitivity_flag": 0.20,
+  "video_analysis_fps": 4,
+  "transfer_train_seconds": [5,15,25,35,45,55,65,75,85],
+  "transfer_holdout_seconds": [10,20,30,40,50,60,70,80],
+  "decisions": [
+    "Windows and engineering screens fixed before new comparisons; not selected for gaze/score associations. Thresholds are operational pilot screens, not externally validated measurement reliability or cognitive equivalence margins.",
+    "Linear vertex interpolation from adjacent vendor manual; activation is previous-keyframe step; final geometry/state held to actual movie end. Final hold is a declared assumption tested separately, not inferred from missing keyframes.",
+    "Nominal source movie time = exact recording-relative clock minus verified interval onset plus stored movie_start_us; no optimized gaze-driven time shift or endpoint duration rescaling.",
+    "Validate historical hits using exported fixation coordinates and labels. Native sample containment defines a different endpoint; no event detector or saccade amplitude.",
+    "All samples retained with support/overlap/missing flags. Strict/Flexible affect valid coordinates and measured summaries, not source retention. Existing whole-episode eligibility recorded, not used to remove pilot cases.",
+    "No semantic synonym mapping or relevant-landmark grouping from initials. Use original object IDs. Source chapter4 link unavailable, so navigation-role ontology remains provisional.",
+    "Transitions require adjacent observed mutually exclusive states and minimum residence on both sides. Missing/overlap/time gaps/window boundaries break sequences; short runs are not deleted then bridged.",
+    "Cross-rendering mappings fitted only to video structure, never gaze or outcomes. Identity, constant temporal shift and robust affine temporal candidates are compared on held-out movie times. Wrong-route controls test specificity. Skyline-based spatial translations are diagnostics, not a validated global homography or object tracker.",
+    "No transfer admitted solely from global image similarity, duration ratios or same route names. Object boundaries, temporal ambiguity, viewpoint/parallax and rendering-dependent semantics remain explicit. No annotations for A/R are published as valid without a transfer gate."
+  ]
+}

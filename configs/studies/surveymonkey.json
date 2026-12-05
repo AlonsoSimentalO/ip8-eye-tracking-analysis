@@ -1,0 +1,38 @@
+{
+  "version": "surveymonkey-integration-v1",
+  "archive": "SurveyMonkey_Fernando_January2021.zip",
+  "raw_release": "archive_2021_v1",
+  "date_policy": "Preserve source strings; US month/day/year or ISO parsing; timezone unknown. Calendar-date differences are diagnostics, never selection rules.",
+  "selection_policy": "Retain every submission; do not select a preferred response or merge cross-project people.",
+  "studies": {
+    "ismini": {
+      "directory": "Ismini",
+      "archive_prefixes": ["SurveyMonkey/ismini-lokka/"],
+      "identity": "reports/experimental_reconstruction/recording_linkage.csv",
+      "task_context": "reports/experimental_reconstruction/questionnaire_page_spans.csv",
+      "expected_primary_people": 81,
+      "published_age_ranges": {"Y": [20, 30], "O": [65, 75]},
+      "notes": ["Y/O operationally interpreted as younger/older; cross-registration human identity remains inferred.", "MRT is timed: incomplete forms and omitted final items are not automatically invalid.", "VSM EN fraction-of-errors versus DE full-error penalty wording is unresolved.", "The archived delayed form has 24 intersection items; do not silently substitute the publication's 42-item description.", "Map-sketch and MMSE individual scores are not established by this integration."]
+    },
+    "tobias": {
+      "directory": "Tobias",
+      "archive_prefixes": ["SurveyMonkey/2_not-filed/TC_"],
+      "identity": "derived/experimental_structure/v1/participant_coverage.csv",
+      "recordings": "derived/experimental_structure/v1/recording_coverage.csv",
+      "task_context": "derived/experimental_structure/v1/webpage_visits.csv",
+      "expected_primary_people": 33,
+      "notes": ["VS01-VS33 are the provisional primary cohort; PS project and PS-prefixed registrations inside VS remain separate auxiliary contexts.", "Survey timestamps are not verified question-level reaction times.", "PT/SOT scores and a primary-VS VSM export have not been identified; TC_VSM_PS is auxiliary."]
+    },
+    "rebecca": {
+      "directory": "Rebecca",
+      "archive_prefixes": ["SurveyMonkey/rebecca-meier/", "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/"],
+      "identity": "derived/experimental_structure/v1/participants.csv",
+      "recordings": "derived/experimental_structure/v1/recording_coverage.csv",
+      "legacy_vsm": "derived/experimental_structure/v1/vsm_responses.csv",
+      "legacy_archive": "SurveyMonkey data Visuospatial Memory Test/VSMT_Data_All_170929-endofexperiment.zip",
+      "legacy_member": "CSV/Navigation Study 2017 Visuospatial Memory Test.csv",
+      "expected_primary_people": 60,
+      "notes": ["Identical legacy VSM responses are referenced, not copied into a second normalized answer table.", "Recognition/JRD data remain in the existing behavioral release and are not duplicated.", "VSM answer key remains unverified; A/B height semantics and sequence-scoring limitations are unchanged.", "Rebecca VSM uses two-minute instructions versus Ismini's four minutes; shared imagery does not establish equivalent measurement."]
+    }
+  }
+}

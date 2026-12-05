@@ -1,0 +1,6 @@
+{
+  "recall": "runs/2026-11-20_ismini_rq2_performance_v1",
+  "temporal": "runs/2026-11-18_ismini_rq1_phase5_temporal_v2",
+  "fixation": "runs/2026-11-19_ismini_rq1_phase5_v3_models",
+  "aoi": "runs/2026-11-21_ismini_aoi_phase6_v1"
+}

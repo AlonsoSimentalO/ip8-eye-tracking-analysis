@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-16",
+  "phase4": "runs/2026-11-15_ismini_rq1_phase4_v2",
+  "versions": ["Strict", "Flexible"],
+  "features": ["rms_spatial_dispersion", "normalized_grid_entropy"],
+  "models": ["M1_design", "M2_abilities", "M3_quality", "M4_age_MRT", "M5_age_VSM", "M6_age_rendering", "S_common_M3", "S_no_realistic_M3"],
+  "primary_model": "M3_quality",
+  "estimation": "REML participant random intercept; outcome multiplied by 100 internally, all estimates returned in original units",
+  "optimizers": ["lbfgs", "bfgs", "powell"],
+  "maximum_iterations": 1500,
+  "boundary_icc": 0.000001,
+  "ci_level": 0.95,
+  "quality_reference_percent": 90,
+  "quality_unit_percentage_points": 10,
+  "decisions": [
+    "Episode is the observational unit; participant intercept accounts for repeated routes/styles/parts. No sample-level modeling.",
+    "M1 includes age group, rendering, route and part. M2 adds MRT and VSM. M3 adds between-participant mean support and within-participant support deviation, each per 10 percentage points.",
+    "M4 and M5 add one age-by-ability interaction at a time to M3. M6 is an explicitly added exploratory age-by-rendering diagnostic, motivated by selective Younger-Realistic support; not a replacement primary model.",
+    "MRT/VSM use full registered 81-person means and sample SDs, fixed across versions and sensitivity subsets. No median splits, score repair, imputation or participant selection.",
+    "Quality means are computed on each declared analysis subset; between/within support is descriptive adjustment, not correction for selection, calibration or missing gaze.",
+    "All model families attempted for both features and both policies. Full-rank finite designs required. No significance-driven selection, automatic interaction removal or random-slope search.",
+    "A failed, non-positive-definite or boundary random-intercept fit is explicitly flagged; same-design participant-cluster-robust OLS is the declared fallback, with G-1 t intervals and finite-sample covariance correction. This is also always shown for primary M3.",
+    "Mixed-model intervals are asymptotic normal 95% intervals, not Satterthwaite/Kenward-Roger or multiplicity-adjusted intervals. No confirmatory significance claims or REML likelihood comparisons across fixed effects.",
+    "S_common_M3 uses the identical Strict-eligible episode IDs under each processing mask. S_no_realistic_M3 explicitly omits only Realistic for sensitivity, retaining the full registry elsewhere.",
+    "Primary-model participant-deletion influence holds full-fit variance components fixed; it is conditional GLS influence, not a refitted-variance jackknife or exclusion rule.",
+    "No new gaze features, feature extraction, raw-sample reading, prediction training, causal claims or Phase 6 execution."
+  ],
+  "method_sources": [
+    "https://www.statsmodels.org/v0.14.6/generated/statsmodels.regression.mixed_linear_model.MixedLM.fit.html",
+    "https://www.statsmodels.org/v0.14.6/generated/statsmodels.regression.linear_model.RegressionResults.get_robustcov_results.html"
+  ]
+}

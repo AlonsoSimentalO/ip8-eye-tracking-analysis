@@ -1,0 +1,14 @@
+{
+  "study": "ismini", "directory": "Ismini", "adapter": "ismini",
+  "core": "derived/tgd_core/v0.1", "version": "3.4.6",
+  "native_projects": {"IS": "data/ismini_original_data"},
+  "intervals": "derived/tgd_core/v0.1/media_intervals.parquet",
+  "quality_reference": "reports/quality_eda/recording_quality.csv",
+  "quality_policy": "ismini-step12-v1", "gap_markers_us": [5000,10000,100000,1000000],
+  "expected_recordings": 264, "expected_valid_recordings": 249,
+  "expected_samples": 114752185,
+  "references": ["data/IsminiLokkaExperiment1_03-Part1-DE_P1M.avi.xlsx", "data/IsminiLokkaExperiment1_03-Part2-DE_P2M.avi.xlsx"],
+  "identity_policy": "Native IDs exact; study-person mappings inferred from source codes; preserve status",
+  "design": "Part1 / Part2 / 1W; age cohorts; route and representation conditions",
+  "raw_condition_status": "Preserve original condition/stimulus assignments and ambiguous intervals"
+}

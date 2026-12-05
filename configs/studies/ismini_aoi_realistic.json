@@ -1,0 +1,19 @@
+{
+  "prepared": "runs/2026-11-22_ismini_rq3_phases1_2_v2",
+  "native_episode_registry": "runs/2026-11-16_ismini_rq1_phase5_v1",
+  "mixed_reference": "runs/2026-11-21_ismini_aoi_phase4_v1",
+  "prior_associations": "runs/2026-11-22_ismini_rq3_phase3_v1",
+  "pilot_config": "configs/studies/ismini_aoi_pilot.json",
+  "geometry_visual_review": "runs/2026-11-28_meeting_feasibility_v1",
+  "spatial_shifts_px": [10, 30],
+  "temporal_shifts_us": [41708, 100000],
+  "boundary_scales": [0.9, 1.1],
+  "min_visible_seconds": 1.0,
+  "min_observed_seconds": 1.0,
+  "min_local_coverage": 0.5,
+  "higher_coverage_sensitivity": 0.8,
+  "minimum_people": 20,
+  "dwell_step": 0.1,
+  "age": "Carry the original Younger/Older indicator. Chronological age is unavailable in Ismini.",
+  "geometry": "Use the original Mixed polygon coordinates at the same nominal movie time. R-only perturbations are independent engineering probes. All current AOIs and measurement statuses remain in the ledger."
+}

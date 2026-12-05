@@ -1,0 +1,14 @@
+{
+  "study": "tobias", "directory": "Tobias", "adapter": "tobias",
+  "core": "derived/tgd_core/v1", "version": "3.4.6",
+  "native_projects": {"PS": "original_data/TobiasCervenka_PS", "VS": "original_data/TobiasCervenka_VS"},
+  "intervals": "derived/experimental_structure/v1/activity_intervals.parquet",
+  "quality_reference": "derived/quality_eda/v1/recording_quality.csv",
+  "quality_policy": "tobias-phase-f-v1", "gap_markers_us": [25000,50000,1000000],
+  "expected_recordings": 48, "expected_valid_recordings": 48,
+  "expected_samples": 4711223,
+  "references": ["TobiasCervenka_PS_Data_Export.tsv", "TobiasCervenka_VS_Data_Export.tsv"],
+  "identity_policy": "Project-qualified native IDs; candidate codes and attempts preserved; PS/VS physical identity not merged",
+  "design": "PS and VS; observed visualization/questionnaire intervals; four within-recording conditions",
+  "raw_condition_status": "PS inclusion undecided; no automatic exclusions"
+}

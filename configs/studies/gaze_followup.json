@@ -1,0 +1,23 @@
+{
+  "stage_b": "runs/2026-11-28_gaze_stage_b_v4",
+  "stage_a": "runs/2026-11-28_gaze_stage_a_pupil_v1",
+  "mixed_aoi": "runs/2026-11-21_ismini_aoi_phase4_v1",
+  "realistic_aoi": "runs/2026-11-28_ismini_aoi_realistic_v2",
+  "aoi_phase6": "runs/2026-11-21_ismini_aoi_phase6_v1",
+  "prepared": "runs/2026-11-22_ismini_rq3_phases1_2_v2",
+  "rebecca_recognition": "runs/2026-11-28_rebecca_rq3_recognition_v2",
+  "rebecca_prepared": "runs/2026-11-22_rebecca_rq3_phases1_2_v1",
+  "survey": "runs/2026-11-11_survey-integrate_v3",
+  "media_config": "configs/studies/ismini_aoi_pilot.json",
+  "targets": ["B1", "B3", "B6", "B7"],
+  "facade_comparison": {"P1M": "B6", "P2M": "B1"},
+  "pupil": {"step_ms": 20, "minimum_window_support": 0.8, "maximum_control_delay_ms": 1800, "brightness_caliper": 0.12, "position_caliper": 0.20},
+  "turns": {
+    "before_seconds": 1.25, "after_seconds": 0.15, "clock_shift_seconds": 0.25,
+    "later_approach_seconds": 2.0,
+    "direction_from_movie_only": {
+      "P1M": ["right", "left", "right", "left", "right", "straight", "left"],
+      "P2M": ["straight", "right", "right", "left", "right", "left", "left"]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "study": "rebecca", "directory": "Rebecca", "adapter": "rebecca",
+  "core": "derived/tgd_core/v1", "version": "3.4.8",
+  "native_projects": {"RE": "original_data"},
+  "intervals": "derived/experimental_structure/v1/activity_intervals.parquet",
+  "quality_reference": "derived/quality_eda/v1/recording_quality.csv",
+  "quality_policy": "rebecca-phase-f-v1", "gap_markers_us": [25000,50000,1000000],
+  "expected_recordings": 59, "expected_valid_recordings": 59,
+  "expected_samples": 7058052,
+  "references": ["Meier_R_2017_Experiment_Data_Export.tsv"],
+  "identity_policy": "Exact EVE/native source-code links; retain registrations and questionnaire versions; no biological identity claim",
+  "design": "A/B between people; four within-person blocks; route numbers distinct from block numbers",
+  "raw_condition_status": "Height-code semantics provisional; sequence/VSM scoring unresolved; one study code has no gaze"
+}

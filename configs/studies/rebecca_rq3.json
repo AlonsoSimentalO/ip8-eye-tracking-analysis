@@ -1,0 +1,9 @@
+{
+  "gap_limit_us": 25000,
+  "grid_size": 4,
+  "temporal_bins": 10,
+  "policies": {
+    "Strict": {"max_validity": 0, "overall": 0.8, "each_bin": 0.5},
+    "Flexible": {"max_validity": 1, "overall": 0.5, "each_bin": 0.3}
+  }
+}
