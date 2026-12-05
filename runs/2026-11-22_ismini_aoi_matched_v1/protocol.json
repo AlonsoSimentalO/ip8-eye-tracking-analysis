@@ -1,0 +1,12 @@
+{
+  "primary_tolerance": 2,
+  "sensitivity_tolerances": [
+    1,
+    3
+  ],
+  "matching": "Maximize unique pairs then minimize total standardized Euclidean distance. Sort by alias before assignment.",
+  "outcome": "Older minus Younger dwell percentage points. Use inherited technical_base on both participants.",
+  "uncertainty": "Pointwise 95% paired t intervals and exhaustive sign-flip mean tests, conditional on matching and symmetry.",
+  "multiplicity": "BH and BY by policy, caliper and region family across both routes. Unestimated planned tests contribute p=1.",
+  "minimum_pairs_for_interval_and_test": 3
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "coarse_union_rows_independently_checked": 88,
+  "coarse_maximum_seconds_error": 0.0,
+  "preserved_pilot_source_files": 143,
+  "all_registry_rows": 483,
+  "selected_pilot_episodes": 11,
+  "matched_policy_dwell_cases": 202,
+  "median_absolute_policy_fraction_difference": 0.0,
+  "maximum_absolute_policy_fraction_difference": 0.006789167326439707
+}

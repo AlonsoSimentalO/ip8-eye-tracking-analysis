@@ -1,0 +1,9 @@
+{
+  "technical_checks_passed": true,
+  "preparation_output_seal_verified": true,
+  "published_benchmark_checks": 4,
+  "published_benchmarks_matching": 2,
+  "published_young_median_label_discrepancy_unresolved": true,
+  "no_column_swap_or_score_repair": true,
+  "review_inputs_unchanged": true
+}

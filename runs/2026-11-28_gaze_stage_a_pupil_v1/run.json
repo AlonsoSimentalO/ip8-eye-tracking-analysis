@@ -1,0 +1,64 @@
+{
+  "study": "ismini+rebecca",
+  "command": "gaze-metrics-stage-a-pupil",
+  "status": "complete",
+  "package_sha256": "ec2c8f8a801b5342343ce095b2fa65257c2f955a3d7c8507f5a7f4c95e39dc8b",
+  "started_utc": "2026-11-28T17:28:03.352834+00:00",
+  "result": {
+    "pupil_episode_coverage": {
+      "ismini": {
+        "Flexible": {
+          "episodes": 315,
+          "people": 79,
+          "median_binocular_sensitivity_abs_mm": 0.00080108642578125,
+          "median_loss_trim_sensitivity_abs_mm": 0.00719451904296875
+        },
+        "Strict": {
+          "episodes": 226,
+          "people": 67,
+          "median_binocular_sensitivity_abs_mm": 0.00032806396484375,
+          "median_loss_trim_sensitivity_abs_mm": 0.00359344482421875
+        }
+      },
+      "rebecca": {
+        "Flexible": {
+          "episodes": 207,
+          "people": 56,
+          "median_binocular_sensitivity_abs_mm": 0.00171661376953125,
+          "median_loss_trim_sensitivity_abs_mm": 0.00225830078125
+        },
+        "Strict": {
+          "episodes": 196,
+          "people": 55,
+          "median_binocular_sensitivity_abs_mm": 0.0015869140625,
+          "median_loss_trim_sensitivity_abs_mm": 0.00212860107421875
+        }
+      }
+    },
+    "pupil_diameter_candidate_admitted": true,
+    "task_evoked_pupil_cognitive_interpretation_admitted": false,
+    "ismini_frame_and_gaze_local_brightness_proxy": true,
+    "rebecca_brightness_available": false
+  },
+  "completed_utc": "2026-11-28T17:28:32.664142+00:00",
+  "outputs": {
+    "admission.json": "6e3e1a6647f572e8c616ce31059f93cf7e474063cd05ddbb949d4045b8532a2d",
+    "figures/01_pupil_episode_eligibility.pdf": "b8b5715bc95d9e593e394075545527f5585fe2a95a424d8cf9969af78039e195",
+    "figures/01_pupil_episode_eligibility.png": "8b46fcc5724fba185f451461aacc1f0c209a56349a3a381b9d55538d505266d3",
+    "figures/01_pupil_episode_eligibility.svg": "3eee02ff8dbab54f0a9f200e3ec9f2b56fd7149283034a798e55c2c35222be44",
+    "ismini_nominal_frame_brightness_by_stimulus_bin.csv": "b18759b636eb850884f184fae44dcfe35c407a53609e972e922c02644b33b3bf",
+    "ismini_nominal_frame_brightness_by_stimulus_bin.parquet": "b051a94a3dbe6fb9147c9cd99d057c680ece1d0c383a5f413f471a2d4de9180c",
+    "ismini_pupil_bins.csv": "0379c358d274b6c9561d6236eef7996d77a323b1dcc13a5d4084fa4ec4928f1c",
+    "ismini_pupil_bins.parquet": "d60368927118dc110eb196a2facc96fba29e16f2d24f25c21173d058e7e37472",
+    "ismini_pupil_episodes.csv": "e2fcdb43a439cf086ae516b760a6bb7b519750bf245e6da2950e7dedb627ffc8",
+    "ismini_pupil_episodes.parquet": "8bc977801ad3f20ad708f99264ca511cd9b78df1eba8c310b5a2dc10ba7f7381",
+    "protocol.json": "1757d3d364f8ad69a386254cf9a47101377e2b0f496856222f2c67845b891643",
+    "pupil_coverage.csv": "c308b50ade8a906f99d66562909b1bef14dd52d79ac1215258df09091a14e7df",
+    "pupil_coverage.parquet": "ddbd3d4b90b191fa0f46e4e6b7ef0080a9014e239a25560d34123e77b9d7e28b",
+    "rebecca_pupil_bins.csv": "bbdfa033c0d7598e9f20fca421c6a8f36b55127171611bc6bf0420d00af3ae97",
+    "rebecca_pupil_bins.parquet": "1071852412ecbb08da75acf00990d9f07383459f49d7f6bfb46a334e8e91ac4d",
+    "rebecca_pupil_episodes.csv": "4d5cf0f527cb362bb20b5b6a977baa506b3184631df38f64edc94915fb570562",
+    "rebecca_pupil_episodes.parquet": "3e8170fb8abe14e2ca5a06cb9d35e0e2faf32b8579f282aeef1cb964dfb9f36b",
+    "sources.json": "6850073293b85e0daa1bc9baff0ec510e56bdf311a7b225fb28b922c93e2db04"
+  }
+}

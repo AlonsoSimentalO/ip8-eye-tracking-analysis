@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "preparation_and_companion_review_seals_verified": true,
+  "all_consumed_inputs_unchanged": true,
+  "only_authorized_protected_index_changes": [
+    "Ismini/README.md",
+    "Ismini/reports/README.md"
+  ],
+  "other_preexisting_study_research_files_changed": false,
+  "original_index_versions_preserved": true,
+  "local_documentation_links_valid": true,
+  "repository_tests_passed": 40,
+  "new_documents": {
+    "README.md": {
+      "size": 4331,
+      "mtime_ns": 1794668711945435000,
+      "sha256": "09d85262ed6455098bec6a8fecdc888f15e9c7ca31b22e1466e535c32cf365d6"
+    },
+    "Ismini/README.md": {
+      "size": 3733,
+      "mtime_ns": 1794668719623998500,
+      "sha256": "13be4f5f1955a9a4bfd93d80c504d1aaf33fdd3907258c56d327829971d86aee"
+    },
+    "Ismini/reports/README.md": {
+      "size": 11796,
+      "mtime_ns": 1794668711277488500,
+      "sha256": "5e77484cf6d127191a191de581d0b4e9ef29d35851e24c0e181e3c2f6ca0b539"
+    },
+    "docs/analysis/ismini_rq1.md": {
+      "size": 5739,
+      "mtime_ns": 1794668712961069100,
+      "sha256": "01c94e8ffcb4dae035ee182b45d1d5ca1471225280671db6315bbed90140303a"
+    },
+    "docs/progress/README.md": {
+      "size": 5440,
+      "mtime_ns": 1794668713946680100,
+      "sha256": "5c80b9c86de3489d0a498465bfbddcf7c01478bd53349339edb0f340eb46981d"
+    }
+  },
+  "features_or_models_executed": false,
+  "published_benchmark_discrepancy_carried_to_current_index": true,
+  "chronological_history_updated_through": "2026-11-14"
+}

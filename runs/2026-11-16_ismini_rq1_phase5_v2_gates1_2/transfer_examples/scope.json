@@ -1,0 +1,5 @@
+{
+  "purpose": "bounded detector traces, not cohort feature extraction or accuracy validation",
+  "episodes": 6,
+  "random_subsampling": false
+}

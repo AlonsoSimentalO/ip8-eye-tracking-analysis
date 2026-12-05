@@ -1,0 +1,32 @@
+{
+  "runs/2026-11-14_ismini_rq1_phases1_2_v1/run.json": {
+    "size": 8371,
+    "mtime_ns": 1794668392032468700,
+    "sha256": "83bcf4b1aca398d7378de3cea810650bfe31c3c644427a82ff9bb8a2e1467863"
+  },
+  "runs/2026-11-14_ismini_rq1_phases1_2_v1/phase1/participants_scores.parquet": {
+    "size": 11805,
+    "mtime_ns": 1794668380696661300,
+    "sha256": "1340c22a4831a2aa8527facee608e0d7b19ce1fa0c871065a435ddd8a3d1c9de"
+  },
+  "runs/2026-11-14_ismini_rq1_phases1_2_v1/phase2/participant_episode_support.parquet": {
+    "size": 62310,
+    "mtime_ns": 1794668381973253100,
+    "sha256": "6a3bffe3edcea57054e8163a9709c771132fe20a1ed2dacdcf43548f7f43b08c"
+  },
+  "runs/2026-11-14_ismini_rq1_phases1_2_v1/phase2/learning_interval_census.parquet": {
+    "size": 61004,
+    "mtime_ns": 1794668381934733500,
+    "sha256": "8502e7607391e4e8119cec396e426cbebfb7d33614c1941e535082b7b7f2e0d1"
+  },
+  "Research&Management/Sources/lokka2020_PhD.pdf": {
+    "size": 10391321,
+    "mtime_ns": 1792947450383726700,
+    "sha256": "c9db570f7f013c94da5d533cd0360546fd83c9d3e28392b45f1d64f8a24c25fb"
+  },
+  "tools/check_rq1_preparation.py": {
+    "size": 7792,
+    "mtime_ns": 1794668540688393500,
+    "sha256": "218d7c45acc1420482857d11252e531278f2db67eb04e19c01f4265e63da4d20"
+  }
+}

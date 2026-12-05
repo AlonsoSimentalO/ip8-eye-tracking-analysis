@@ -1,0 +1,27 @@
+{
+  "episodes": 161,
+  "participants": 81,
+  "native_rows": 4331215,
+  "post_movie_rows": 8231,
+  "episodes_with_post_movie_rows": 161,
+  "object_policy_rows": 5474,
+  "maximum_visibility_refinement_seconds": 0.002,
+  "stimuli": {
+    "P1M": 81,
+    "P2M": 80
+  },
+  "policies": {
+    "Flexible": {
+      "defined": 2629,
+      "coverage_80pct": 1300,
+      "route_median_max_fraction_change": 0.0383256969347885,
+      "route_cases_above_5pp": 52
+    },
+    "Strict": {
+      "defined": 2616,
+      "coverage_80pct": 1256,
+      "route_median_max_fraction_change": 0.03867893067079886,
+      "route_cases_above_5pp": 52
+    }
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "release": "tgd-core-0.1",
+  "completed_utc": "2026-10-29T17:35:44.431141+00:00",
+  "valid_recordings": {
+    "recordings": 249,
+    "samples": 114750095,
+    "distinct_database_participant_ids": 243,
+    "candidate_study_person_codes": 81,
+    "unresolved_database_participant_ids": 3,
+    "parquet_bytes": 2378090040
+  },
+  "invalid_audit_recovered": {
+    "recordings": 15,
+    "samples": 2090,
+    "distinct_database_participant_ids": 7,
+    "candidate_study_person_codes": 3,
+    "unresolved_database_participant_ids": 2,
+    "parquet_bytes": 177576
+  },
+  "all_recovered": {
+    "recordings": 264,
+    "samples": 114752185,
+    "distinct_database_participant_ids": 245,
+    "candidate_study_person_codes": 81,
+    "unresolved_database_participant_ids": 3,
+    "parquet_bytes": 2378267616
+  },
+  "target_valid_recordings": 249,
+  "target_invalid_recordings": 15,
+  "quarantined_recordings": [],
+  "coverage": {
+    "project_id": {
+      "0a5c3262-55a4-47f4-8ca3-597e119df557": {
+        "recordings": 249,
+        "samples": 114750095,
+        "distinct_database_participant_ids": 243,
+        "candidate_study_person_codes": 81,
+        "unresolved_database_participant_ids": 3,
+        "parquet_bytes": 2378090040
+      }
+    },
+    "test_label": {
+      "01-Part1-DE": {
+        "recordings": 9,
+        "samples": 1358607,
+        "distinct_database_participant_ids": 5,
+        "candidate_study_person_codes": 3,
+        "unresolved_database_participant_ids": 2,
+        "parquet_bytes": 26790901
+      },
+      "01-Part2-DE": {
+        "recordings": 4,
+        "samples": 1353779,
+        "distinct_database_participant_ids": 4,
+        "candidate_study_person_codes": 4,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 30034336
+      },
+      "01-Part2-EN": {
+        "recordings": 12,
+        "samples": 6008114,
+        "distinct_database_participant_ids": 12,
+        "candidate_study_person_codes": 12,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 114724655
+      },
+      "01Part1-EN": {
+        "recordings": 12,
+        "samples": 6152469,
+        "distinct_database_participant_ids": 12,
+        "candidate_study_person_codes": 11,
+        "unresolved_database_participant_ids": 1,
+        "parquet_bytes": 112824380
+      },
+      "02-Part1-DE": {
+        "recordings": 7,
+        "samples": 3910776,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 82060720
+      },
+      "02-Part1-EN": {
+        "recordings": 7,
+        "samples": 3103899,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 59832247
+      },
+      "02-Part2-DE": {
+        "recordings": 7,
+        "samples": 3846663,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 80249238
+      },
+      "02-Part2-EN": {
+        "recordings": 7,
+        "samples": 2683094,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 53755852
+      },
+      "03-Part1-DE": {
+        "recordings": 7,
+        "samples": 3826938,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 78997945
+      },
+      "03-Part2-DE": {
+        "recordings": 7,
+        "samples": 3382317,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 67476561
+      },
+      "03-Part2-EN": {
+        "recordings": 7,
+        "samples": 3093194,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 62386872
+      },
+      "03-part1-EN": {
+        "recordings": 8,
+        "samples": 3053047,
+        "distinct_database_participant_ids": 8,
+        "candidate_study_person_codes": 8,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 60760376
+      },
+      "04-Part1-DE": {
+        "recordings": 5,
+        "samples": 2542599,
+        "distinct_database_participant_ids": 5,
+        "candidate_study_person_codes": 5,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 56005884
+      },
+      "04-Part1-EN": {
+        "recordings": 6,
+        "samples": 2386424,
+        "distinct_database_participant_ids": 6,
+        "candidate_study_person_codes": 6,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 49309384
+      },
+      "04-Part2-DE": {
+        "recordings": 5,
+        "samples": 2517248,
+        "distinct_database_participant_ids": 5,
+        "candidate_study_person_codes": 5,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 57185264
+      },
+      "04-Part2-EN": {
+        "recordings": 6,
+        "samples": 2371979,
+        "distinct_database_participant_ids": 6,
+        "candidate_study_person_codes": 6,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 49239539
+      },
+      "05-Part1-DE": {
+        "recordings": 5,
+        "samples": 2958330,
+        "distinct_database_participant_ids": 5,
+        "candidate_study_person_codes": 5,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 59218544
+      },
+      "05-Part1-EN": {
+        "recordings": 8,
+        "samples": 3747412,
+        "distinct_database_participant_ids": 8,
+        "candidate_study_person_codes": 8,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 79121470
+      },
+      "05-Part2-DE": {
+        "recordings": 5,
+        "samples": 2939471,
+        "distinct_database_participant_ids": 5,
+        "candidate_study_person_codes": 5,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 61324726
+      },
+      "05-Part2-EN": {
+        "recordings": 8,
+        "samples": 3829421,
+        "distinct_database_participant_ids": 8,
+        "candidate_study_person_codes": 8,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 78726610
+      },
+      "06-Part1-DE": {
+        "recordings": 7,
+        "samples": 4284009,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 90648305
+      },
+      "06-Part1-EN": {
+        "recordings": 7,
+        "samples": 3268084,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 63602044
+      },
+      "06-Part2-DE": {
+        "recordings": 7,
+        "samples": 4227362,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 88275525
+      },
+      "06-Part2-EN": {
+        "recordings": 7,
+        "samples": 3526323,
+        "distinct_database_participant_ids": 7,
+        "candidate_study_person_codes": 7,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 68201964
+      },
+      "1W-DE": {
+        "recordings": 33,
+        "samples": 15963808,
+        "distinct_database_participant_ids": 33,
+        "candidate_study_person_codes": 33,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 342174578
+      },
+      "1W-EN": {
+        "recordings": 46,
+        "samples": 18414728,
+        "distinct_database_participant_ids": 46,
+        "candidate_study_person_codes": 46,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 405162120
+      }
+    },
+    "session_label": {
+      "1W": {
+        "recordings": 79,
+        "samples": 34378536,
+        "distinct_database_participant_ids": 79,
+        "candidate_study_person_codes": 79,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 747336698
+      },
+      "Part1": {
+        "recordings": 88,
+        "samples": 40592594,
+        "distinct_database_participant_ids": 83,
+        "candidate_study_person_codes": 80,
+        "unresolved_database_participant_ids": 3,
+        "parquet_bytes": 819172200
+      },
+      "Part2": {
+        "recordings": 82,
+        "samples": 39778965,
+        "distinct_database_participant_ids": 82,
+        "candidate_study_person_codes": 81,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 811581142
+      }
+    },
+    "test_order_code": {
+      "01": {
+        "recordings": 37,
+        "samples": 14872969,
+        "distinct_database_participant_ids": 33,
+        "candidate_study_person_codes": 16,
+        "unresolved_database_participant_ids": 3,
+        "parquet_bytes": 284374272
+      },
+      "02": {
+        "recordings": 28,
+        "samples": 13544432,
+        "distinct_database_participant_ids": 28,
+        "candidate_study_person_codes": 14,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 275898057
+      },
+      "03": {
+        "recordings": 29,
+        "samples": 13355496,
+        "distinct_database_participant_ids": 28,
+        "candidate_study_person_codes": 14,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 269621754
+      },
+      "04": {
+        "recordings": 22,
+        "samples": 9818250,
+        "distinct_database_participant_ids": 22,
+        "candidate_study_person_codes": 11,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 211740071
+      },
+      "05": {
+        "recordings": 26,
+        "samples": 13474634,
+        "distinct_database_participant_ids": 26,
+        "candidate_study_person_codes": 13,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 278391350
+      },
+      "06": {
+        "recordings": 28,
+        "samples": 15305778,
+        "distinct_database_participant_ids": 28,
+        "candidate_study_person_codes": 14,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 310727838
+      },
+      "None": {
+        "recordings": 79,
+        "samples": 34378536,
+        "distinct_database_participant_ids": 79,
+        "candidate_study_person_codes": 79,
+        "unresolved_database_participant_ids": 0,
+        "parquet_bytes": 747336698
+      }
+    },
+    "condition_samples": {
+      "unassigned": 101684754,
+      "A": 4347407,
+      "M": 4357968,
+      "R": 4359966
+    },
+    "stimulus_samples": {
+      "unassigned": 101684754,
+      "P1A.avi": 2182531,
+      "P2M.avi": 2168400,
+      "P1R.avi": 2177861,
+      "P2A.avi": 2164876,
+      "P1M.avi": 2189568,
+      "P2R.avi": 2182105
+    },
+    "condition_code_detail": {
+      "A": {
+        "recordings": 163,
+        "samples": 4347407,
+        "distinct_database_participant_ids": 163,
+        "candidate_person_codes": 81
+      },
+      "M": {
+        "recordings": 162,
+        "samples": 4357968,
+        "distinct_database_participant_ids": 162,
+        "candidate_person_codes": 81
+      },
+      "R": {
+        "recordings": 162,
+        "samples": 4359966,
+        "distinct_database_participant_ids": 162,
+        "candidate_person_codes": 81
+      },
+      "unassigned": {
+        "recordings": 249,
+        "samples": 101684754,
+        "distinct_database_participant_ids": 243,
+        "candidate_person_codes": 81
+      }
+    },
+    "stimulus_detail": {
+      "P1A.avi": {
+        "recordings": 82,
+        "samples": 2182531,
+        "distinct_database_participant_ids": 82,
+        "candidate_person_codes": 80
+      },
+      "P1M.avi": {
+        "recordings": 81,
+        "samples": 2189568,
+        "distinct_database_participant_ids": 81,
+        "candidate_person_codes": 81
+      },
+      "P1R.avi": {
+        "recordings": 81,
+        "samples": 2177861,
+        "distinct_database_participant_ids": 81,
+        "candidate_person_codes": 80
+      },
+      "P2A.avi": {
+        "recordings": 81,
+        "samples": 2164876,
+        "distinct_database_participant_ids": 81,
+        "candidate_person_codes": 81
+      },
+      "P2M.avi": {
+        "recordings": 81,
+        "samples": 2168400,
+        "distinct_database_participant_ids": 81,
+        "candidate_person_codes": 80
+      },
+      "P2R.avi": {
+        "recordings": 81,
+        "samples": 2182105,
+        "distinct_database_participant_ids": 81,
+        "candidate_person_codes": 81
+      },
+      "unassigned": {
+        "recordings": 249,
+        "samples": 101684754,
+        "distinct_database_participant_ids": 243,
+        "candidate_person_codes": 81
+      }
+    }
+  },
+  "projects": [
+    {
+      "project_id": "0a5c3262-55a4-47f4-8ca3-597e119df557",
+      "project_name": "IsminiLokkaExperiment1"
+    }
+  ],
+  "records_with_warnings": 4,
+  "source_integrity": {
+    "raw_tree_metadata_unchanged": true,
+    "database_size_mtime_sha256_unchanged": true,
+    "frozen_reader_unchanged": true,
+    "all_eventmonitor_sources_unchanged": true,
+    "every_completed_tgd_content_verified_unchanged": true
+  },
+  "pilot_passed": true,
+  "identity_caution": "Candidate person aliases use the unconfirmed O/Y-prefix + first-integer rule; exact DB participant IDs remain authoritative source linkage.",
+  "condition_caution": "A/M/R are observed movie codes, not a validated semantic codebook. Unassigned includes non-movie tasks; all samples are retained.",
+  "completion_audit_passed": true,
+  "unlinked_temporary_asset_groups": 1,
+  "source_time_boundary_warning_recordings": 4
+}

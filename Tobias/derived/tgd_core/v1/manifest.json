@@ -1,0 +1,4393 @@
+{
+  "version": "tobias-core-v1",
+  "started_utc": "2026-11-06T13:44:00.948483+00:00",
+  "status": "complete",
+  "protocol_sha256": "a0fb93034600f1fda48585431b936a50409b5d1f3c30b8d1b048c600a185f515",
+  "source_fingerprints": {
+    "Ismini\\scripts\\exploration\\tgd_native_metadata.py": {
+      "bytes": 3893,
+      "mtime_ns": 1793293721389881300,
+      "sha256": "456a5a1e6fbd2c1addc8e0afc459732699c16c6571fb27d669dc6f81c69a7bc3"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\database.db3": {
+      "bytes": 15453184,
+      "mtime_ns": 1742567863680413100,
+      "sha256": "be4326ab0b9f00163b942c4f05f006b8413913d6ee4a1424b576f07b222aca11"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\183eca7e-512b-4314-b316-c571ab8bd342.eventmonitor": {
+      "bytes": 124408,
+      "mtime_ns": 1463742406000000000,
+      "sha256": "daab62b883385ffbbb5e1d15eb6aee9c1dc5c33df4eaf14a981ce9b9fa8e42bb"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\183eca7e-512b-4314-b316-c571ab8bd342.tgd": {
+      "bytes": 704692,
+      "mtime_ns": 1463742406000000000,
+      "sha256": "f836a3c8426111d6957994c6c8590ca9e76a390a41161b3adfe1ebbc43869784"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\3741b9e6-c3a1-4152-b399-37cd01c6fa58.eventmonitor": {
+      "bytes": 52312,
+      "mtime_ns": 1464087578000000000,
+      "sha256": "5f4c8d5110425bdeaa6f46e9823ab3f6be7567004e40b36a313c71e874597d45"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\3741b9e6-c3a1-4152-b399-37cd01c6fa58.tgd": {
+      "bytes": 296148,
+      "mtime_ns": 1464087578000000000,
+      "sha256": "a4b0d7f2224a2d56f3a4ea62c610a2e87226f3ca8fc16daaa97c6d22483d4446"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\4d5dda83-d14d-4ca4-8f8c-cd0218927aa0.eventmonitor": {
+      "bytes": 61672,
+      "mtime_ns": 1464087302000000000,
+      "sha256": "c342ae0f78614fa1d00c2b99c33ddb995a65bb0826e321e7828cca40d42c41a3"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\4d5dda83-d14d-4ca4-8f8c-cd0218927aa0.tgd": {
+      "bytes": 349188,
+      "mtime_ns": 1464087302000000000,
+      "sha256": "5ed616e31f78098c627121e921cd03036fe3d13f12b5acab34c4673df15b9758"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\72a8b6cd-a1a3-425d-b74f-ba850d4470ca.eventmonitor": {
+      "bytes": 93004,
+      "mtime_ns": 1464079382000000000,
+      "sha256": "2f413eddb3f62d57ba5ca0a4fd0567ecba74d2e9660b0e09a994772fedc6ed60"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\72a8b6cd-a1a3-425d-b74f-ba850d4470ca.tgd": {
+      "bytes": 526736,
+      "mtime_ns": 1464079382000000000,
+      "sha256": "63937ea0a4aafa12dff9936c4a0dfda952d21884ae03b0397d07ea5471067dec"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\795eb8bc-657c-42a4-afbf-30c6f1e85f14.eventmonitor": {
+      "bytes": 187252,
+      "mtime_ns": 1463742082000000000,
+      "sha256": "57bfd5804972d60241bc3fec6349fd900b4efe26b47ef41f4b4b4e123b753872"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\795eb8bc-657c-42a4-afbf-30c6f1e85f14.tgd": {
+      "bytes": 1060808,
+      "mtime_ns": 1463742082000000000,
+      "sha256": "e93e77d0dada17c10661569c968bcf81a54880ed5317ef7586a1bce137354458"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\8ee8f14b-a2f1-48dc-b763-28548d180dea.eventmonitor": {
+      "bytes": 1354444,
+      "mtime_ns": 1464178028000000000,
+      "sha256": "5ba761dc48f70cacf678862dca291982d1f98660d7ac2416f85941f44ab47c41"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\8ee8f14b-a2f1-48dc-b763-28548d180dea.tgd": {
+      "bytes": 7674896,
+      "mtime_ns": 1464178028000000000,
+      "sha256": "b0924084053d6b3b8ece924f185633c9835a04c81bb147cdda9d3403b657a041"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\94fce396-35e7-477a-a205-87a0ced139d6.eventmonitor": {
+      "bytes": 1255600,
+      "mtime_ns": 1464084528000000000,
+      "sha256": "c898db0cade771169cef60161db7929bf5c6ea6636663a5dc708022d71b89939"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\94fce396-35e7-477a-a205-87a0ced139d6.tgd": {
+      "bytes": 7114780,
+      "mtime_ns": 1464084528000000000,
+      "sha256": "c747ace794f63b2378c7d6bb72355fe2e110a283d31b836dc420aade009acd3b"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\950ca83e-424b-4927-af97-230b89002261.eventmonitor": {
+      "bytes": 54556,
+      "mtime_ns": 1464087870000000000,
+      "sha256": "a756dd297e95530e7401ed294d2e9b37f5f34790877d416fb66735929c337a77"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\950ca83e-424b-4927-af97-230b89002261.tgd": {
+      "bytes": 308864,
+      "mtime_ns": 1464087870000000000,
+      "sha256": "9c5d02add2acd771a4f3fd2f8775d63a70874e7e8ec5be824a699287419720c6"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\d34c7bea-faea-432b-a289-6199794e138d.eventmonitor": {
+      "bytes": 56968,
+      "mtime_ns": 1464087450000000000,
+      "sha256": "a5dd938bf57143586757cc8ade372c5e07d5cebaae971bcf9f294ba9c830aa3b"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\d34c7bea-faea-432b-a289-6199794e138d.tgd": {
+      "bytes": 322532,
+      "mtime_ns": 1464087450000000000,
+      "sha256": "935f4bbaf0300f02f174521bd1d4854c52ba4798943e65e270b04f44b126aad6"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\d72192d0-96c2-410f-97e2-f05227770741.eventmonitor": {
+      "bytes": 126664,
+      "mtime_ns": 1463742900000000000,
+      "sha256": "b7636f9d9f0534c0b86fe03295422cdde065c96ee7f0f697b67dc18cd5500e4f"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\d72192d0-96c2-410f-97e2-f05227770741.tgd": {
+      "bytes": 717476,
+      "mtime_ns": 1463742900000000000,
+      "sha256": "2cd8ad82a978a9ee13e0a0c7770220e9b0d4d4b745857d428b4906536f7edba8"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\d93c2aa0-0fce-4b52-a1fb-15dac4692bdc.eventmonitor": {
+      "bytes": 433780,
+      "mtime_ns": 1464079098000000000,
+      "sha256": "66dd2829f1e1cbee3dce0fa166431e87c152b725057ee2fe2789287ec8e7b1a0"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\d93c2aa0-0fce-4b52-a1fb-15dac4692bdc.tgd": {
+      "bytes": 2457800,
+      "mtime_ns": 1464079098000000000,
+      "sha256": "41c67a094fbbfbbac56e474db53b4701badabc65d046f76483b128f4a90b21ab"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\ed91de4b-f9fe-4d85-9a86-892c66ae7ef2.eventmonitor": {
+      "bytes": 52816,
+      "mtime_ns": 1464087710000000000,
+      "sha256": "490b2a01bf68799d1449b085c77e608ff79595710350ae06bb60ade22f2d8954"
+    },
+    "Tobias\\original_data\\TobiasCervenka_PS\\GazeData\\ed91de4b-f9fe-4d85-9a86-892c66ae7ef2.tgd": {
+      "bytes": 299004,
+      "mtime_ns": 1464087710000000000,
+      "sha256": "863cfbd6e3d005abfff8b7c22cfda3386910238ef9aa00396f336564012c62ca"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\database.db3": {
+      "bytes": 53786624,
+      "mtime_ns": 1742574795306495900,
+      "sha256": "5d8150f50f581aa950537b57d36cb4cb852d5e54bf34f611fea7dcc1e1985795"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\073f6ba2-d705-4ece-ad48-661d84e12e81.eventmonitor": {
+      "bytes": 1343332,
+      "mtime_ns": 1465306446000000000,
+      "sha256": "2cc6800b12906c2ee22aba30c3e1772342351722f6c96d56fab720887ffc5a52"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\073f6ba2-d705-4ece-ad48-661d84e12e81.tgd": {
+      "bytes": 7611928,
+      "mtime_ns": 1465306446000000000,
+      "sha256": "921dcdfcda81ba01b2d6a222fa0e8e5ad5a5f22844b86b739d7fb558b6d68c82"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\1ab10d98-9d2b-46a5-a428-fdcbf0cd2c65.eventmonitor": {
+      "bytes": 246208,
+      "mtime_ns": 1464282962000000000,
+      "sha256": "750d1c3dc7c795e383bf1c31ec29facd93055015fc42eaf35b623be9e8ecd6a1"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\1ab10d98-9d2b-46a5-a428-fdcbf0cd2c65.tgd": {
+      "bytes": 1394892,
+      "mtime_ns": 1464282962000000000,
+      "sha256": "7edb415bf2924753604a2a03f4442a4f77c1d7d6ad99f0fab4dca71ad20452e6"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\1ec4b63f-1371-4f42-862e-a79b799012c6.eventmonitor": {
+      "bytes": 1574884,
+      "mtime_ns": 1465494606000000000,
+      "sha256": "b31726f0ab5f71bb2e232d503cf4f22c615924ae3b7baa2c6fdbf33df3a45eb8"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\1ec4b63f-1371-4f42-862e-a79b799012c6.tgd": {
+      "bytes": 8924056,
+      "mtime_ns": 1465494606000000000,
+      "sha256": "2576b1fc358f1649b7dfb191d513607abbe4a7adddbb3b6641e1c35f9d242f71"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\2027c866-c309-4fb4-a8e4-d4e138b9342d.eventmonitor": {
+      "bytes": 1402324,
+      "mtime_ns": 1465886896000000000,
+      "sha256": "50176d96b50a5046981f4ff10e40a6a4624066e322838548478df8d745597348"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\2027c866-c309-4fb4-a8e4-d4e138b9342d.tgd": {
+      "bytes": 7946216,
+      "mtime_ns": 1465886896000000000,
+      "sha256": "7c2fe35447f020d57d7f1c635fcd7452eaa54ddd0b5a13b4c15f5db3f8712247"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\2a249d89-ffc3-4f47-847b-7e2179edec62.eventmonitor": {
+      "bytes": 1741096,
+      "mtime_ns": 1465216038000000000,
+      "sha256": "1488d007d17380294df734084c848f48e0fedf141f70023dc99382ad72a75460"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\2a249d89-ffc3-4f47-847b-7e2179edec62.tgd": {
+      "bytes": 9865924,
+      "mtime_ns": 1465216038000000000,
+      "sha256": "e1dc0406afa1d87fa15fc2f685a605cda7b2546e809f80d324a4f241394b8e72"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\2b07559f-a441-48e2-beed-8154f196df1f.eventmonitor": {
+      "bytes": 1016968,
+      "mtime_ns": 1465225238000000000,
+      "sha256": "fddffafcb1ae0d870e5507d21a0928fe2ff3ac90031b99b1d21e2ba14767e9bd"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\2b07559f-a441-48e2-beed-8154f196df1f.tgd": {
+      "bytes": 5762532,
+      "mtime_ns": 1465225238000000000,
+      "sha256": "d826c16e3e3e1bf7157afc6e1aa2e9b9e507fd7acec9246be5ff1b03ef5485bb"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\3df6731c-4db5-4afc-834d-74f5ba1f8b04.eventmonitor": {
+      "bytes": 1806652,
+      "mtime_ns": 1465485520000000000,
+      "sha256": "1a1831a05054559b84ec5ed8e71484fb0521c72728e0596424128d1f28a96047"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\3df6731c-4db5-4afc-834d-74f5ba1f8b04.tgd": {
+      "bytes": 10237408,
+      "mtime_ns": 1465485520000000000,
+      "sha256": "cbd8803ad405acc078b953f121da88eaea46c67cc1eee0c72dfeca9354336387"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\412e11b3-6b70-406c-b096-1ccb064d7d60.eventmonitor": {
+      "bytes": 1288216,
+      "mtime_ns": 1464961454000000000,
+      "sha256": "4fd06e2f8b6b4a0d8d4588a14477c527a8557be80f91a0cc0db00c1e24acc3f9"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\412e11b3-6b70-406c-b096-1ccb064d7d60.tgd": {
+      "bytes": 7299604,
+      "mtime_ns": 1464961454000000000,
+      "sha256": "39f575e8fa63d1ba8d3c4832fe9682a0ed6bcee1ff1b73f3cf140d944e1f1e5a"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\42b10e3f-bdcc-4044-885a-bc38ca180e58.eventmonitor": {
+      "bytes": 1713820,
+      "mtime_ns": 1464958188000000000,
+      "sha256": "b3ffa89be29658dd608531d1294b0132ba046c58a890bf7b358411091d4c6347"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\42b10e3f-bdcc-4044-885a-bc38ca180e58.tgd": {
+      "bytes": 9711360,
+      "mtime_ns": 1464958188000000000,
+      "sha256": "3b5af96664fa7ec51421dd61a75793c9d26e1b08435210df5a1e12e3d299b0fd"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\47f3fa39-9a53-43cf-b794-87b402c4baa5.eventmonitor": {
+      "bytes": 1540072,
+      "mtime_ns": 1465310806000000000,
+      "sha256": "2b1a2eaa16c4149bdcd0ed8398f1dbb508b9749c20bb580f2f4bf243cd07d4a7"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\47f3fa39-9a53-43cf-b794-87b402c4baa5.tgd": {
+      "bytes": 8726788,
+      "mtime_ns": 1465310806000000000,
+      "sha256": "2f874ca54ff4e7701a776cf36da97647c5e891d86d3960255491c64da0d10cf3"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\48688a21-ee3b-49a6-aad0-98d98586d381.eventmonitor": {
+      "bytes": 1812544,
+      "mtime_ns": 1465458670000000000,
+      "sha256": "097a14515c81b4afa88d6007a9638a9791dba5d7ba12d71f49d9ff006ed19ac7"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\48688a21-ee3b-49a6-aad0-98d98586d381.tgd": {
+      "bytes": 10270796,
+      "mtime_ns": 1465458670000000000,
+      "sha256": "13de7d4a54c7cab7dbafc92715ec770b6a9a45afb442825e9d1f2b6cc48f89ef"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\4d90e5ad-2735-43f4-9fdc-922e42277d00.eventmonitor": {
+      "bytes": 1569076,
+      "mtime_ns": 1465894078000000000,
+      "sha256": "8b35aaf5165560b8c73713e18de41b6069e196cd7db5353b9db66d3219ff765b"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\4d90e5ad-2735-43f4-9fdc-922e42277d00.tgd": {
+      "bytes": 8891144,
+      "mtime_ns": 1465894078000000000,
+      "sha256": "75296a025198a375efedb38ba205d10426b5c05204f8369da7c838e9b22144bb"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\4f794631-95d5-48d0-9261-c5af7e2dbe73.eventmonitor": {
+      "bytes": 1647520,
+      "mtime_ns": 1465466926000000000,
+      "sha256": "361d34d85829810084c8dcbe3a0bfbc6f9aa0b0c24eb5f71c57942eaa5bc941a"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\4f794631-95d5-48d0-9261-c5af7e2dbe73.tgd": {
+      "bytes": 9335660,
+      "mtime_ns": 1465466926000000000,
+      "sha256": "096b9a882e6b1a7c921a1a638622f2ba70c3d01df908fb8f9eec89506bb63098"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\53e59bd1-fe9e-4422-a373-85d03201d42f.eventmonitor": {
+      "bytes": 992680,
+      "mtime_ns": 1465490072000000000,
+      "sha256": "ef0eae3c425a5b89d578aeaac510e460061d4fe76963e8d9b29eebfc1aabfa29"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\53e59bd1-fe9e-4422-a373-85d03201d42f.tgd": {
+      "bytes": 5624900,
+      "mtime_ns": 1465490072000000000,
+      "sha256": "fc87d78fa9bc7d7e1f4a225e2f773fc4fa8cd4fae1272177170886087d7d081c"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\54f2434e-f90d-4249-9263-9a5bcac9f8d6.eventmonitor": {
+      "bytes": 1924972,
+      "mtime_ns": 1465405362000000000,
+      "sha256": "137b247071ba888995aafa09988fb28461cc98d8ad5c94682089804468c642b2"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\54f2434e-f90d-4249-9263-9a5bcac9f8d6.tgd": {
+      "bytes": 10907888,
+      "mtime_ns": 1465405362000000000,
+      "sha256": "cb208296d20c5a1614c99ee89172456935ab53d805a1bd45c2fdc0845220eb63"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\5df68c83-fbec-46a3-83b3-e26adcba0a13.eventmonitor": {
+      "bytes": 1588912,
+      "mtime_ns": 1465555740000000000,
+      "sha256": "ecb5c7707f813d47380f879547e2e0506f412c4a1ed2d96d1720bd9ed033823e"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\5df68c83-fbec-46a3-83b3-e26adcba0a13.tgd": {
+      "bytes": 9003548,
+      "mtime_ns": 1465555740000000000,
+      "sha256": "009de37224a8f37794b1e75ee5084a362691128ee48cf1e4324755de49102fee"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\6c0651ba-ae81-48a7-af5e-649064ba6a62.eventmonitor": {
+      "bytes": 1645900,
+      "mtime_ns": 1465477082000000000,
+      "sha256": "d7192917ddc41b1d6898b0e79adf70c6247fac21f4aeb55ad8299e9431591688"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\6c0651ba-ae81-48a7-af5e-649064ba6a62.tgd": {
+      "bytes": 9326480,
+      "mtime_ns": 1465477082000000000,
+      "sha256": "4eaf730d4f674c4989ba067b7a57e49c80af825ab927ac617828f5da3367fcb2"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\7384c321-d0a7-48a7-af88-a898f420900e.eventmonitor": {
+      "bytes": 1556752,
+      "mtime_ns": 1464936776000000000,
+      "sha256": "b1c2a8347834b4ca9c72054fa10e207f0717c52a5b5738377ea90dbb048680d3"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\7384c321-d0a7-48a7-af88-a898f420900e.tgd": {
+      "bytes": 8821308,
+      "mtime_ns": 1464936776000000000,
+      "sha256": "8f4cff34dd08b8fdffc2d7bcd626f398491eb7b5a2e3c543b428e66e2102d3c2"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\7bc73da6-7396-401e-9b81-e048ad9e6588.eventmonitor": {
+      "bytes": 197872,
+      "mtime_ns": 1464284354000000000,
+      "sha256": "2f6770ba13ce670e7e14a9a284452c8c704a439c43cd1c3b630cce67aca63f56"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\7bc73da6-7396-401e-9b81-e048ad9e6588.tgd": {
+      "bytes": 1120988,
+      "mtime_ns": 1464284354000000000,
+      "sha256": "03431d06fdac6bc2534cd0736b6ca5a6dde0a528326049712757192a523f783f"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\95812d6b-c9ed-4e1a-b713-336eaa8e365b.eventmonitor": {
+      "bytes": 1146580,
+      "mtime_ns": 1465235106000000000,
+      "sha256": "c9cc60a9b64da8c53234dac42b302f69a2e44e0d13f2bcd50274cc69de1f44be"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\95812d6b-c9ed-4e1a-b713-336eaa8e365b.tgd": {
+      "bytes": 6497000,
+      "mtime_ns": 1465235106000000000,
+      "sha256": "3a316b3dadb0e2fc7c125ba9a2c01789cafdfee5c5ee5b42ad926f1dec9b1dbd"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\9e70e6c0-a0d9-457c-b18a-6daaf14eaf48.eventmonitor": {
+      "bytes": 1507408,
+      "mtime_ns": 1465897954000000000,
+      "sha256": "11168d2626553242e2d653520257111fb984cf85a7dd58bdb2b2b05826662260"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\9e70e6c0-a0d9-457c-b18a-6daaf14eaf48.tgd": {
+      "bytes": 8541692,
+      "mtime_ns": 1465897954000000000,
+      "sha256": "d0005ac9edb1355156a5b2e2342b7ba215f20fe00bfd84005c23b531da985d77"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a25bf8e9-bcfc-4cde-8f6e-a870bfb0c1e3.eventmonitor": {
+      "bytes": 1772428,
+      "mtime_ns": 1465315790000000000,
+      "sha256": "c9bae285160876aa807b9af6f1988d1fe8e61145b39cc87dc5fe0c4c09f5237a"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a25bf8e9-bcfc-4cde-8f6e-a870bfb0c1e3.tgd": {
+      "bytes": 10043472,
+      "mtime_ns": 1465315790000000000,
+      "sha256": "03532a4bcde5f98f3b042c7c31f3f2efc8710dd77de32bbfbb6308bdc7f3761f"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a325f798-fc3a-455e-9ee3-93e862680a11.eventmonitor": {
+      "bytes": 318052,
+      "mtime_ns": 1465233398000000000,
+      "sha256": "70eae55a5b1b8fe4824d0cfa850ee6bad853430da2cd1cce9b45fdf7be2462d7"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a325f798-fc3a-455e-9ee3-93e862680a11.tgd": {
+      "bytes": 1802008,
+      "mtime_ns": 1465233398000000000,
+      "sha256": "cafce9f1551ab3303b4cb72d2d6f0cd02a3381b91593c1741b0531da9bc15add"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a3502e0c-e5d5-4a76-b4f5-35dba3d7c5af.eventmonitor": {
+      "bytes": 1550776,
+      "mtime_ns": 1465473022000000000,
+      "sha256": "fe95757d9fb342d21801bb599d2054938c4874389dc929c6eeead01bed1a4205"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a3502e0c-e5d5-4a76-b4f5-35dba3d7c5af.tgd": {
+      "bytes": 8787444,
+      "mtime_ns": 1465473022000000000,
+      "sha256": "b8ba1c7042c22fc385e531daa7bf66e694a34ab98a854995ccb4ae1a78046296"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a6ec2b43-4d56-44d7-bc75-61c9fd773f00.eventmonitor": {
+      "bytes": 1392328,
+      "mtime_ns": 1464447652000000000,
+      "sha256": "fa1e81992ba9a5424cf07b82941bb2274e820f91bc17cd40ac83852bff9c021d"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a6ec2b43-4d56-44d7-bc75-61c9fd773f00.tgd": {
+      "bytes": 7889572,
+      "mtime_ns": 1464447652000000000,
+      "sha256": "da14c1ec2e3cceb8bdf87b7da133f15a54b2c669ea443189eb58bcdc5b97f034"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a7aa5357-2865-45cd-8810-ee83bc0509c4.eventmonitor": {
+      "bytes": 211672,
+      "mtime_ns": 1464283704000000000,
+      "sha256": "98042964b14822a06a8ef94036babbd02e0dac0dc5104f2bcf1d8c4b7b18fd63"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\a7aa5357-2865-45cd-8810-ee83bc0509c4.tgd": {
+      "bytes": 1199188,
+      "mtime_ns": 1464283704000000000,
+      "sha256": "4fb7b73848e64667f5bdf1dda8bfe95a566ee81cfc24cfbe68b6ac39ef476a3d"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\b07f2a51-d14d-49fd-9676-c58a57ac3aa9.eventmonitor": {
+      "bytes": 1531456,
+      "mtime_ns": 1465480826000000000,
+      "sha256": "2ba6a78f90b70582ee39c5a4b89b5a43add9791c923b1e8d5b66a52b77f3bf38"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\b07f2a51-d14d-49fd-9676-c58a57ac3aa9.tgd": {
+      "bytes": 8677964,
+      "mtime_ns": 1465480826000000000,
+      "sha256": "dc8cb08def04a2280562394d26688ae190f155f662951f4bb64ff52ebe072330"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\b71bb9c4-d16d-494c-ade9-ec7ba2cdc097.eventmonitor": {
+      "bytes": 226636,
+      "mtime_ns": 1465822444000000000,
+      "sha256": "1b304364e106ed62791e2f751eda22e99d15cf684028f8c3032d56edfd98c776"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\b71bb9c4-d16d-494c-ade9-ec7ba2cdc097.tgd": {
+      "bytes": 1283984,
+      "mtime_ns": 1465822444000000000,
+      "sha256": "5b63bbda672edb10756e3d77936b84a4cd982e0e50d22911f736926b725ab163"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\b92a24ad-7b84-4601-b201-f3e8c44712ca.eventmonitor": {
+      "bytes": 1541104,
+      "mtime_ns": 1464940444000000000,
+      "sha256": "bd0f6f975c35662326b74e95619dcb348b6ac0fc707ce6d6b68a4f8b7fecff78"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\b92a24ad-7b84-4601-b201-f3e8c44712ca.tgd": {
+      "bytes": 8732636,
+      "mtime_ns": 1464940444000000000,
+      "sha256": "5730f63f67976ca95e35b80b1b200d4418fae42feebc8bffe67617a5a55216ef"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\ba11b0f1-8520-4e4a-a53c-291895181b94.eventmonitor": {
+      "bytes": 1700104,
+      "mtime_ns": 1465836266000000000,
+      "sha256": "d07ae506917feeed34a2711a5d4a3208b382af625cd07d3f34f6bda37b23a07c"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\ba11b0f1-8520-4e4a-a53c-291895181b94.tgd": {
+      "bytes": 9633636,
+      "mtime_ns": 1465836266000000000,
+      "sha256": "7e2d770730f5e5076c1777df4c47c2ce3b14787de055555b728a28fe7c0b8bcd"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\bab2ca52-37b9-419f-8ef9-c2d99198631e.eventmonitor": {
+      "bytes": 500260,
+      "mtime_ns": 1464282428000000000,
+      "sha256": "950bfe4eb3061f064bb7103bd52b986bb478737b4dd8ee8d48e793573d05c012"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\bab2ca52-37b9-419f-8ef9-c2d99198631e.tgd": {
+      "bytes": 2834520,
+      "mtime_ns": 1464282428000000000,
+      "sha256": "c16ac33fa8fa8a7add02cd2796f82fde60f61b0caeb5028198a6a4556fb3de76"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\baff7f8e-8f67-456d-acdc-2ba4459e2dce.eventmonitor": {
+      "bytes": 1820692,
+      "mtime_ns": 1465230690000000000,
+      "sha256": "f905aec7a0cdd3d0fa37422b3795af12fb472f530e95c1bfc0e1447c7f9bfb86"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\baff7f8e-8f67-456d-acdc-2ba4459e2dce.tgd": {
+      "bytes": 10316968,
+      "mtime_ns": 1465230690000000000,
+      "sha256": "7692571ab565446bf6a53eb01f899922d6748c9e68a9c4f155db4dac70c43aee"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\c6efa1fa-eac0-47d1-9eb4-5934397b6eb0.eventmonitor": {
+      "bytes": 1477876,
+      "mtime_ns": 1465822032000000000,
+      "sha256": "6cbd12fcf76f89ab869d1896b4d5c49ee7ed3a553d35e2187b2e310885de01e8"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\c6efa1fa-eac0-47d1-9eb4-5934397b6eb0.tgd": {
+      "bytes": 8374344,
+      "mtime_ns": 1465822032000000000,
+      "sha256": "bd5a4d69b1989dc894f9dd688ecb7332812e7ab0b9e6b3de56b2ec8b7ad777c6"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\d36de3bd-d547-496c-a686-02e62a697bef.eventmonitor": {
+      "bytes": 1583728,
+      "mtime_ns": 1464944430000000000,
+      "sha256": "6c0fd66bb7eb65e66cd5e69b47cd52f3611b9ca996c4c041ae2e587b49c997b5"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\d36de3bd-d547-496c-a686-02e62a697bef.tgd": {
+      "bytes": 8974172,
+      "mtime_ns": 1464944430000000000,
+      "sha256": "0244c5a0d4f1005042003b732394d13e7c59d25b51030f8a6c0c40a2e4dca73c"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\d57c7ea2-2f38-483d-935e-42bffdebd539.eventmonitor": {
+      "bytes": 1405492,
+      "mtime_ns": 1464954454000000000,
+      "sha256": "2361dd76b81a6a1fb54f70f18d898386c9d6904d5ca5973e3847172d460d51f4"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\d57c7ea2-2f38-483d-935e-42bffdebd539.tgd": {
+      "bytes": 7964168,
+      "mtime_ns": 1464954454000000000,
+      "sha256": "743914edc9b503925175b13f665691706176c2c1434d74c8d76949351ce5f80a"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\daaa64c3-fcdc-4780-83fc-5a4b32c3d9ae.eventmonitor": {
+      "bytes": 1813360,
+      "mtime_ns": 1464948632000000000,
+      "sha256": "bbf7642fa57f99f29f151dd11400affc09608300968818b5a4656111a5b79e3a"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\daaa64c3-fcdc-4780-83fc-5a4b32c3d9ae.tgd": {
+      "bytes": 10275420,
+      "mtime_ns": 1464948632000000000,
+      "sha256": "fa83fb043a26e1cbbfe870e99d338845d3e790e29923c8556146d1115c91c482"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\dad1f672-87f7-4921-90e8-c36e3ef81aa6.eventmonitor": {
+      "bytes": 1571428,
+      "mtime_ns": 1465222630000000000,
+      "sha256": "c0e477ae714422235016c8b6e4e5bcdfddeac0c91236117548e40c3518e4f5f6"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\dad1f672-87f7-4921-90e8-c36e3ef81aa6.tgd": {
+      "bytes": 8904472,
+      "mtime_ns": 1465222630000000000,
+      "sha256": "11edb819a5d39daa58ce1ae78f385a5b633f6b13eeb5bbc943339385eb2021fd"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\e60f646c-1225-480a-85db-7e0456db04e3.eventmonitor": {
+      "bytes": 1832092,
+      "mtime_ns": 1465239838000000000,
+      "sha256": "0d47ed19f1886893a2430cd645e7c3a9cc3baea9f51501b6c9f164cf380ee4b6"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\e60f646c-1225-480a-85db-7e0456db04e3.tgd": {
+      "bytes": 10381568,
+      "mtime_ns": 1465239838000000000,
+      "sha256": "911d682c76fed62fb452530183eb8f4acb8e677b0c99aa51ef32fec0ddf20525"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\f3792ec4-4f79-4420-9fba-febd2cf8a444.eventmonitor": {
+      "bytes": 1619692,
+      "mtime_ns": 1465462692000000000,
+      "sha256": "a57296b0f58383c7c6ccf92200f314c65e23562705e0afc5a9354deeeb4fdbb1"
+    },
+    "Tobias\\original_data\\TobiasCervenka_VS\\GazeData\\f3792ec4-4f79-4420-9fba-febd2cf8a444.tgd": {
+      "bytes": 9177968,
+      "mtime_ns": 1465462692000000000,
+      "sha256": "9901e38e1199027a532f4457d6a9739e5ba293f997b18d4943e2c1faeba159c3"
+    },
+    "Tobias\\original_data\\tobis c\\database.db3": {
+      "bytes": 1803264,
+      "mtime_ns": 1742567604426963100,
+      "sha256": "addde6b627aebd3433cd8a33d63b6ad704d50dd614f0e848b4d36bdb23362ec9"
+    },
+    "Tobias\\original_data\\tobis c\\GazeData\\111f09e6-42d0-45f1-8cde-b9b2f1cd9498.eventmonitor": {
+      "bytes": 20560,
+      "mtime_ns": 1463064352000000000,
+      "sha256": "6d3c4a3d2d32a9aa32068f6dfdb8e21860f621dbcdf57b6e120c2e8ddd720f8f"
+    },
+    "Tobias\\original_data\\tobis c\\GazeData\\111f09e6-42d0-45f1-8cde-b9b2f1cd9498.tgd": {
+      "bytes": 116220,
+      "mtime_ns": 1463064352000000000,
+      "sha256": "1266f8e57069b2a718974a56b663c9c52b9818c9ad6d15f9af114e218a0c3881"
+    },
+    "Tobias\\reports\\phase_a\\native_file_linkage.csv": {
+      "bytes": 27203,
+      "mtime_ns": 1793967331979546900,
+      "sha256": "da0caa70ea373df7798aad3f19d8717dd562f8b77a8b5356f05187d1ea815d4a"
+    },
+    "Tobias\\reports\\phase_a\\recordings.csv": {
+      "bytes": 16143,
+      "mtime_ns": 1793967331977547300,
+      "sha256": "b0803e70812f36fa3c7505e23509688f4654a97becf2dd2e44f33bbea9015b75"
+    },
+    "Tobias\\reports\\phase_b\\frozen_tgd_core_reader.py": {
+      "bytes": 2319,
+      "mtime_ns": 1793969942501581300,
+      "sha256": "4cb7ca36031e0f325802871922f7b03228ef8507eba7d71a14845da4e1ea5f64"
+    },
+    "Tobias\\reports\\phase_b\\phase_c_freeze.json": {
+      "bytes": 909,
+      "mtime_ns": 1793970240521009400,
+      "sha256": "9ebfead56c5744aae56e78f1579aa03bf221e05673aa812e5301b8b5d1a4108a"
+    },
+    "Tobias\\reports\\phase_c\\protocol.json": {
+      "bytes": 7148,
+      "mtime_ns": 1793971569931296700,
+      "sha256": "0d754f5ae3c47395a42f5a1efa67802842e42801dc271a05b10f20de07e6a7bb"
+    },
+    "Tobias\\reports\\phase_c\\validation.json": {
+      "bytes": 139025,
+      "mtime_ns": 1793971582661689000,
+      "sha256": "30c8cf3c2b4b8c72fc3ed107dae989a3f47f31f6a4d10c98560cfaff52f8de92"
+    },
+    "Tobias\\reports\\phase_c\\verification.json": {
+      "bytes": 529,
+      "mtime_ns": 1793971804808707800,
+      "sha256": "98cde8490eae08e13ef493d37194a3352e154a62fe792d5f73fd918a8d4e78af"
+    },
+    "Tobias\\scripts\\recovery\\recover_phase_d.py": {
+      "bytes": 30605,
+      "mtime_ns": 1793972632340560500,
+      "sha256": "92305e52be5489e68d55abd24f67c2177046477672e44807a93bb989ade9f1dc"
+    },
+    "Tobias\\TobiasCervenka_PS_Data_Export.tsv": {
+      "bytes": 112771725,
+      "mtime_ns": 1698399810000000000,
+      "sha256": "53c0475310edfd6bb05c97aa5c718dcefc5f77f6f753259de2bc6e4669eef7aa"
+    }
+  },
+  "recordings": [
+    {
+      "project": "PS",
+      "recording_id": "8ee8f14b-a2f1-48dc-b763-28548d180dea",
+      "participant_id": "871a8c1c-cba4-4d23-b507-94bbae1f8a2e",
+      "recording_alias": "PS-R004",
+      "participant_alias": "PS-P009",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:8ee8f14b-a2f1-48dc-b763-28548d180dea",
+      "participant_key": "PS:871a8c1c-cba4-4d23-b507-94bbae1f8a2e",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 112847,
+      "duration_us": 1880444133,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "7551115d-d1e4-4a9a-92d1-295270a9d3d4",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 112847,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R004.parquet",
+      "output_sha256": "92ad13ec618717fadde0a46823925dc75a0d36c39471c363ea7f3320f6c19736",
+      "output_bytes": 1578718,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R004.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R004.eventmonitor.header.bin",
+      "source_tgd_sha256": "b0924084053d6b3b8ece924f185633c9835a04c81bb147cdda9d3403b657a041",
+      "source_eventmonitor_sha256": "5ba761dc48f70cacf678862dca291982d1f98660d7ac2416f85941f44ab47c41",
+      "validity_pairs": {
+        "0,0": 15545,
+        "0,4": 106,
+        "2,2": 2575,
+        "4,0": 122,
+        "4,4": 94499
+      },
+      "eventmonitor_words": {
+        "0": 112847
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16030,
+          "max_us": 16981,
+          "first": 12795,
+          "last": 1880419424,
+          "effective_hz": 60.01148807904995
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16523,
+          "max_us": 16825,
+          "first": 1464176311493328,
+          "last": 1464178191972225,
+          "effective_hz": 60.00918179939565
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 112847,
+      "tgd_sha256_reconstructed": "b0924084053d6b3b8ece924f185633c9835a04c81bb147cdda9d3403b657a041",
+      "eventmonitor_sha256_reconstructed": "5ba761dc48f70cacf678862dca291982d1f98660d7ac2416f85941f44ab47c41",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "PS",
+      "recording_id": "94fce396-35e7-477a-a205-87a0ced139d6",
+      "participant_id": "078d8c7f-ad9a-4a38-926f-26726e48d73a",
+      "recording_alias": "PS-R005",
+      "participant_alias": "PS-P002",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:94fce396-35e7-477a-a205-87a0ced139d6",
+      "participant_key": "PS:078d8c7f-ad9a-4a38-926f-26726e48d73a",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 104610,
+      "duration_us": 1743218245,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "22e12102-7e5f-412f-91cb-91ca812d91c2",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 104610,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R005.parquet",
+      "output_sha256": "3401afe2563a4cc9448fe41398fd08e8dd41a0733e7b48178d60f721d367f115",
+      "output_bytes": 4676272,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R005.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R005.eventmonitor.header.bin",
+      "source_tgd_sha256": "c747ace794f63b2378c7d6bb72355fe2e110a283d31b836dc420aade009acd3b",
+      "source_eventmonitor_sha256": "c898db0cade771169cef60161db7929bf5c6ea6636663a5dc708022d71b89939",
+      "validity_pairs": {
+        "0,0": 89246,
+        "0,4": 5481,
+        "1,3": 535,
+        "2,2": 25,
+        "3,1": 2414,
+        "4,0": 401,
+        "4,4": 6508
+      },
+      "eventmonitor_words": {
+        "0": 104610
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16534,
+          "max_us": 16808,
+          "first": 22143,
+          "last": 1743202748,
+          "effective_hz": 60.01041986122832
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16535,
+          "max_us": 16808,
+          "first": 1464082947162967,
+          "last": 1464084690379670,
+          "effective_hz": 60.00917718375029
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 104610,
+      "tgd_sha256_reconstructed": "c747ace794f63b2378c7d6bb72355fe2e110a283d31b836dc420aade009acd3b",
+      "eventmonitor_sha256_reconstructed": "c898db0cade771169cef60161db7929bf5c6ea6636663a5dc708022d71b89939",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "VS",
+      "recording_id": "7bc73da6-7396-401e-9b81-e048ad9e6588",
+      "participant_id": "7ef2ec06-29f7-44fa-9e00-0bd06ca3f927",
+      "recording_alias": "VS-R019",
+      "participant_alias": "VS-P024",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:7bc73da6-7396-401e-9b81-e048ad9e6588",
+      "participant_key": "VS:7ef2ec06-29f7-44fa-9e00-0bd06ca3f927",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 16466,
+      "duration_us": 274388150,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 16466,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R019.parquet",
+      "output_sha256": "eba6b27f6d9f86382249c503997bf6d9808579831087f2fd58776340073256a2",
+      "output_bytes": 710774,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R019.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R019.eventmonitor.header.bin",
+      "source_tgd_sha256": "03431d06fdac6bc2534cd0736b6ca5a6dde0a528326049712757192a523f783f",
+      "source_eventmonitor_sha256": "2f6770ba13ce670e7e14a9a284452c8c704a439c43cd1c3b630cce67aca63f56",
+      "validity_pairs": {
+        "0,0": 14773,
+        "0,4": 167,
+        "1,3": 40,
+        "2,2": 5,
+        "3,1": 162,
+        "4,0": 98,
+        "4,4": 1221
+      },
+      "eventmonitor_words": {
+        "0": 16466
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16534,
+          "max_us": 16789,
+          "first": 13443,
+          "last": 274374624,
+          "effective_hz": 60.0121341510044
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16555,
+          "max_us": 16790,
+          "first": 1464284245351226,
+          "last": 1464284519725948,
+          "effective_hz": 60.009172419316386
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 16466,
+      "tgd_sha256_reconstructed": "03431d06fdac6bc2534cd0736b6ca5a6dde0a528326049712757192a523f783f",
+      "eventmonitor_sha256_reconstructed": "2f6770ba13ce670e7e14a9a284452c8c704a439c43cd1c3b630cce67aca63f56",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "VS",
+      "recording_id": "a3502e0c-e5d5-4a76-b4f5-35dba3d7c5af",
+      "participant_id": "700d20e3-2049-4df0-9dd6-0bc2193a469e",
+      "recording_alias": "VS-R024",
+      "participant_alias": "VS-P020",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:a3502e0c-e5d5-4a76-b4f5-35dba3d7c5af",
+      "participant_key": "VS:700d20e3-2049-4df0-9dd6-0bc2193a469e",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 129208,
+      "duration_us": 2153114595,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 129208,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R024.parquet",
+      "output_sha256": "c95f0276af9dd0d75ec7dc8823c0b19fc855bc701c975bbde797eefb451831b9",
+      "output_bytes": 5256695,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R024.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R024.eventmonitor.header.bin",
+      "source_tgd_sha256": "b8ba1c7042c22fc385e531daa7bf66e694a34ab98a854995ccb4ae1a78046296",
+      "source_eventmonitor_sha256": "fe95757d9fb342d21801bb599d2054938c4874389dc929c6eeead01bed1a4205",
+      "validity_pairs": {
+        "0,0": 91422,
+        "0,4": 3289,
+        "1,3": 2124,
+        "2,2": 700,
+        "3,1": 6327,
+        "4,0": 3412,
+        "4,4": 21934
+      },
+      "eventmonitor_words": {
+        "0": 129208
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16494,
+          "max_us": 16852,
+          "first": 15489,
+          "last": 2153099020,
+          "effective_hz": 60.01021239523846
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16494,
+          "max_us": 16852,
+          "first": 1465471038357282,
+          "last": 1465473191478148,
+          "effective_hz": 60.00917182138348
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 129208,
+      "tgd_sha256_reconstructed": "b8ba1c7042c22fc385e531daa7bf66e694a34ab98a854995ccb4ae1a78046296",
+      "eventmonitor_sha256_reconstructed": "fe95757d9fb342d21801bb599d2054938c4874389dc929c6eeead01bed1a4205",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "VS",
+      "recording_id": "54f2434e-f90d-4249-9263-9a5bcac9f8d6",
+      "participant_id": "a1a7b80b-b165-4900-bcde-1f2277f29564",
+      "recording_alias": "VS-R015",
+      "participant_alias": "VS-P027",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:54f2434e-f90d-4249-9263-9a5bcac9f8d6",
+      "participant_key": "VS:a1a7b80b-b165-4900-bcde-1f2277f29564",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 160391,
+      "duration_us": 2672735155,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 160391,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R015.parquet",
+      "output_sha256": "06ef41b720cf7f24eedcc6b4e64a5c4409024bdbf52df9c53b8efaf105987d00",
+      "output_bytes": 6899991,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R015.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R015.eventmonitor.header.bin",
+      "source_tgd_sha256": "cb208296d20c5a1614c99ee89172456935ab53d805a1bd45c2fdc0845220eb63",
+      "source_eventmonitor_sha256": "137b247071ba888995aafa09988fb28461cc98d8ad5c94682089804468c642b2",
+      "validity_pairs": {
+        "0,0": 129416,
+        "0,4": 5203,
+        "1,3": 2088,
+        "2,2": 193,
+        "3,1": 1650,
+        "4,0": 4095,
+        "4,4": 17746
+      },
+      "eventmonitor_words": {
+        "0": 160391
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16212,
+          "max_us": 17031,
+          "first": 17897,
+          "last": 2672710748,
+          "effective_hz": 60.01063681522153
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16470,
+          "max_us": 16860,
+          "first": 1465402857343018,
+          "last": 1465405530100952,
+          "effective_hz": 60.009175526031754
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 160391,
+      "tgd_sha256_reconstructed": "cb208296d20c5a1614c99ee89172456935ab53d805a1bd45c2fdc0845220eb63",
+      "eventmonitor_sha256_reconstructed": "137b247071ba888995aafa09988fb28461cc98d8ad5c94682089804468c642b2",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "VS",
+      "recording_id": "a7aa5357-2865-45cd-8810-ee83bc0509c4",
+      "participant_id": "5caede3f-2501-467a-af4e-6a552abcc9c0",
+      "recording_alias": "VS-R026",
+      "participant_alias": "VS-P019",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:a7aa5357-2865-45cd-8810-ee83bc0509c4",
+      "participant_key": "VS:5caede3f-2501-467a-af4e-6a552abcc9c0",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 17616,
+      "duration_us": 293557600,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 17616,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R026.parquet",
+      "output_sha256": "af358e5309d3f794fa3ef51eaa45d91d710a88fc8e39b8242be8b1a56828815b",
+      "output_bytes": 759386,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R026.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R026.eventmonitor.header.bin",
+      "source_tgd_sha256": "4fb7b73848e64667f5bdf1dda8bfe95a566ee81cfc24cfbe68b6ac39ef476a3d",
+      "source_eventmonitor_sha256": "98042964b14822a06a8ef94036babbd02e0dac0dc5104f2bcf1d8c4b7b18fd63",
+      "validity_pairs": {
+        "0,0": 15986,
+        "0,4": 154,
+        "1,3": 3,
+        "2,2": 8,
+        "3,1": 189,
+        "4,0": 106,
+        "4,4": 1170
+      },
+      "eventmonitor_words": {
+        "0": 17616
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15675,
+          "max_us": 16961,
+          "first": 12946,
+          "last": 293536718,
+          "effective_hz": 60.012175095651195
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16539,
+          "max_us": 16791,
+          "first": 1464283575643068,
+          "last": 1464283869181447,
+          "effective_hz": 60.00918878140974
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 17616,
+      "tgd_sha256_reconstructed": "4fb7b73848e64667f5bdf1dda8bfe95a566ee81cfc24cfbe68b6ac39ef476a3d",
+      "eventmonitor_sha256_reconstructed": "98042964b14822a06a8ef94036babbd02e0dac0dc5104f2bcf1d8c4b7b18fd63",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "VS",
+      "recording_id": "7384c321-d0a7-48a7-af88-a898f420900e",
+      "participant_id": "3ee6a825-20fc-44d9-b40d-46b7c01b223b",
+      "recording_alias": "VS-R018",
+      "participant_alias": "VS-P014",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:7384c321-d0a7-48a7-af88-a898f420900e",
+      "participant_key": "VS:3ee6a825-20fc-44d9-b40d-46b7c01b223b",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 129706,
+      "duration_us": 2161396373,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 129706,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R018.parquet",
+      "output_sha256": "9d17609dc0f973d79c88154c62fc80c29fbf251b3366212cbd8737bcad4d2e2e",
+      "output_bytes": 5903056,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R018.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R018.eventmonitor.header.bin",
+      "source_tgd_sha256": "8f4cff34dd08b8fdffc2d7bcd626f398491eb7b5a2e3c543b428e66e2102d3c2",
+      "source_eventmonitor_sha256": "b1c2a8347834b4ca9c72054fa10e207f0717c52a5b5738377ea90dbb048680d3",
+      "validity_pairs": {
+        "0,0": 121058,
+        "0,4": 1968,
+        "1,3": 40,
+        "2,2": 70,
+        "3,1": 101,
+        "4,0": 984,
+        "4,4": 5485
+      },
+      "eventmonitor_words": {
+        "0": 129706
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16487,
+          "max_us": 16803,
+          "first": 20980,
+          "last": 2161371896,
+          "effective_hz": 60.011078737757366
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16488,
+          "max_us": 16803,
+          "first": 1464934782779969,
+          "last": 1464936944199100,
+          "effective_hz": 60.00918477111416
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 129706,
+      "tgd_sha256_reconstructed": "8f4cff34dd08b8fdffc2d7bcd626f398491eb7b5a2e3c543b428e66e2102d3c2",
+      "eventmonitor_sha256_reconstructed": "b1c2a8347834b4ca9c72054fa10e207f0717c52a5b5738377ea90dbb048680d3",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "VS",
+      "recording_id": "e60f646c-1225-480a-85db-7e0456db04e3",
+      "participant_id": "f06ef113-bcf0-45c5-9857-731230c8eedb",
+      "recording_alias": "VS-R038",
+      "participant_alias": "VS-P036",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:e60f646c-1225-480a-85db-7e0456db04e3",
+      "participant_key": "VS:f06ef113-bcf0-45c5-9857-731230c8eedb",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 152651,
+      "duration_us": 2543753393,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 152651,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R038.parquet",
+      "output_sha256": "bae5382ac98f2f494145b22a10ee214d29609468fa1378d0745bdb0ecafd0515",
+      "output_bytes": 6708003,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R038.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R038.eventmonitor.header.bin",
+      "source_tgd_sha256": "911d682c76fed62fb452530183eb8f4acb8e677b0c99aa51ef32fec0ddf20525",
+      "source_eventmonitor_sha256": "0d47ed19f1886893a2430cd645e7c3a9cc3baea9f51501b6c9f164cf380ee4b6",
+      "validity_pairs": {
+        "0,0": 129285,
+        "0,4": 5950,
+        "1,3": 48,
+        "2,2": 34,
+        "3,1": 888,
+        "4,0": 3032,
+        "4,4": 13414
+      },
+      "eventmonitor_words": {
+        "0": 152651
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15887,
+          "max_us": 16991,
+          "first": 23105,
+          "last": 2543740586,
+          "effective_hz": 60.01059517819935
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16469,
+          "max_us": 16867,
+          "first": 1465237459682401,
+          "last": 1465240003461527,
+          "effective_hz": 60.00914090369024
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 152651,
+      "tgd_sha256_reconstructed": "911d682c76fed62fb452530183eb8f4acb8e677b0c99aa51ef32fec0ddf20525",
+      "eventmonitor_sha256_reconstructed": "0d47ed19f1886893a2430cd645e7c3a9cc3baea9f51501b6c9f164cf380ee4b6",
+      "full_byte_roundtrip_pass": true,
+      "pilot": true
+    },
+    {
+      "project": "PS",
+      "recording_id": "3741b9e6-c3a1-4152-b399-37cd01c6fa58",
+      "participant_id": "4936da3f-e636-4d37-973a-b9c34873b27e",
+      "recording_alias": "PS-R001",
+      "participant_alias": "PS-P008",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:3741b9e6-c3a1-4152-b399-37cd01c6fa58",
+      "participant_key": "PS:4936da3f-e636-4d37-973a-b9c34873b27e",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 4336,
+      "duration_us": 72267094,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "7e614d7d-6ca5-46a4-8fda-da835978f724",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 4336,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R001.parquet",
+      "output_sha256": "fdd259ce8d90bd52ed734d66b0f7049a51db71850e5e8fab5c526b327a0ed682",
+      "output_bytes": 196691,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R001.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R001.eventmonitor.header.bin",
+      "source_tgd_sha256": "a4b0d7f2224a2d56f3a4ea62c610a2e87226f3ca8fc16daaa97c6d22483d4446",
+      "source_eventmonitor_sha256": "5f4c8d5110425bdeaa6f46e9823ab3f6be7567004e40b36a313c71e874597d45",
+      "validity_pairs": {
+        "0,0": 3909,
+        "0,4": 54,
+        "1,3": 2,
+        "3,1": 31,
+        "4,0": 67,
+        "4,4": 273
+      },
+      "eventmonitor_words": {
+        "0": 4336
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16325,
+          "max_us": 17016,
+          "first": 13036,
+          "last": 72251096,
+          "effective_hz": 60.00991720984755
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16326,
+          "max_us": 17016,
+          "first": 1464087667828876,
+          "last": 1464087740067859,
+          "effective_hz": 60.00915046104677
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 4336,
+      "tgd_sha256_reconstructed": "a4b0d7f2224a2d56f3a4ea62c610a2e87226f3ca8fc16daaa97c6d22483d4446",
+      "eventmonitor_sha256_reconstructed": "5f4c8d5110425bdeaa6f46e9823ab3f6be7567004e40b36a313c71e874597d45",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "PS",
+      "recording_id": "4d5dda83-d14d-4ca4-8f8c-cd0218927aa0",
+      "participant_id": "23efddb9-0100-4222-854f-5a643b0d7d3c",
+      "recording_alias": "PS-R002",
+      "participant_alias": "PS-P005",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:4d5dda83-d14d-4ca4-8f8c-cd0218927aa0",
+      "participant_key": "PS:23efddb9-0100-4222-854f-5a643b0d7d3c",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 5116,
+      "duration_us": 85261924,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "2b5fb9ad-8004-43a7-84e9-3699398cb9e1",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 5116,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R002.parquet",
+      "output_sha256": "019760cfac61971cf760e2e5b71a7215362d54e13cdfda5dc113a2b582d30bd5",
+      "output_bytes": 237261,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R002.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R002.eventmonitor.header.bin",
+      "source_tgd_sha256": "5ed616e31f78098c627121e921cd03036fe3d13f12b5acab34c4673df15b9758",
+      "source_eventmonitor_sha256": "c342ae0f78614fa1d00c2b99c33ddb995a65bb0826e321e7828cca40d42c41a3",
+      "validity_pairs": {
+        "0,0": 4814,
+        "0,4": 52,
+        "2,2": 1,
+        "3,1": 24,
+        "4,0": 4,
+        "4,4": 221
+      },
+      "eventmonitor_words": {
+        "0": 5116
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16553,
+          "max_us": 16789,
+          "first": 13210,
+          "last": 85248359,
+          "effective_hz": 60.010454137881545
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16554,
+          "max_us": 16790,
+          "first": 1464087378315675,
+          "last": 1464087463552623,
+          "effective_hz": 60.00918756499822
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 5116,
+      "tgd_sha256_reconstructed": "5ed616e31f78098c627121e921cd03036fe3d13f12b5acab34c4673df15b9758",
+      "eventmonitor_sha256_reconstructed": "c342ae0f78614fa1d00c2b99c33ddb995a65bb0826e321e7828cca40d42c41a3",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "PS",
+      "recording_id": "72a8b6cd-a1a3-425d-b74f-ba850d4470ca",
+      "participant_id": "9b5aa528-2ac9-4ee3-9434-dd80ecf460bd",
+      "recording_alias": "PS-R003",
+      "participant_alias": "PS-P011",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:72a8b6cd-a1a3-425d-b74f-ba850d4470ca",
+      "participant_key": "PS:9b5aa528-2ac9-4ee3-9434-dd80ecf460bd",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 7727,
+      "duration_us": 128782515,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "dde7cb49-be50-4a37-9a46-dba50e1771ff",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 7727,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R003.parquet",
+      "output_sha256": "77501b8cda4a70cce14a9ccd613426323e719ffb0116889dd98c8079f88979d2",
+      "output_bytes": 285679,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R003.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R003.eventmonitor.header.bin",
+      "source_tgd_sha256": "63937ea0a4aafa12dff9936c4a0dfda952d21884ae03b0397d07ea5471067dec",
+      "source_eventmonitor_sha256": "2f413eddb3f62d57ba5ca0a4fd0567ecba74d2e9660b0e09a994772fedc6ed60",
+      "validity_pairs": {
+        "0,0": 5590,
+        "0,4": 56,
+        "1,3": 5,
+        "2,2": 10,
+        "3,1": 50,
+        "4,0": 78,
+        "4,4": 1938
+      },
+      "eventmonitor_words": {
+        "0": 7727
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16570,
+          "max_us": 16773,
+          "first": 25434,
+          "last": 128769806,
+          "effective_hz": 60.01039020175577
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16571,
+          "max_us": 16774,
+          "first": 1464079414863184,
+          "last": 1464079543610103,
+          "effective_hz": 60.00920301634558
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 7727,
+      "tgd_sha256_reconstructed": "63937ea0a4aafa12dff9936c4a0dfda952d21884ae03b0397d07ea5471067dec",
+      "eventmonitor_sha256_reconstructed": "2f413eddb3f62d57ba5ca0a4fd0567ecba74d2e9660b0e09a994772fedc6ed60",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "PS",
+      "recording_id": "950ca83e-424b-4927-af97-230b89002261",
+      "participant_id": "07b78f0a-b678-4efe-bbd6-6784dafe6884",
+      "recording_alias": "PS-R006",
+      "participant_alias": "PS-P003",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:950ca83e-424b-4927-af97-230b89002261",
+      "participant_key": "PS:07b78f0a-b678-4efe-bbd6-6784dafe6884",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 4523,
+      "duration_us": 75392290,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "2b5fb9ad-8004-43a7-84e9-3699398cb9e1",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 4523,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R006.parquet",
+      "output_sha256": "2947237a21732ec4ae826c179677aa77c791eb34cfa46d289fc22a518f52d34c",
+      "output_bytes": 208326,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R006.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R006.eventmonitor.header.bin",
+      "source_tgd_sha256": "9c5d02add2acd771a4f3fd2f8775d63a70874e7e8ec5be824a699287419720c6",
+      "source_eventmonitor_sha256": "a756dd297e95530e7401ed294d2e9b37f5f34790877d416fb66735929c337a77",
+      "validity_pairs": {
+        "0,0": 4036,
+        "0,4": 53,
+        "1,3": 170,
+        "2,2": 3,
+        "4,0": 56,
+        "4,4": 205
+      },
+      "eventmonitor_words": {
+        "0": 4523
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16538,
+          "max_us": 16782,
+          "first": 13071,
+          "last": 75366606,
+          "effective_hz": 60.01045604562547
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16538,
+          "max_us": 16782,
+          "first": 1464087955461406,
+          "last": 1464088030816542,
+          "effective_hz": 60.009181059669245
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 4523,
+      "tgd_sha256_reconstructed": "9c5d02add2acd771a4f3fd2f8775d63a70874e7e8ec5be824a699287419720c6",
+      "eventmonitor_sha256_reconstructed": "a756dd297e95530e7401ed294d2e9b37f5f34790877d416fb66735929c337a77",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "PS",
+      "recording_id": "d34c7bea-faea-432b-a289-6199794e138d",
+      "participant_id": "ae9767fe-264a-4fbe-90b6-644cfe11390a",
+      "recording_alias": "PS-R007",
+      "participant_alias": "PS-P013",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:d34c7bea-faea-432b-a289-6199794e138d",
+      "participant_key": "PS:ae9767fe-264a-4fbe-90b6-644cfe11390a",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 4724,
+      "duration_us": 78728958,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "7551115d-d1e4-4a9a-92d1-295270a9d3d4",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 4724,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R007.parquet",
+      "output_sha256": "62950767eff891921429524dce213d6a8558e771df5d4986aee82caaf8cd44c9",
+      "output_bytes": 211500,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R007.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R007.eventmonitor.header.bin",
+      "source_tgd_sha256": "935f4bbaf0300f02f174521bd1d4854c52ba4798943e65e270b04f44b126aad6",
+      "source_eventmonitor_sha256": "a5dd938bf57143586757cc8ade372c5e07d5cebaae971bcf9f294ba9c830aa3b",
+      "validity_pairs": {
+        "0,0": 4103,
+        "0,4": 59,
+        "1,3": 3,
+        "3,1": 162,
+        "4,0": 45,
+        "4,4": 352
+      },
+      "eventmonitor_words": {
+        "0": 4724
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16542,
+          "max_us": 16779,
+          "first": 12603,
+          "last": 78715454,
+          "effective_hz": 60.010532528230776
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16542,
+          "max_us": 16779,
+          "first": 1464087533456487,
+          "last": 1464087612161057,
+          "effective_hz": 60.009221827906565
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 4724,
+      "tgd_sha256_reconstructed": "935f4bbaf0300f02f174521bd1d4854c52ba4798943e65e270b04f44b126aad6",
+      "eventmonitor_sha256_reconstructed": "a5dd938bf57143586757cc8ade372c5e07d5cebaae971bcf9f294ba9c830aa3b",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "PS",
+      "recording_id": "d93c2aa0-0fce-4b52-a1fb-15dac4692bdc",
+      "participant_id": "471841a4-e005-4152-9c5b-357cbfdce750",
+      "recording_alias": "PS-R008",
+      "participant_alias": "PS-P007",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:d93c2aa0-0fce-4b52-a1fb-15dac4692bdc",
+      "participant_key": "PS:471841a4-e005-4152-9c5b-357cbfdce750",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 36125,
+      "duration_us": 602009847,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "13bb98de-7012-4536-9c86-9d83f2c48633",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 36125,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R008.parquet",
+      "output_sha256": "53558424d53467bb5d9a8ca65fbf2709e60ea24862d77fc2f37ccaa5518f762d",
+      "output_bytes": 1669208,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R008.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R008.eventmonitor.header.bin",
+      "source_tgd_sha256": "41c67a094fbbfbbac56e474db53b4701badabc65d046f76483b128f4a90b21ab",
+      "source_eventmonitor_sha256": "66dd2829f1e1cbee3dce0fa166431e87c152b725057ee2fe2789287ec8e7b1a0",
+      "validity_pairs": {
+        "0,0": 33013,
+        "0,4": 273,
+        "1,3": 244,
+        "2,2": 18,
+        "3,1": 232,
+        "4,0": 192,
+        "4,4": 2153
+      },
+      "eventmonitor_words": {
+        "0": 36125
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16498,
+          "max_us": 16839,
+          "first": 24067,
+          "last": 601985468,
+          "effective_hz": 60.01049226742696
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16498,
+          "max_us": 16839,
+          "first": 1464078657468411,
+          "last": 1464079259442362,
+          "effective_hz": 60.00924116399183
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 36125,
+      "tgd_sha256_reconstructed": "41c67a094fbbfbbac56e474db53b4701badabc65d046f76483b128f4a90b21ab",
+      "eventmonitor_sha256_reconstructed": "66dd2829f1e1cbee3dce0fa166431e87c152b725057ee2fe2789287ec8e7b1a0",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "PS",
+      "recording_id": "ed91de4b-f9fe-4d85-9a86-892c66ae7ef2",
+      "participant_id": "ad9b977f-9169-4520-abf0-cbfe5453494d",
+      "recording_alias": "PS-R009",
+      "participant_alias": "PS-P012",
+      "test_id": "a49ecc41-2761-4296-a0db-8301e1719d8c",
+      "test_label": "Main_PS",
+      "recording_key": "PS:ed91de4b-f9fe-4d85-9a86-892c66ae7ef2",
+      "participant_key": "PS:ad9b977f-9169-4520-abf0-cbfe5453494d",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 4378,
+      "duration_us": 72970078,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b5d41074-f8c0-40a2-95e9-3933689285f5",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "PS external TSV validation, phases B+C",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 4378,
+      "output": "derived\\tgd_core\\v1\\samples\\PS\\PS-R009.parquet",
+      "output_sha256": "75281d2c7671cb7af45d024580674e1466b843a013e10b264878a270a42dcb5f",
+      "output_bytes": 201091,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\PS\\PS-R009.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\PS\\PS-R009.eventmonitor.header.bin",
+      "source_tgd_sha256": "863cfbd6e3d005abfff8b7c22cfda3386910238ef9aa00396f336564012c62ca",
+      "source_eventmonitor_sha256": "490b2a01bf68799d1449b085c77e608ff79595710350ae06bb60ade22f2d8954",
+      "validity_pairs": {
+        "0,0": 4110,
+        "0,4": 48,
+        "1,3": 10,
+        "3,1": 2,
+        "4,0": 16,
+        "4,4": 192
+      },
+      "eventmonitor_words": {
+        "0": 4378
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15471,
+          "max_us": 17570,
+          "first": 13809,
+          "last": 72951095,
+          "effective_hz": 60.010458848167175
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16541,
+          "max_us": 16795,
+          "first": 1464087799039883,
+          "last": 1464087871978644,
+          "effective_hz": 60.00924529003173
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 4378,
+      "tgd_sha256_reconstructed": "863cfbd6e3d005abfff8b7c22cfda3386910238ef9aa00396f336564012c62ca",
+      "eventmonitor_sha256_reconstructed": "490b2a01bf68799d1449b085c77e608ff79595710350ae06bb60ade22f2d8954",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "073f6ba2-d705-4ece-ad48-661d84e12e81",
+      "participant_id": "b1562aa1-2872-44fd-acd0-70050a9bf5f8",
+      "recording_alias": "VS-R001",
+      "participant_alias": "VS-P031",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:073f6ba2-d705-4ece-ad48-661d84e12e81",
+      "participant_key": "VS:b1562aa1-2872-44fd-acd0-70050a9bf5f8",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 111921,
+      "duration_us": 1865007662,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 111921,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R001.parquet",
+      "output_sha256": "97c983667dec753406c9042fd2b5b559ebc6909a9259d2dbc8376c12919476b5",
+      "output_bytes": 2894935,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R001.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R001.eventmonitor.header.bin",
+      "source_tgd_sha256": "921dcdfcda81ba01b2d6a222fa0e8e5ad5a5f22844b86b739d7fb558b6d68c82",
+      "source_eventmonitor_sha256": "2cc6800b12906c2ee22aba30c3e1772342351722f6c96d56fab720887ffc5a52",
+      "validity_pairs": {
+        "0,0": 28840,
+        "0,4": 2663,
+        "1,3": 4166,
+        "2,2": 1684,
+        "3,1": 8346,
+        "4,0": 11436,
+        "4,4": 54786
+      },
+      "eventmonitor_words": {
+        "0": 111921
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16528,
+          "max_us": 16807,
+          "first": 15883,
+          "last": 1864979566,
+          "effective_hz": 60.01189246750603
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16529,
+          "max_us": 16808,
+          "first": 1465304747472297,
+          "last": 1465306612521487,
+          "effective_hz": 60.009141099383015
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 111921,
+      "tgd_sha256_reconstructed": "921dcdfcda81ba01b2d6a222fa0e8e5ad5a5f22844b86b739d7fb558b6d68c82",
+      "eventmonitor_sha256_reconstructed": "2cc6800b12906c2ee22aba30c3e1772342351722f6c96d56fab720887ffc5a52",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "1ab10d98-9d2b-46a5-a428-fdcbf0cd2c65",
+      "participant_id": "58b4ef59-c82f-4521-90a3-46ebd47a8dd5",
+      "recording_alias": "VS-R002",
+      "participant_alias": "VS-P018",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:1ab10d98-9d2b-46a5-a428-fdcbf0cd2c65",
+      "participant_key": "VS:58b4ef59-c82f-4521-90a3-46ebd47a8dd5",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 20494,
+      "duration_us": 341507240,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 20494,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R002.parquet",
+      "output_sha256": "540bf2928b4a1e60454a13e8708053a76cf89a851e275c2f8f20b5e3139dfe29",
+      "output_bytes": 894186,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R002.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R002.eventmonitor.header.bin",
+      "source_tgd_sha256": "7edb415bf2924753604a2a03f4442a4f77c1d7d6ad99f0fab4dca71ad20452e6",
+      "source_eventmonitor_sha256": "750d1c3dc7c795e383bf1c31ec29facd93055015fc42eaf35b623be9e8ecd6a1",
+      "validity_pairs": {
+        "0,0": 18552,
+        "0,4": 206,
+        "1,3": 5,
+        "2,2": 11,
+        "3,1": 229,
+        "4,0": 98,
+        "4,4": 1393
+      },
+      "eventmonitor_words": {
+        "0": 20494
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15616,
+          "max_us": 17474,
+          "first": 11082,
+          "last": 341491922,
+          "effective_hz": 60.012151779877314
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16515,
+          "max_us": 16819,
+          "first": 1464282787022035,
+          "last": 1464283128519663,
+          "effective_hz": 60.00920158660663
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 20494,
+      "tgd_sha256_reconstructed": "7edb415bf2924753604a2a03f4442a4f77c1d7d6ad99f0fab4dca71ad20452e6",
+      "eventmonitor_sha256_reconstructed": "750d1c3dc7c795e383bf1c31ec29facd93055015fc42eaf35b623be9e8ecd6a1",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "1ec4b63f-1371-4f42-862e-a79b799012c6",
+      "participant_id": "14d766eb-6cdf-4486-b540-7e310998cdfc",
+      "recording_alias": "VS-R003",
+      "participant_alias": "VS-P005",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:1ec4b63f-1371-4f42-862e-a79b799012c6",
+      "participant_key": "VS:14d766eb-6cdf-4486-b540-7e310998cdfc",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 131217,
+      "duration_us": 2186602778,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 131217,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R003.parquet",
+      "output_sha256": "9c188c44c66f187aa6931d4ed5e2ba85fdcdbe0ba2db08fe879c519f30749138",
+      "output_bytes": 5078889,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R003.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R003.eventmonitor.header.bin",
+      "source_tgd_sha256": "2576b1fc358f1649b7dfb191d513607abbe4a7adddbb3b6641e1c35f9d242f71",
+      "source_eventmonitor_sha256": "b31726f0ab5f71bb2e232d503cf4f22c615924ae3b7baa2c6fdbf33df3a45eb8",
+      "validity_pairs": {
+        "0,0": 96040,
+        "0,4": 1548,
+        "1,3": 308,
+        "2,2": 10,
+        "3,1": 2160,
+        "4,0": 2016,
+        "4,4": 29135
+      },
+      "eventmonitor_words": {
+        "0": 131217
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15544,
+          "max_us": 17166,
+          "first": 15847,
+          "last": 2186577701,
+          "effective_hz": 60.0101935190899
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16511,
+          "max_us": 16817,
+          "first": 1465492589232316,
+          "last": 1465494775831992,
+          "effective_hz": 60.00915551219536
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 131217,
+      "tgd_sha256_reconstructed": "2576b1fc358f1649b7dfb191d513607abbe4a7adddbb3b6641e1c35f9d242f71",
+      "eventmonitor_sha256_reconstructed": "b31726f0ab5f71bb2e232d503cf4f22c615924ae3b7baa2c6fdbf33df3a45eb8",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "2027c866-c309-4fb4-a8e4-d4e138b9342d",
+      "participant_id": "ab58330c-0be1-4a5b-b023-533a11b7087b",
+      "recording_alias": "VS-R004",
+      "participant_alias": "VS-P029",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:2027c866-c309-4fb4-a8e4-d4e138b9342d",
+      "participant_key": "VS:ab58330c-0be1-4a5b-b023-533a11b7087b",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 116837,
+      "duration_us": 1946931788,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 116837,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R004.parquet",
+      "output_sha256": "65fe43e61f475ebd7abf1c504b62623d762c9a2cfa05855566c0be15afa7e467",
+      "output_bytes": 5315122,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R004.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R004.eventmonitor.header.bin",
+      "source_tgd_sha256": "7c2fe35447f020d57d7f1c635fcd7452eaa54ddd0b5a13b4c15f5db3f8712247",
+      "source_eventmonitor_sha256": "50176d96b50a5046981f4ff10e40a6a4624066e322838548478df8d745597348",
+      "validity_pairs": {
+        "0,0": 106907,
+        "0,4": 1126,
+        "1,3": 1718,
+        "2,2": 32,
+        "3,1": 646,
+        "4,0": 1366,
+        "4,4": 5042
+      },
+      "eventmonitor_words": {
+        "0": 116837
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15794,
+          "max_us": 16994,
+          "first": 9787,
+          "last": 1946909695,
+          "effective_hz": 60.01130285121982
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16445,
+          "max_us": 16898,
+          "first": 1465885118391288,
+          "last": 1465887065360074,
+          "effective_hz": 60.00917982873096
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 116837,
+      "tgd_sha256_reconstructed": "7c2fe35447f020d57d7f1c635fcd7452eaa54ddd0b5a13b4c15f5db3f8712247",
+      "eventmonitor_sha256_reconstructed": "50176d96b50a5046981f4ff10e40a6a4624066e322838548478df8d745597348",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "2a249d89-ffc3-4f47-847b-7e2179edec62",
+      "participant_id": "bf5e3e94-66cd-4261-a623-b5180b1be76e",
+      "recording_alias": "VS-R005",
+      "participant_alias": "VS-P033",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:2a249d89-ffc3-4f47-847b-7e2179edec62",
+      "participant_key": "VS:bf5e3e94-66cd-4261-a623-b5180b1be76e",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 145068,
+      "duration_us": 2417403272,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 145068,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R005.parquet",
+      "output_sha256": "54c830bd01cffe5ebb6dae3a7f2d4b8807aeed0bb08af1b4ca3c9562140fb058",
+      "output_bytes": 6697241,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R005.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R005.eventmonitor.header.bin",
+      "source_tgd_sha256": "e1dc0406afa1d87fa15fc2f685a605cda7b2546e809f80d324a4f241394b8e72",
+      "source_eventmonitor_sha256": "1488d007d17380294df734084c848f48e0fedf141f70023dc99382ad72a75460",
+      "validity_pairs": {
+        "0,0": 139651,
+        "0,4": 177,
+        "1,3": 36,
+        "2,2": 15,
+        "3,1": 114,
+        "4,0": 870,
+        "4,4": 4205
+      },
+      "eventmonitor_words": {
+        "0": 145068
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15778,
+          "max_us": 17227,
+          "first": 22179,
+          "last": 2417377242,
+          "effective_hz": 60.01062989065748
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16503,
+          "max_us": 16830,
+          "first": 1465213786957365,
+          "last": 1465216204371186,
+          "effective_hz": 60.009171263855364
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 145068,
+      "tgd_sha256_reconstructed": "e1dc0406afa1d87fa15fc2f685a605cda7b2546e809f80d324a4f241394b8e72",
+      "eventmonitor_sha256_reconstructed": "1488d007d17380294df734084c848f48e0fedf141f70023dc99382ad72a75460",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "2b07559f-a441-48e2-beed-8154f196df1f",
+      "participant_id": "030d3394-8e6c-483d-9599-be4428593dce",
+      "recording_alias": "VS-R006",
+      "participant_alias": "VS-P001",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:2b07559f-a441-48e2-beed-8154f196df1f",
+      "participant_key": "VS:030d3394-8e6c-483d-9599-be4428593dce",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 84724,
+      "duration_us": 1411840899,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 84724,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R006.parquet",
+      "output_sha256": "9fea112664f1ff8ee07675af9a8c16a7360522aae97a894ab788fe000704002c",
+      "output_bytes": 3656432,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R006.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R006.eventmonitor.header.bin",
+      "source_tgd_sha256": "d826c16e3e3e1bf7157afc6e1aa2e9b9e507fd7acec9246be5ff1b03ef5485bb",
+      "source_eventmonitor_sha256": "fddffafcb1ae0d870e5507d21a0928fe2ff3ac90031b99b1d21e2ba14767e9bd",
+      "validity_pairs": {
+        "0,0": 69957,
+        "0,4": 2877,
+        "1,3": 569,
+        "2,2": 75,
+        "3,1": 1121,
+        "4,0": 3992,
+        "4,4": 6133
+      },
+      "eventmonitor_words": {
+        "0": 84724
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16533,
+          "max_us": 16849,
+          "first": 20473,
+          "last": 1411820904,
+          "effective_hz": 60.010606414101595
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16534,
+          "max_us": 16807,
+          "first": 1465223991845294,
+          "last": 1465225403679939,
+          "effective_hz": 60.00915213410137
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 84724,
+      "tgd_sha256_reconstructed": "d826c16e3e3e1bf7157afc6e1aa2e9b9e507fd7acec9246be5ff1b03ef5485bb",
+      "eventmonitor_sha256_reconstructed": "fddffafcb1ae0d870e5507d21a0928fe2ff3ac90031b99b1d21e2ba14767e9bd",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "3df6731c-4db5-4afc-834d-74f5ba1f8b04",
+      "participant_id": "f0e45593-1fcb-4230-a707-8b0e31c56316",
+      "recording_alias": "VS-R007",
+      "participant_alias": "VS-P037",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:3df6731c-4db5-4afc-834d-74f5ba1f8b04",
+      "participant_key": "VS:f0e45593-1fcb-4230-a707-8b0e31c56316",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 150531,
+      "duration_us": 2508446364,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 150531,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R007.parquet",
+      "output_sha256": "757b3340733d464f9b032f288af636dcabd621e4d79cfed98675a44ef4f61cf0",
+      "output_bytes": 6233260,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R007.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R007.eventmonitor.header.bin",
+      "source_tgd_sha256": "cbd8803ad405acc078b953f121da88eaea46c67cc1eee0c72dfeca9354336387",
+      "source_eventmonitor_sha256": "1a1831a05054559b84ec5ed8e71484fb0521c72728e0596424128d1f28a96047",
+      "validity_pairs": {
+        "0,0": 115518,
+        "0,4": 936,
+        "1,3": 1054,
+        "2,2": 1703,
+        "3,1": 1203,
+        "4,0": 5384,
+        "4,4": 24733
+      },
+      "eventmonitor_words": {
+        "0": 150531
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16493,
+          "max_us": 16847,
+          "first": 15442,
+          "last": 2508422906,
+          "effective_hz": 60.01018660658873
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16493,
+          "max_us": 16847,
+          "first": 1465483181459213,
+          "last": 1465485689910111,
+          "effective_hz": 60.00914752607607
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 150531,
+      "tgd_sha256_reconstructed": "cbd8803ad405acc078b953f121da88eaea46c67cc1eee0c72dfeca9354336387",
+      "eventmonitor_sha256_reconstructed": "1a1831a05054559b84ec5ed8e71484fb0521c72728e0596424128d1f28a96047",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "412e11b3-6b70-406c-b096-1ccb064d7d60",
+      "participant_id": "b3cfcf70-00a6-405b-a0cf-da1ae81b9f2b",
+      "recording_alias": "VS-R008",
+      "participant_alias": "VS-P032",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:412e11b3-6b70-406c-b096-1ccb064d7d60",
+      "participant_key": "VS:b3cfcf70-00a6-405b-a0cf-da1ae81b9f2b",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 107328,
+      "duration_us": 1788496327,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 107328,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R008.parquet",
+      "output_sha256": "668a312f8125996b57f53bc3d9515ffc7b70ad6e8a0bd8277d44853ba22d4d32",
+      "output_bytes": 4850829,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R008.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R008.eventmonitor.header.bin",
+      "source_tgd_sha256": "39f575e8fa63d1ba8d3c4832fe9682a0ed6bcee1ff1b73f3cf140d944e1f1e5a",
+      "source_eventmonitor_sha256": "4fd06e2f8b6b4a0d8d4588a14477c527a8557be80f91a0cc0db00c1e24acc3f9",
+      "validity_pairs": {
+        "0,0": 98054,
+        "0,4": 1991,
+        "1,3": 32,
+        "2,2": 6,
+        "3,1": 53,
+        "4,0": 756,
+        "4,4": 6436
+      },
+      "eventmonitor_words": {
+        "0": 107328
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15816,
+          "max_us": 17164,
+          "first": 28599,
+          "last": 1788483011,
+          "effective_hz": 60.01103482418539
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16490,
+          "max_us": 16811,
+          "first": 1464959833234738,
+          "last": 1464961621745514,
+          "effective_hz": 60.00914360719513
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 107328,
+      "tgd_sha256_reconstructed": "39f575e8fa63d1ba8d3c4832fe9682a0ed6bcee1ff1b73f3cf140d944e1f1e5a",
+      "eventmonitor_sha256_reconstructed": "4fd06e2f8b6b4a0d8d4588a14477c527a8557be80f91a0cc0db00c1e24acc3f9",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "42b10e3f-bdcc-4044-885a-bc38ca180e58",
+      "participant_id": "2c9be57e-fad2-4a4c-ac02-fe8067bd60b6",
+      "recording_alias": "VS-R009",
+      "participant_alias": "VS-P010",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:42b10e3f-bdcc-4044-885a-bc38ca180e58",
+      "participant_key": "VS:2c9be57e-fad2-4a4c-ac02-fe8067bd60b6",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 142795,
+      "duration_us": 2379483507,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 142795,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R009.parquet",
+      "output_sha256": "78afee4dbac0c8461724378e8ae03e95ea644faba1b655fb5e1355d1185b423f",
+      "output_bytes": 6565580,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R009.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R009.eventmonitor.header.bin",
+      "source_tgd_sha256": "3b5af96664fa7ec51421dd61a75793c9d26e1b08435210df5a1e12e3d299b0fd",
+      "source_eventmonitor_sha256": "b3ffa89be29658dd608531d1294b0132ba046c58a890bf7b358411091d4c6347",
+      "validity_pairs": {
+        "0,0": 132224,
+        "0,4": 3269,
+        "1,3": 138,
+        "2,2": 58,
+        "3,1": 563,
+        "4,0": 745,
+        "4,4": 5798
+      },
+      "eventmonitor_words": {
+        "0": 142795
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16485,
+          "max_us": 16855,
+          "first": 10186,
+          "last": 2379472780,
+          "effective_hz": 60.01102953249451
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16486,
+          "max_us": 16856,
+          "first": 1464955976393630,
+          "last": 1464958355931179,
+          "effective_hz": 60.009139195979124
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 142795,
+      "tgd_sha256_reconstructed": "3b5af96664fa7ec51421dd61a75793c9d26e1b08435210df5a1e12e3d299b0fd",
+      "eventmonitor_sha256_reconstructed": "b3ffa89be29658dd608531d1294b0132ba046c58a890bf7b358411091d4c6347",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "47f3fa39-9a53-43cf-b794-87b402c4baa5",
+      "participant_id": "fc8de3f8-5193-4d2a-920a-25824a447017",
+      "recording_alias": "VS-R010",
+      "participant_alias": "VS-P039",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:47f3fa39-9a53-43cf-b794-87b402c4baa5",
+      "participant_key": "VS:fc8de3f8-5193-4d2a-920a-25824a447017",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 128316,
+      "duration_us": 2138188763,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 128316,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R010.parquet",
+      "output_sha256": "5b9920e5cf74b2576af0bc2fd4c0d589eb00859d64b6bb95b4271ece10f19445",
+      "output_bytes": 5746471,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R010.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R010.eventmonitor.header.bin",
+      "source_tgd_sha256": "2f874ca54ff4e7701a776cf36da97647c5e891d86d3960255491c64da0d10cf3",
+      "source_eventmonitor_sha256": "2b1a2eaa16c4149bdcd0ed8398f1dbb508b9749c20bb580f2f4bf243cd07d4a7",
+      "validity_pairs": {
+        "0,0": 108853,
+        "0,4": 3011,
+        "1,3": 1204,
+        "2,2": 85,
+        "3,1": 274,
+        "4,0": 4790,
+        "4,4": 10099
+      },
+      "eventmonitor_words": {
+        "0": 128316
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15761,
+          "max_us": 17429,
+          "first": 12042,
+          "last": 2138171437,
+          "effective_hz": 60.01189635349894
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16496,
+          "max_us": 16803,
+          "first": 1465308834607289,
+          "last": 1465310972864653,
+          "effective_hz": 60.00914677546739
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 128316,
+      "tgd_sha256_reconstructed": "2f874ca54ff4e7701a776cf36da97647c5e891d86d3960255491c64da0d10cf3",
+      "eventmonitor_sha256_reconstructed": "2b1a2eaa16c4149bdcd0ed8398f1dbb508b9749c20bb580f2f4bf243cd07d4a7",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "48688a21-ee3b-49a6-aad0-98d98586d381",
+      "participant_id": "2d218cd5-c58f-40d3-bded-6055f7cae928",
+      "recording_alias": "VS-R011",
+      "participant_alias": "VS-P011",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:48688a21-ee3b-49a6-aad0-98d98586d381",
+      "participant_key": "VS:2d218cd5-c58f-40d3-bded-6055f7cae928",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 151022,
+      "duration_us": 2516622147,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 151022,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R011.parquet",
+      "output_sha256": "9bde87d7b023c20a44cad5c2560977ba70959895d4df8fe60ecc5b4761c576a4",
+      "output_bytes": 6432649,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R011.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R011.eventmonitor.header.bin",
+      "source_tgd_sha256": "13de7d4a54c7cab7dbafc92715ec770b6a9a45afb442825e9d1f2b6cc48f89ef",
+      "source_eventmonitor_sha256": "097a14515c81b4afa88d6007a9638a9791dba5d7ba12d71f49d9ff006ed19ac7",
+      "validity_pairs": {
+        "0,0": 120791,
+        "0,4": 2812,
+        "1,3": 1090,
+        "2,2": 215,
+        "3,1": 1436,
+        "4,0": 5564,
+        "4,4": 19114
+      },
+      "eventmonitor_words": {
+        "0": 151022
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16070,
+          "max_us": 17276,
+          "first": 21903,
+          "last": 2516609527,
+          "effective_hz": 60.01022915306207
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16071,
+          "max_us": 17276,
+          "first": 1465456324091840,
+          "last": 1465458840723410,
+          "effective_hz": 60.009181240621565
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 151022,
+      "tgd_sha256_reconstructed": "13de7d4a54c7cab7dbafc92715ec770b6a9a45afb442825e9d1f2b6cc48f89ef",
+      "eventmonitor_sha256_reconstructed": "097a14515c81b4afa88d6007a9638a9791dba5d7ba12d71f49d9ff006ed19ac7",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "4d90e5ad-2735-43f4-9fdc-922e42277d00",
+      "participant_id": "d7dda08f-bb6f-4720-a930-097955269b3b",
+      "recording_alias": "VS-R012",
+      "participant_alias": "VS-P034",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:4d90e5ad-2735-43f4-9fdc-922e42277d00",
+      "participant_key": "VS:d7dda08f-bb6f-4720-a930-097955269b3b",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 130733,
+      "duration_us": 2178511056,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 130733,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R012.parquet",
+      "output_sha256": "8672474b98a3442b39a32ed32de85f825294a901dec1a9bbaab7cd31458110ac",
+      "output_bytes": 4768375,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R012.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R012.eventmonitor.header.bin",
+      "source_tgd_sha256": "75296a025198a375efedb38ba205d10426b5c05204f8369da7c838e9b22144bb",
+      "source_eventmonitor_sha256": "8b35aaf5165560b8c73713e18de41b6069e196cd7db5353b9db66d3219ff765b",
+      "validity_pairs": {
+        "0,0": 71190,
+        "0,4": 5139,
+        "1,3": 3144,
+        "2,2": 523,
+        "3,1": 5547,
+        "4,0": 16204,
+        "4,4": 28986
+      },
+      "eventmonitor_words": {
+        "0": 130733
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16493,
+          "max_us": 16843,
+          "first": 29495,
+          "last": 2178486373,
+          "effective_hz": 60.011286576405666
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16493,
+          "max_us": 16800,
+          "first": 1465892067691665,
+          "last": 1465894246225456,
+          "effective_hz": 60.00916788166542
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 130733,
+      "tgd_sha256_reconstructed": "75296a025198a375efedb38ba205d10426b5c05204f8369da7c838e9b22144bb",
+      "eventmonitor_sha256_reconstructed": "8b35aaf5165560b8c73713e18de41b6069e196cd7db5353b9db66d3219ff765b",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "4f794631-95d5-48d0-9261-c5af7e2dbe73",
+      "participant_id": "7ecc9ac6-40fd-4a55-af20-be21debdc85b",
+      "recording_alias": "VS-R013",
+      "participant_alias": "VS-P023",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:4f794631-95d5-48d0-9261-c5af7e2dbe73",
+      "participant_key": "VS:7ecc9ac6-40fd-4a55-af20-be21debdc85b",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 137270,
+      "duration_us": 2287461716,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 137270,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R013.parquet",
+      "output_sha256": "b28ba338d94b2288b437413f16155a0f9244b0f93e406fed250d1ba3a515d97e",
+      "output_bytes": 5189416,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R013.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R013.eventmonitor.header.bin",
+      "source_tgd_sha256": "096b9a882e6b1a7c921a1a638622f2ba70c3d01df908fb8f9eec89506bb63098",
+      "source_eventmonitor_sha256": "361d34d85829810084c8dcbe3a0bfbc6f9aa0b0c24eb5f71c57942eaa5bc941a",
+      "validity_pairs": {
+        "0,0": 81600,
+        "0,4": 5841,
+        "1,3": 1828,
+        "2,2": 408,
+        "3,1": 8193,
+        "4,0": 9592,
+        "4,4": 29808
+      },
+      "eventmonitor_words": {
+        "0": 137270
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15918,
+          "max_us": 17115,
+          "first": 13408,
+          "last": 2287441291,
+          "effective_hz": 60.01019792587708
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16459,
+          "max_us": 16868,
+          "first": 1465464808179532,
+          "last": 1465467095647186,
+          "effective_hz": 60.00915456004957
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 137270,
+      "tgd_sha256_reconstructed": "096b9a882e6b1a7c921a1a638622f2ba70c3d01df908fb8f9eec89506bb63098",
+      "eventmonitor_sha256_reconstructed": "361d34d85829810084c8dcbe3a0bfbc6f9aa0b0c24eb5f71c57942eaa5bc941a",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "53e59bd1-fe9e-4422-a373-85d03201d42f",
+      "participant_id": "7a4e2f67-7e7f-4f90-bccc-2e5ffa470bd4",
+      "recording_alias": "VS-R014",
+      "participant_alias": "VS-P022",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:53e59bd1-fe9e-4422-a373-85d03201d42f",
+      "participant_key": "VS:7a4e2f67-7e7f-4f90-bccc-2e5ffa470bd4",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 82700,
+      "duration_us": 1378103617,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 82700,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R014.parquet",
+      "output_sha256": "8beae7c896387d18b4ee66ac381220457adc3be97432a5f106f728ca85dfbd67",
+      "output_bytes": 3684428,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R014.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R014.eventmonitor.header.bin",
+      "source_tgd_sha256": "fc87d78fa9bc7d7e1f4a225e2f773fc4fa8cd4fae1272177170886087d7d081c",
+      "source_eventmonitor_sha256": "ef0eae3c425a5b89d578aeaac510e460061d4fe76963e8d9b29eebfc1aabfa29",
+      "validity_pairs": {
+        "0,0": 71791,
+        "0,4": 902,
+        "1,3": 1146,
+        "2,2": 38,
+        "3,1": 847,
+        "4,0": 2187,
+        "4,4": 5789
+      },
+      "eventmonitor_words": {
+        "0": 82700
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15917,
+          "max_us": 17070,
+          "first": 9857,
+          "last": 1378091471,
+          "effective_hz": 60.01023390767043
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16452,
+          "max_us": 16883,
+          "first": 1465488865253236,
+          "last": 1465490243359064,
+          "effective_hz": 60.00917949822356
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 82700,
+      "tgd_sha256_reconstructed": "fc87d78fa9bc7d7e1f4a225e2f773fc4fa8cd4fae1272177170886087d7d081c",
+      "eventmonitor_sha256_reconstructed": "ef0eae3c425a5b89d578aeaac510e460061d4fe76963e8d9b29eebfc1aabfa29",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "5df68c83-fbec-46a3-83b3-e26adcba0a13",
+      "participant_id": "24fcf54d-b865-4f85-9bce-e61e2635c122",
+      "recording_alias": "VS-R016",
+      "participant_alias": "VS-P006",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:5df68c83-fbec-46a3-83b3-e26adcba0a13",
+      "participant_key": "VS:24fcf54d-b865-4f85-9bce-e61e2635c122",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 132386,
+      "duration_us": 2206025883,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 132386,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R016.parquet",
+      "output_sha256": "dfbaef650af68a4eee22ff2566ab842c57e2f44985bdba3b14be76ca87983419",
+      "output_bytes": 6014771,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R016.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R016.eventmonitor.header.bin",
+      "source_tgd_sha256": "009de37224a8f37794b1e75ee5084a362691128ee48cf1e4324755de49102fee",
+      "source_eventmonitor_sha256": "ecb5c7707f813d47380f879547e2e0506f412c4a1ed2d96d1720bd9ed033823e",
+      "validity_pairs": {
+        "0,0": 116738,
+        "0,4": 8052,
+        "1,3": 358,
+        "2,2": 1,
+        "3,1": 1827,
+        "4,0": 1426,
+        "4,4": 3984
+      },
+      "eventmonitor_words": {
+        "0": 132386
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15364,
+          "max_us": 17458,
+          "first": 27532,
+          "last": 2205997396,
+          "effective_hz": 60.01215255042124
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16525,
+          "max_us": 16825,
+          "first": 1465553706178065,
+          "last": 1465555912257205,
+          "effective_hz": 60.00917990639266
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 132386,
+      "tgd_sha256_reconstructed": "009de37224a8f37794b1e75ee5084a362691128ee48cf1e4324755de49102fee",
+      "eventmonitor_sha256_reconstructed": "ecb5c7707f813d47380f879547e2e0506f412c4a1ed2d96d1720bd9ed033823e",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "6c0651ba-ae81-48a7-af5e-649064ba6a62",
+      "participant_id": "3ddb2af4-fca5-4f50-9178-dbc8ca42660d",
+      "recording_alias": "VS-R017",
+      "participant_alias": "VS-P013",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:6c0651ba-ae81-48a7-af5e-649064ba6a62",
+      "participant_key": "VS:3ddb2af4-fca5-4f50-9178-dbc8ca42660d",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 137135,
+      "duration_us": 2285222580,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 137135,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R017.parquet",
+      "output_sha256": "4456e2a1123babc784c213500e695d8a14aed8086a53bf20021ac03a644adc8d",
+      "output_bytes": 1546703,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R017.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R017.eventmonitor.header.bin",
+      "source_tgd_sha256": "4eaf730d4f674c4989ba067b7a57e49c80af825ab927ac617828f5da3367fcb2",
+      "source_eventmonitor_sha256": "d7192917ddc41b1d6898b0e79adf70c6247fac21f4aeb55ad8299e9431591688",
+      "validity_pairs": {
+        "0,0": 6940,
+        "0,4": 424,
+        "1,3": 306,
+        "2,2": 101,
+        "3,1": 1279,
+        "4,0": 1315,
+        "4,4": 126770
+      },
+      "eventmonitor_words": {
+        "0": 137135
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16428,
+          "max_us": 16909,
+          "first": 28465,
+          "last": 2285206990,
+          "effective_hz": 60.010191107497825
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16428,
+          "max_us": 16909,
+          "first": 1465474966684960,
+          "last": 1465477251903097,
+          "effective_hz": 60.00915089008853
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 137135,
+      "tgd_sha256_reconstructed": "4eaf730d4f674c4989ba067b7a57e49c80af825ab927ac617828f5da3367fcb2",
+      "eventmonitor_sha256_reconstructed": "d7192917ddc41b1d6898b0e79adf70c6247fac21f4aeb55ad8299e9431591688",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "95812d6b-c9ed-4e1a-b713-336eaa8e365b",
+      "participant_id": "f6a15f20-9c4f-4bd2-8bb2-79732a0b3c16",
+      "recording_alias": "VS-R020",
+      "participant_alias": "VS-P038",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:95812d6b-c9ed-4e1a-b713-336eaa8e365b",
+      "participant_key": "VS:f6a15f20-9c4f-4bd2-8bb2-79732a0b3c16",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 95525,
+      "duration_us": 1591822299,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 95525,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R020.parquet",
+      "output_sha256": "4c56fdd10c9d6cf8bce20762a44aea7d8819750f006c5f405f1b74cb2bc39209",
+      "output_bytes": 3230009,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R020.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R020.eventmonitor.header.bin",
+      "source_tgd_sha256": "3a316b3dadb0e2fc7c125ba9a2c01789cafdfee5c5ee5b42ad926f1dec9b1dbd",
+      "source_eventmonitor_sha256": "c9cc60a9b64da8c53234dac42b302f69a2e44e0d13f2bcd50274cc69de1f44be",
+      "validity_pairs": {
+        "0,0": 59019,
+        "0,4": 776,
+        "1,3": 19,
+        "2,2": 2309,
+        "3,1": 293,
+        "4,0": 671,
+        "4,4": 32438
+      },
+      "eventmonitor_words": {
+        "0": 95525
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16512,
+          "max_us": 16823,
+          "first": 13428,
+          "last": 1591798920,
+          "effective_hz": 60.0105984632256
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16512,
+          "max_us": 16819,
+          "first": 1465233679265811,
+          "last": 1465235271089842,
+          "effective_hz": 60.009145571191596
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 95525,
+      "tgd_sha256_reconstructed": "3a316b3dadb0e2fc7c125ba9a2c01789cafdfee5c5ee5b42ad926f1dec9b1dbd",
+      "eventmonitor_sha256_reconstructed": "c9cc60a9b64da8c53234dac42b302f69a2e44e0d13f2bcd50274cc69de1f44be",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "9e70e6c0-a0d9-457c-b18a-6daaf14eaf48",
+      "participant_id": "4a2e29dd-2231-4499-b89d-d6aa6527952f",
+      "recording_alias": "VS-R021",
+      "participant_alias": "VS-P017",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:9e70e6c0-a0d9-457c-b18a-6daaf14eaf48",
+      "participant_key": "VS:4a2e29dd-2231-4499-b89d-d6aa6527952f",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 125594,
+      "duration_us": 2092882536,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 125594,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R021.parquet",
+      "output_sha256": "ae96e179393ec1b7e0cb3c7352b38a6bc7b077c6633700595908d06406718b17",
+      "output_bytes": 5127332,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R021.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R021.eventmonitor.header.bin",
+      "source_tgd_sha256": "d0005ac9edb1355156a5b2e2342b7ba215f20fe00bfd84005c23b531da985d77",
+      "source_eventmonitor_sha256": "11168d2626553242e2d653520257111fb984cf85a7dd58bdb2b2b05826662260",
+      "validity_pairs": {
+        "0,0": 96739,
+        "0,4": 3345,
+        "1,3": 1044,
+        "2,2": 320,
+        "3,1": 2191,
+        "4,0": 3711,
+        "4,4": 18244
+      },
+      "eventmonitor_words": {
+        "0": 125594
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15914,
+          "max_us": 17322,
+          "first": 44468,
+          "last": 2092867949,
+          "effective_hz": 60.01127239837195
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16532,
+          "max_us": 16802,
+          "first": 1465896029759383,
+          "last": 1465898122656772,
+          "effective_hz": 60.009153176883245
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 125594,
+      "tgd_sha256_reconstructed": "d0005ac9edb1355156a5b2e2342b7ba215f20fe00bfd84005c23b531da985d77",
+      "eventmonitor_sha256_reconstructed": "11168d2626553242e2d653520257111fb984cf85a7dd58bdb2b2b05826662260",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "a25bf8e9-bcfc-4cde-8f6e-a870bfb0c1e3",
+      "participant_id": "3655a00d-c9a7-4d99-9e7c-e8e08c004a67",
+      "recording_alias": "VS-R022",
+      "participant_alias": "VS-P012",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:a25bf8e9-bcfc-4cde-8f6e-a870bfb0c1e3",
+      "participant_key": "VS:3655a00d-c9a7-4d99-9e7c-e8e08c004a67",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 147679,
+      "duration_us": 2460877726,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 147679,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R022.parquet",
+      "output_sha256": "45401840524aa8816cfa877c7a96cfb6e27f054015b95bb57a83abd73740e297",
+      "output_bytes": 4160898,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R022.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R022.eventmonitor.header.bin",
+      "source_tgd_sha256": "03532a4bcde5f98f3b042c7c31f3f2efc8710dd77de32bbfbb6308bdc7f3761f",
+      "source_eventmonitor_sha256": "c9bae285160876aa807b9af6f1988d1fe8e61145b39cc87dc5fe0c4c09f5237a",
+      "validity_pairs": {
+        "0,0": 55205,
+        "0,4": 4100,
+        "1,3": 1994,
+        "2,2": 575,
+        "3,1": 8977,
+        "4,0": 5437,
+        "4,4": 71391
+      },
+      "eventmonitor_words": {
+        "0": 147679
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15945,
+          "max_us": 16942,
+          "first": 45222,
+          "last": 2460857760,
+          "effective_hz": 60.01188539132841
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16461,
+          "max_us": 16879,
+          "first": 1465313495992817,
+          "last": 1465315956918101,
+          "effective_hz": 60.00913597830303
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 147679,
+      "tgd_sha256_reconstructed": "03532a4bcde5f98f3b042c7c31f3f2efc8710dd77de32bbfbb6308bdc7f3761f",
+      "eventmonitor_sha256_reconstructed": "c9bae285160876aa807b9af6f1988d1fe8e61145b39cc87dc5fe0c4c09f5237a",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "a325f798-fc3a-455e-9ee3-93e862680a11",
+      "participant_id": "f6a15f20-9c4f-4bd2-8bb2-79732a0b3c16",
+      "recording_alias": "VS-R023",
+      "participant_alias": "VS-P038",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:a325f798-fc3a-455e-9ee3-93e862680a11",
+      "participant_key": "VS:f6a15f20-9c4f-4bd2-8bb2-79732a0b3c16",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 26481,
+      "duration_us": 441289333,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 26481,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R023.parquet",
+      "output_sha256": "a5b3d48aa243bbd36c832aae06f54692bbd2ce054fb1d25f11351b6314c6cab4",
+      "output_bytes": 1177315,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R023.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R023.eventmonitor.header.bin",
+      "source_tgd_sha256": "cafce9f1551ab3303b4cb72d2d6f0cd02a3381b91593c1741b0531da9bc15add",
+      "source_eventmonitor_sha256": "70eae55a5b1b8fe4824d0cfa850ee6bad853430da2cd1cce9b45fdf7be2462d7",
+      "validity_pairs": {
+        "0,0": 24819,
+        "0,4": 212,
+        "1,3": 37,
+        "2,2": 24,
+        "3,1": 314,
+        "4,0": 64,
+        "4,4": 1011
+      },
+      "eventmonitor_words": {
+        "0": 26481
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16488,
+          "max_us": 16864,
+          "first": 21619,
+          "last": 441276424,
+          "effective_hz": 60.01067795737658
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16489,
+          "max_us": 16864,
+          "first": 1465233122030900,
+          "last": 1465233563296494,
+          "effective_hz": 60.00921068865387
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 26481,
+      "tgd_sha256_reconstructed": "cafce9f1551ab3303b4cb72d2d6f0cd02a3381b91593c1741b0531da9bc15add",
+      "eventmonitor_sha256_reconstructed": "70eae55a5b1b8fe4824d0cfa850ee6bad853430da2cd1cce9b45fdf7be2462d7",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "a6ec2b43-4d56-44d7-bc75-61c9fd773f00",
+      "participant_id": "ae156938-264d-426f-b2f6-b625c095728e",
+      "recording_alias": "VS-R025",
+      "participant_alias": "VS-P030",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:a6ec2b43-4d56-44d7-bc75-61c9fd773f00",
+      "participant_key": "VS:ae156938-264d-426f-b2f6-b625c095728e",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 116004,
+      "duration_us": 1933039553,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 116004,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R025.parquet",
+      "output_sha256": "c87df08ceb50c4edc3187e6cf69241486f4947d3f7db714814a16c75c7425fc6",
+      "output_bytes": 5250774,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R025.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R025.eventmonitor.header.bin",
+      "source_tgd_sha256": "da14c1ec2e3cceb8bdf87b7da133f15a54b2c669ea443189eb58bcdc5b97f034",
+      "source_eventmonitor_sha256": "fa1e81992ba9a5424cf07b82941bb2274e820f91bc17cd40ac83852bff9c021d",
+      "validity_pairs": {
+        "0,0": 105786,
+        "0,4": 806,
+        "1,3": 89,
+        "2,2": 15,
+        "3,1": 224,
+        "4,0": 844,
+        "4,4": 8240
+      },
+      "eventmonitor_words": {
+        "0": 116004
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16104,
+          "max_us": 16987,
+          "first": 23019,
+          "last": 1933023388,
+          "effective_hz": 60.01188714723934
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16480,
+          "max_us": 16858,
+          "first": 1464445887803870,
+          "last": 1464447820892642,
+          "effective_hz": 60.00914271514893
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 116004,
+      "tgd_sha256_reconstructed": "da14c1ec2e3cceb8bdf87b7da133f15a54b2c669ea443189eb58bcdc5b97f034",
+      "eventmonitor_sha256_reconstructed": "fa1e81992ba9a5424cf07b82941bb2274e820f91bc17cd40ac83852bff9c021d",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "b07f2a51-d14d-49fd-9676-c58a57ac3aa9",
+      "participant_id": "727a20c0-bf1d-4a1b-ba48-933277cd3849",
+      "recording_alias": "VS-R027",
+      "participant_alias": "VS-P021",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:b07f2a51-d14d-49fd-9676-c58a57ac3aa9",
+      "participant_key": "VS:727a20c0-bf1d-4a1b-ba48-933277cd3849",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 127598,
+      "duration_us": 2126291582,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 127598,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R027.parquet",
+      "output_sha256": "cdcce9e8a23690beff156206f3515defc420042dbeca1c006907360a5186a001",
+      "output_bytes": 5977702,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R027.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R027.eventmonitor.header.bin",
+      "source_tgd_sha256": "dc8cb08def04a2280562394d26688ae190f155f662951f4bb64ff52ebe072330",
+      "source_eventmonitor_sha256": "2ba6a78f90b70582ee39c5a4b89b5a43add9791c923b1e8d5b66a52b77f3bf38",
+      "validity_pairs": {
+        "0,0": 122257,
+        "0,4": 528,
+        "1,3": 110,
+        "2,2": 30,
+        "3,1": 269,
+        "4,0": 518,
+        "4,4": 3886
+      },
+      "eventmonitor_words": {
+        "0": 127598
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16486,
+          "max_us": 16855,
+          "first": 11354,
+          "last": 2126267044,
+          "effective_hz": 60.01018626315822
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16487,
+          "max_us": 16855,
+          "first": 1465478869898946,
+          "last": 1465480996191492,
+          "effective_hz": 60.00914607918679
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 127598,
+      "tgd_sha256_reconstructed": "dc8cb08def04a2280562394d26688ae190f155f662951f4bb64ff52ebe072330",
+      "eventmonitor_sha256_reconstructed": "2ba6a78f90b70582ee39c5a4b89b5a43add9791c923b1e8d5b66a52b77f3bf38",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "b71bb9c4-d16d-494c-ade9-ec7ba2cdc097",
+      "participant_id": "86e7fdff-4d22-40b8-8ad2-9cbedbdafdd5",
+      "recording_alias": "VS-R028",
+      "participant_alias": "VS-P025",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:b71bb9c4-d16d-494c-ade9-ec7ba2cdc097",
+      "participant_key": "VS:86e7fdff-4d22-40b8-8ad2-9cbedbdafdd5",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 18863,
+      "duration_us": 314329806,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 18863,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R028.parquet",
+      "output_sha256": "60c5f90e801e4360982edef6b597e0ed370c2f79c7ca7b4f4a7a5d988c92ca75",
+      "output_bytes": 834545,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R028.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R028.eventmonitor.header.bin",
+      "source_tgd_sha256": "5b63bbda672edb10756e3d77936b84a4cd982e0e50d22911f736926b725ab163",
+      "source_eventmonitor_sha256": "1b304364e106ed62791e2f751eda22e99d15cf684028f8c3032d56edfd98c776",
+      "validity_pairs": {
+        "0,0": 17611,
+        "0,4": 72,
+        "4,0": 77,
+        "4,4": 1103
+      },
+      "eventmonitor_words": {
+        "0": 18863
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16541,
+          "max_us": 16804,
+          "first": 11907,
+          "last": 314312839,
+          "effective_hz": 60.01254873784466
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16542,
+          "max_us": 16789,
+          "first": 1465822296968954,
+          "last": 1465822611287725,
+          "effective_hz": 60.00914275654253
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 18863,
+      "tgd_sha256_reconstructed": "5b63bbda672edb10756e3d77936b84a4cd982e0e50d22911f736926b725ab163",
+      "eventmonitor_sha256_reconstructed": "1b304364e106ed62791e2f751eda22e99d15cf684028f8c3032d56edfd98c776",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "b92a24ad-7b84-4601-b201-f3e8c44712ca",
+      "participant_id": "46898e93-f5f0-4f8e-8b2b-8eae75dd0c76",
+      "recording_alias": "VS-R029",
+      "participant_alias": "VS-P016",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:b92a24ad-7b84-4601-b201-f3e8c44712ca",
+      "participant_key": "VS:46898e93-f5f0-4f8e-8b2b-8eae75dd0c76",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 128402,
+      "duration_us": 2139642706,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "5dc13d17-c3eb-4e07-ae5c-4bacd9cec657",
+      "presentation_sequence_label": "S-AC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 128402,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R029.parquet",
+      "output_sha256": "24875e652a6123266016b55e05908c459e841fdf8c89d4118916bc8253454855",
+      "output_bytes": 5796820,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R029.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R029.eventmonitor.header.bin",
+      "source_tgd_sha256": "5730f63f67976ca95e35b80b1b200d4418fae42feebc8bffe67617a5a55216ef",
+      "source_eventmonitor_sha256": "bd0f6f975c35662326b74e95619dcb348b6ac0fc707ce6d6b68a4f8b7fecff78",
+      "validity_pairs": {
+        "0,0": 115229,
+        "0,4": 1511,
+        "1,3": 173,
+        "2,2": 45,
+        "3,1": 720,
+        "4,0": 3020,
+        "4,4": 7704
+      },
+      "eventmonitor_words": {
+        "0": 128402
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16488,
+          "max_us": 16849,
+          "first": 8263,
+          "last": 2139631052,
+          "effective_hz": 60.01104524597583
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16488,
+          "max_us": 16850,
+          "first": 1464938473254334,
+          "last": 1464940612944523,
+          "effective_hz": 60.00915490480851
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 128402,
+      "tgd_sha256_reconstructed": "5730f63f67976ca95e35b80b1b200d4418fae42feebc8bffe67617a5a55216ef",
+      "eventmonitor_sha256_reconstructed": "bd0f6f975c35662326b74e95619dcb348b6ac0fc707ce6d6b68a4f8b7fecff78",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "ba11b0f1-8520-4e4a-a53c-291895181b94",
+      "participant_id": "a6b9e59e-af58-4ab3-8b63-d1a2f0af98cb",
+      "recording_alias": "VS-R030",
+      "participant_alias": "VS-P028",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:ba11b0f1-8520-4e4a-a53c-291895181b94",
+      "participant_key": "VS:a6b9e59e-af58-4ab3-8b63-d1a2f0af98cb",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 141652,
+      "duration_us": 2360382032,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 141652,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R030.parquet",
+      "output_sha256": "85d73287bad504717d2bec6ec5360453e1706847b8b06ba1a131bcc877910699",
+      "output_bytes": 6222989,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R030.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R030.eventmonitor.header.bin",
+      "source_tgd_sha256": "7e2d770730f5e5076c1777df4c47c2ce3b14787de055555b728a28fe7c0b8bcd",
+      "source_eventmonitor_sha256": "d07ae506917feeed34a2711a5d4a3208b382af625cd07d3f34f6bda37b23a07c",
+      "validity_pairs": {
+        "0,0": 122704,
+        "0,4": 496,
+        "1,3": 31,
+        "2,2": 202,
+        "3,1": 137,
+        "4,0": 2882,
+        "4,4": 15200
+      },
+      "eventmonitor_words": {
+        "0": 141652
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15733,
+          "max_us": 17100,
+          "first": 11734,
+          "last": 2360367286,
+          "effective_hz": 60.01256881827607
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16429,
+          "max_us": 16900,
+          "first": 1465834073613223,
+          "last": 1465836434102061,
+          "effective_hz": 60.009180183210844
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 141652,
+      "tgd_sha256_reconstructed": "7e2d770730f5e5076c1777df4c47c2ce3b14787de055555b728a28fe7c0b8bcd",
+      "eventmonitor_sha256_reconstructed": "d07ae506917feeed34a2711a5d4a3208b382af625cd07d3f34f6bda37b23a07c",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "bab2ca52-37b9-419f-8ef9-c2d99198631e",
+      "participant_id": "0c564ddc-348b-49d6-9a24-1199f4724b21",
+      "recording_alias": "VS-R031",
+      "participant_alias": "VS-P003",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:bab2ca52-37b9-419f-8ef9-c2d99198631e",
+      "participant_key": "VS:0c564ddc-348b-49d6-9a24-1199f4724b21",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 41665,
+      "duration_us": 694307010,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 41665,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R031.parquet",
+      "output_sha256": "7cd60ab38fa59ec73c41c3d5ebb4df518b3418c1cbd29771a4a2a4a5bce8f2bc",
+      "output_bytes": 1891631,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R031.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R031.eventmonitor.header.bin",
+      "source_tgd_sha256": "c16ac33fa8fa8a7add02cd2796f82fde60f61b0caeb5028198a6a4556fb3de76",
+      "source_eventmonitor_sha256": "950bfe4eb3061f064bb7103bd52b986bb478737b4dd8ee8d48e793573d05c012",
+      "validity_pairs": {
+        "0,0": 38777,
+        "0,4": 350,
+        "1,3": 1,
+        "2,2": 13,
+        "3,1": 204,
+        "4,0": 72,
+        "4,4": 2248
+      },
+      "eventmonitor_words": {
+        "0": 41665
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16524,
+          "max_us": 16791,
+          "first": 20849,
+          "last": 694279514,
+          "effective_hz": 60.01221461168223
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16524,
+          "max_us": 16792,
+          "first": 1464281899196524,
+          "last": 1464282593489566,
+          "effective_hz": 60.00924318639506
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 41665,
+      "tgd_sha256_reconstructed": "c16ac33fa8fa8a7add02cd2796f82fde60f61b0caeb5028198a6a4556fb3de76",
+      "eventmonitor_sha256_reconstructed": "950bfe4eb3061f064bb7103bd52b986bb478737b4dd8ee8d48e793573d05c012",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "baff7f8e-8f67-456d-acdc-2ba4459e2dce",
+      "participant_id": "2ba7e7fc-b990-41ab-b966-c09e08a2e14c",
+      "recording_alias": "VS-R032",
+      "participant_alias": "VS-P009",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:baff7f8e-8f67-456d-acdc-2ba4459e2dce",
+      "participant_key": "VS:2ba7e7fc-b990-41ab-b966-c09e08a2e14c",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 151701,
+      "duration_us": 2527917194,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 151701,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R032.parquet",
+      "output_sha256": "14ee5a0542de0dc5a5ea99a87fd8b17b9d2c11d390420366b8b3b8648ffd710a",
+      "output_bytes": 6667139,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R032.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R032.eventmonitor.header.bin",
+      "source_tgd_sha256": "7692571ab565446bf6a53eb01f899922d6748c9e68a9c4f155db4dac70c43aee",
+      "source_eventmonitor_sha256": "f905aec7a0cdd3d0fa37422b3795af12fb472f530e95c1bfc0e1447c7f9bfb86",
+      "validity_pairs": {
+        "0,0": 130985,
+        "0,4": 4213,
+        "1,3": 232,
+        "2,2": 2317,
+        "3,1": 497,
+        "4,0": 1993,
+        "4,4": 11464
+      },
+      "eventmonitor_words": {
+        "0": 151701
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16532,
+          "max_us": 16892,
+          "first": 13049,
+          "last": 2527899634,
+          "effective_hz": 60.010603679832414
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16533,
+          "max_us": 16820,
+          "first": 1465228328543615,
+          "last": 1465230856491352,
+          "effective_hz": 60.00915200091417
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 151701,
+      "tgd_sha256_reconstructed": "7692571ab565446bf6a53eb01f899922d6748c9e68a9c4f155db4dac70c43aee",
+      "eventmonitor_sha256_reconstructed": "f905aec7a0cdd3d0fa37422b3795af12fb472f530e95c1bfc0e1447c7f9bfb86",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "c6efa1fa-eac0-47d1-9eb4-5934397b6eb0",
+      "participant_id": "2b13cfa4-c797-4158-8851-71070a3e6064",
+      "recording_alias": "VS-R033",
+      "participant_alias": "VS-P008",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:c6efa1fa-eac0-47d1-9eb4-5934397b6eb0",
+      "participant_key": "VS:2b13cfa4-c797-4158-8851-71070a3e6064",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 123133,
+      "duration_us": 2051803075,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 123133,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R033.parquet",
+      "output_sha256": "859ac6332646966a5a66c11bb629e7c46a67cae984b1a671ffa9da6a56004ff2",
+      "output_bytes": 5715859,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R033.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R033.eventmonitor.header.bin",
+      "source_tgd_sha256": "bd5a4d69b1989dc894f9dd688ecb7332812e7ab0b9e6b3de56b2ec8b7ad777c6",
+      "source_eventmonitor_sha256": "6cbd12fcf76f89ab869d1896b4d5c49ee7ed3a553d35e2187b2e310885de01e8",
+      "validity_pairs": {
+        "0,0": 116596,
+        "0,4": 581,
+        "1,3": 87,
+        "2,2": 7,
+        "3,1": 333,
+        "4,0": 399,
+        "4,4": 5130
+      },
+      "eventmonitor_words": {
+        "0": 123133
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16292,
+          "max_us": 17040,
+          "first": 20479,
+          "last": 2051790044,
+          "effective_hz": 60.01258723223141
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16293,
+          "max_us": 17041,
+          "first": 1465820147247772,
+          "last": 1465822199133564,
+          "effective_hz": 60.00918787979015
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 123133,
+      "tgd_sha256_reconstructed": "bd5a4d69b1989dc894f9dd688ecb7332812e7ab0b9e6b3de56b2ec8b7ad777c6",
+      "eventmonitor_sha256_reconstructed": "6cbd12fcf76f89ab869d1896b4d5c49ee7ed3a553d35e2187b2e310885de01e8",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "d36de3bd-d547-496c-a686-02e62a697bef",
+      "participant_id": "423514fe-ead5-4842-91c9-c6395e4c62bc",
+      "recording_alias": "VS-R034",
+      "participant_alias": "VS-P015",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:d36de3bd-d547-496c-a686-02e62a697bef",
+      "participant_key": "VS:423514fe-ead5-4842-91c9-c6395e4c62bc",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 131954,
+      "duration_us": 2198853844,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 131954,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R034.parquet",
+      "output_sha256": "26aaae3b4e9ded94f8242c87d66f315d4171a089e3fe4f076e5053b2cc6ca5da",
+      "output_bytes": 5909269,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R034.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R034.eventmonitor.header.bin",
+      "source_tgd_sha256": "0244c5a0d4f1005042003b732394d13e7c59d25b51030f8a6c0c40a2e4dca73c",
+      "source_eventmonitor_sha256": "6c0fd66bb7eb65e66cd5e69b47cd52f3611b9ca996c4c041ae2e587b49c997b5",
+      "validity_pairs": {
+        "0,0": 121108,
+        "0,4": 205,
+        "1,3": 111,
+        "2,2": 16,
+        "3,1": 197,
+        "4,0": 1881,
+        "4,4": 8436
+      },
+      "eventmonitor_words": {
+        "0": 131954
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15936,
+          "max_us": 17055,
+          "first": 25118,
+          "last": 2198837185,
+          "effective_hz": 60.01104049789627
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16519,
+          "max_us": 16828,
+          "first": 1464942400300343,
+          "last": 1464944599181653,
+          "effective_hz": 60.00915074402083
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 131954,
+      "tgd_sha256_reconstructed": "0244c5a0d4f1005042003b732394d13e7c59d25b51030f8a6c0c40a2e4dca73c",
+      "eventmonitor_sha256_reconstructed": "6c0fd66bb7eb65e66cd5e69b47cd52f3611b9ca996c4c041ae2e587b49c997b5",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "d57c7ea2-2f38-483d-935e-42bffdebd539",
+      "participant_id": "28b71d2c-fea3-4f4f-95e1-52fe74506896",
+      "recording_alias": "VS-R035",
+      "participant_alias": "VS-P007",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:d57c7ea2-2f38-483d-935e-42bffdebd539",
+      "participant_key": "VS:28b71d2c-fea3-4f4f-95e1-52fe74506896",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 117101,
+      "duration_us": 1951331384,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 117101,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R035.parquet",
+      "output_sha256": "8bf88c345b4a74368dbf8ee3c066acb27d3670446a9c962019c58d8c94963376",
+      "output_bytes": 5392489,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R035.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R035.eventmonitor.header.bin",
+      "source_tgd_sha256": "743914edc9b503925175b13f665691706176c2c1434d74c8d76949351ce5f80a",
+      "source_eventmonitor_sha256": "2361dd76b81a6a1fb54f70f18d898386c9d6904d5ca5973e3847172d460d51f4",
+      "validity_pairs": {
+        "0,0": 114398,
+        "0,4": 131,
+        "1,3": 23,
+        "2,2": 8,
+        "3,1": 90,
+        "4,0": 193,
+        "4,4": 2258
+      },
+      "eventmonitor_words": {
+        "0": 117101
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16519,
+          "max_us": 17083,
+          "first": 12072,
+          "last": 1951319934,
+          "effective_hz": 60.01103274394535
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16519,
+          "max_us": 16810,
+          "first": 1464952671534145,
+          "last": 1464954622902791,
+          "effective_hz": 60.009163435128805
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 117101,
+      "tgd_sha256_reconstructed": "743914edc9b503925175b13f665691706176c2c1434d74c8d76949351ce5f80a",
+      "eventmonitor_sha256_reconstructed": "2361dd76b81a6a1fb54f70f18d898386c9d6904d5ca5973e3847172d460d51f4",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "daaa64c3-fcdc-4780-83fc-5a4b32c3d9ae",
+      "participant_id": "0cee2918-192d-41fe-83a9-a4d8702f58b5",
+      "recording_alias": "VS-R036",
+      "participant_alias": "VS-P004",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:daaa64c3-fcdc-4780-83fc-5a4b32c3d9ae",
+      "participant_key": "VS:0cee2918-192d-41fe-83a9-a4d8702f58b5",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 151090,
+      "duration_us": 2517711546,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "9208ad54-fe56-410b-a6de-9adbdcc3a2ae",
+      "presentation_sequence_label": "S-RC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 151090,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R036.parquet",
+      "output_sha256": "aa0162230357f14b0423d76b7ace3816cc13ca9d39755714a0b9195c7c09427a",
+      "output_bytes": 6925942,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R036.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R036.eventmonitor.header.bin",
+      "source_tgd_sha256": "fa83fb043a26e1cbbfe870e99d338845d3e790e29923c8556146d1115c91c482",
+      "source_eventmonitor_sha256": "bbf7642fa57f99f29f151dd11400affc09608300968818b5a4656111a5b79e3a",
+      "validity_pairs": {
+        "0,0": 145127,
+        "0,4": 1089,
+        "1,3": 4,
+        "3,1": 15,
+        "4,0": 1204,
+        "4,4": 3651
+      },
+      "eventmonitor_words": {
+        "0": 151090
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16025,
+          "max_us": 16981,
+          "first": 10330,
+          "last": 2517696960,
+          "effective_hz": 60.01104275634176
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16518,
+          "max_us": 16808,
+          "first": 1464946282754749,
+          "last": 1464948800521001,
+          "effective_hz": 60.009144963310916
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 151090,
+      "tgd_sha256_reconstructed": "fa83fb043a26e1cbbfe870e99d338845d3e790e29923c8556146d1115c91c482",
+      "eventmonitor_sha256_reconstructed": "bbf7642fa57f99f29f151dd11400affc09608300968818b5a4656111a5b79e3a",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "dad1f672-87f7-4921-90e8-c36e3ef81aa6",
+      "participant_id": "d81d1ab9-3956-4f6d-afa4-cb319c7e2cd2",
+      "recording_alias": "VS-R037",
+      "participant_alias": "VS-P035",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:dad1f672-87f7-4921-90e8-c36e3ef81aa6",
+      "participant_key": "VS:d81d1ab9-3956-4f6d-afa4-cb319c7e2cd2",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 130929,
+      "duration_us": 2181796676,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "b71eb004-b532-4347-87b2-43c938a64afb",
+      "presentation_sequence_label": "S-RnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 130929,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R037.parquet",
+      "output_sha256": "d500b14cde24c4bdc5ae03cd8bbabc01c715295069ad53f7b849d3b634f0e314",
+      "output_bytes": 5930244,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R037.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R037.eventmonitor.header.bin",
+      "source_tgd_sha256": "11edb819a5d39daa58ce1ae78f385a5b633f6b13eeb5bbc943339385eb2021fd",
+      "source_eventmonitor_sha256": "c0e477ae714422235016c8b6e4e5bcdfddeac0c91236117548e40c3518e4f5f6",
+      "validity_pairs": {
+        "0,0": 121179,
+        "0,4": 1519,
+        "1,3": 88,
+        "2,2": 18,
+        "3,1": 87,
+        "4,0": 140,
+        "4,4": 7898
+      },
+      "eventmonitor_words": {
+        "0": 130929
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 15358,
+          "max_us": 17657,
+          "first": 29805,
+          "last": 2181776494,
+          "effective_hz": 60.01063306758615
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16474,
+          "max_us": 16862,
+          "first": 1465220613874434,
+          "last": 1465222795674104,
+          "effective_hz": 60.00917581951967
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 130929,
+      "tgd_sha256_reconstructed": "11edb819a5d39daa58ce1ae78f385a5b633f6b13eeb5bbc943339385eb2021fd",
+      "eventmonitor_sha256_reconstructed": "c0e477ae714422235016c8b6e4e5bcdfddeac0c91236117548e40c3518e4f5f6",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    },
+    {
+      "project": "VS",
+      "recording_id": "f3792ec4-4f79-4420-9fba-febd2cf8a444",
+      "participant_id": "8ed814f7-f3b7-4e3b-b5cc-f8407fdc513c",
+      "recording_alias": "VS-R039",
+      "participant_alias": "VS-P026",
+      "test_id": "067ac1f5-f029-4fa6-b648-63064f96317c",
+      "test_label": "Main",
+      "recording_key": "VS:f3792ec4-4f79-4420-9fba-febd2cf8a444",
+      "participant_key": "VS:8ed814f7-f3b7-4e3b-b5cc-f8407fdc513c",
+      "database_valid": true,
+      "studio_version": "3.4.6",
+      "header_record_count": 134951,
+      "duration_us": 2248819746,
+      "display_width_px": 1280,
+      "display_height_px": 800,
+      "tracking_width_mm": 513.7999877929688,
+      "tracking_height_mm": 289.94415283203125,
+      "presentation_sequence_id": "4b2f21f1-eee5-4271-abd4-ea9d8783da75",
+      "presentation_sequence_label": "S-AnC",
+      "semantic_evidence": "VS format transfer from PS; external VS reference absent",
+      "session_label": null,
+      "condition_assignment": "not performed; web intervals require Phase E",
+      "status": "converted",
+      "samples": 134951,
+      "output": "derived\\tgd_core\\v1\\samples\\VS\\VS-R039.parquet",
+      "output_sha256": "78f276f95f386d87299b81b80b59bab78c50349a1563fa6a0b049787b9ee61d4",
+      "output_bytes": 6050489,
+      "header_tgd": "derived\\tgd_core\\v1\\headers\\VS\\VS-R039.tgd.header.bin",
+      "header_eventmonitor": "derived\\tgd_core\\v1\\headers\\VS\\VS-R039.eventmonitor.header.bin",
+      "source_tgd_sha256": "9901e38e1199027a532f4457d6a9739e5ba293f997b18d4943e2c1faeba159c3",
+      "source_eventmonitor_sha256": "a57296b0f58383c7c6ccf92200f314c65e23562705e0afc5a9354deeeb4fdbb1",
+      "validity_pairs": {
+        "0,0": 120257,
+        "0,4": 2824,
+        "1,3": 62,
+        "2,2": 5,
+        "3,1": 88,
+        "4,0": 2955,
+        "4,4": 8760
+      },
+      "eventmonitor_words": {
+        "0": 134951
+      },
+      "raw_nonfinite_counts": {
+        "gaze_left_x_mm": 0,
+        "gaze_left_y_mm": 0,
+        "gaze_right_x_mm": 0,
+        "gaze_right_y_mm": 0,
+        "pupil_left_mm": 0,
+        "pupil_right_mm": 0
+      },
+      "cadence": {
+        "recording_time_us": {
+          "nonpositive": 0,
+          "min_us": 16353,
+          "max_us": 16914,
+          "first": 15224,
+          "last": 2248799659,
+          "effective_hz": 60.01019835411659
+        },
+        "eye_tracker_timestamp_us": {
+          "nonpositive": 0,
+          "min_us": 16486,
+          "max_us": 16853,
+          "first": 1465460613568488,
+          "last": 1465462862392067,
+          "effective_hz": 60.009153790538406
+        }
+      },
+      "source_count_matches_phase_a": true,
+      "samples_read_back": 134951,
+      "tgd_sha256_reconstructed": "9901e38e1199027a532f4457d6a9739e5ba293f997b18d4943e2c1faeba159c3",
+      "eventmonitor_sha256_reconstructed": "a57296b0f58383c7c6ccf92200f314c65e23562705e0afc5a9354deeeb4fdbb1",
+      "full_byte_roundtrip_pass": true,
+      "pilot": false
+    }
+  ],
+  "exceptions": [
+    {
+      "project": "PS",
+      "file_group_alias": "PS-F001",
+      "native_id": "183eca7e-512b-4314-b316-c571ab8bd342",
+      "status": "quarantined_unlinked",
+      "reason": "No current database recording/participant or TSV identity linkage",
+      "converted_to_main_dataset": false,
+      "source_untouched": true,
+      "samples": 10344,
+      "structural_core_recoverable": true,
+      "clocks_monotonic": true,
+      "core_floats_finite": true,
+      "validity_pairs": {
+        "0,0": 9805,
+        "4,0": 22,
+        "0,4": 112,
+        "4,4": 389,
+        "3,1": 14,
+        "2,2": 2
+      },
+      "metadata_support": "Unresolved: geometry, test, participant and recording linkage are not assigned"
+    },
+    {
+      "project": "PS",
+      "file_group_alias": "PS-F005",
+      "native_id": "795eb8bc-657c-42a4-afbf-30c6f1e85f14",
+      "status": "quarantined_unlinked",
+      "reason": "No current database recording/participant or TSV identity linkage",
+      "converted_to_main_dataset": false,
+      "source_untouched": true,
+      "samples": 15581,
+      "structural_core_recoverable": true,
+      "clocks_monotonic": true,
+      "core_floats_finite": true,
+      "validity_pairs": {
+        "0,0": 14751,
+        "4,4": 594,
+        "0,4": 117,
+        "4,0": 50,
+        "2,2": 3,
+        "3,1": 65,
+        "1,3": 1
+      },
+      "metadata_support": "Unresolved: geometry, test, participant and recording linkage are not assigned"
+    },
+    {
+      "project": "PS",
+      "file_group_alias": "PS-F010",
+      "native_id": "d72192d0-96c2-410f-97e2-f05227770741",
+      "status": "quarantined_unlinked",
+      "reason": "No current database recording/participant or TSV identity linkage",
+      "converted_to_main_dataset": false,
+      "source_untouched": true,
+      "samples": 10532,
+      "structural_core_recoverable": true,
+      "clocks_monotonic": true,
+      "core_floats_finite": true,
+      "validity_pairs": {
+        "0,0": 9510,
+        "4,4": 793,
+        "0,4": 51,
+        "4,0": 109,
+        "3,1": 14,
+        "1,3": 48,
+        "2,2": 7
+      },
+      "metadata_support": "Unresolved: geometry, test, participant and recording linkage are not assigned"
+    },
+    {
+      "project": "TC",
+      "recording_alias": "TC-R001",
+      "status": "quarantined_unsupported_version",
+      "version": "3.4.1",
+      "samples_header": 1690,
+      "paired_count_matches": true,
+      "reader_rejects_version": true,
+      "payload_decoded": false,
+      "source_untouched": true
+    }
+  ],
+  "ps_analysis_inclusion": "undecided",
+  "pilot": {
+    "passed": true,
+    "completed_utc": "2026-11-06T13:44:04.409544+00:00",
+    "recordings": [
+      "PS-R004",
+      "PS-R005",
+      "VS-R019",
+      "VS-R024",
+      "VS-R015",
+      "VS-R026",
+      "VS-R018",
+      "VS-R038"
+    ],
+    "samples": 823495,
+    "checks": [
+      "frozen field-map reader",
+      "DB linkage/version/geometry",
+      "file size/count/UUID",
+      "accepted validity bits",
+      "monotonic clocks and DB duration boundaries",
+      "companion sample clock equality",
+      "typed Parquet count/schema/linkage",
+      "complete TGD and eventmonitor byte roundtrip SHA-256"
+    ],
+    "automatic_continuation": true
+  },
+  "completed_utc": "2026-11-06T13:44:22.449951+00:00",
+  "sources_unchanged": true,
+  "original_data_tree_stats_unchanged": true,
+  "entire_ismini_file_stat_tree_unchanged": true,
+  "elapsed_seconds": 24.139999999955762
+}

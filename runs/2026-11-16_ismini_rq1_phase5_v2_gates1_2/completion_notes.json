@@ -1,0 +1,4 @@
+{
+  "first_report_attempt": "Undefined I-DT saccade precision was represented as NaN by pandas and failed the strict Parquet roundtrip; reporting normalized it to null. Detector outputs, parameters and support results were not changed.",
+  "resumed": "reporting and seal only; no detector rerun required"
+}

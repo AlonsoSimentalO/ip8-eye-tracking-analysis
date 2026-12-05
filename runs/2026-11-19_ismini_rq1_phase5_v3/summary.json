@@ -1,0 +1,19 @@
+{
+  "stage": "Phase5 v3 mean fixation duration validation",
+  "reference_samples": 377552,
+  "reference_segments": 14,
+  "reference_people": 7,
+  "gate_passed": true,
+  "new_model_fits": 0,
+  "next_action": "conditionally proceed to full-cohort extraction and modeling",
+  "matched_duration_is_not_aggregate_equivalence": true,
+  "frozen_qualified_mean_reproduction_max_error_ms": 0.0,
+  "source_preservation": {
+    "passed": true,
+    "preexisting_files": 20398,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "frozen_runs_preserved": true,
+  "inputs_unchanged": true
+}

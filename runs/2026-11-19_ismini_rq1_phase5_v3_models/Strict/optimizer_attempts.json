@@ -1,0 +1,122 @@
+{
+  "M1_design/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7524273597368668,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M2_abilities/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7518427133020813,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M3_quality/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.764537755292392,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M4_age_MRT/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7677541542780891,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M5_age_VSM/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7676267474569259,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M6_age_rendering/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7725405355977385,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_common_M3/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.764537755292392,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_no_realistic_M3/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7361082094878263,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_including_censored_M3/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7493135739362786,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_raw_M3/mean_fixation_duration_ms": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7378253102329362,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ]
+}

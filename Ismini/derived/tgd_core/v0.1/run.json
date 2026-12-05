@@ -1,0 +1,37 @@
+{
+  "release": "tgd-core-0.1",
+  "started_utc": "2026-10-29T17:31:05.780557+00:00",
+  "pipeline_sha256": "9aa87d3aa7363bde6afd2ad26f18586c8f7d382fa94f6711c443b08eaeb8a134",
+  "database_sha256": "df3a207ad0b4988da660e6474044fbd826d37aa9c3ad967e344dba540730020d",
+  "frozen_reader_sha256": "bec48b28fe867aad326f9d250c6aa67c6e7ac637303aebf0c85cd6a80f0803ea",
+  "schema_sha256": "9921e98ce2fe177a0430dc9a783f1707b6e2e8e1b991fe47bfaf8f805da264d6",
+  "python": "3.10.9",
+  "numpy": "2.2.6",
+  "pyarrow": "22.0.0",
+  "row_group_samples": 65536,
+  "raw_tree_initial": {
+    "files": 8333,
+    "size_mtime_paths_sha256": "8eb6a4802c9863cf4effb6164b018251d18ade183a6e8bbd2032d43a9efa1f90"
+  },
+  "pilot_recording_ids": [
+    "0649a6db-4528-4e23-be76-619733aa4d35",
+    "00dbc842-2e59-4943-b471-d63d8b891393",
+    "04a8b8f4-37a0-4b3a-a13c-3bb0c7697154",
+    "001a982f-100a-48b2-95cc-bd7e23bfcfcd",
+    "124e03bb-68af-4dd1-8a97-06968998cf62",
+    "688bd5c0-b990-40b1-a23a-5698a4ed2ed6",
+    "001eeeae-d3ef-41e8-9c48-c0271731e7f5",
+    "9a25666d-2e03-42e3-9ec0-f0eb46cb14cd"
+  ],
+  "pilot_selection": "one deterministic representative of each exact DB geometry profile, plus lowest-data-quality recordings to eight",
+  "pilot_passed": true,
+  "dependency_installation": "workspace-local PyArrow; system Python unchanged",
+  "final_integrity": {
+    "raw_tree_metadata_unchanged": true,
+    "database_size_mtime_sha256_unchanged": true,
+    "frozen_reader_unchanged": true,
+    "all_eventmonitor_sources_unchanged": true,
+    "every_completed_tgd_content_verified_unchanged": true
+  },
+  "completed_utc": "2026-10-29T17:35:44.371575+00:00"
+}

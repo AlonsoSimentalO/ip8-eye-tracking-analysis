@@ -1,0 +1,162 @@
+{
+  "inputs": {
+    "configs/studies/ismini_rq1.json": {
+      "size": 2623,
+      "mtime_ns": 1794667955674243000,
+      "sha256": "5351e6179ca5dbfb65f697bd32549e470ca27d5fffef937cea83bca7d31c730e"
+    },
+    "configs/studies/ismini.json": {
+      "size": 921,
+      "mtime_ns": 1793999833612088200,
+      "sha256": "73048d879adf5fbb2ef66d62a0c4e0989661daaabf2350b65d0b7615eb64c0c2"
+    },
+    "Ismini/derived/tgd_core/v0.1/manifest.json": {
+      "size": 1008381,
+      "mtime_ns": 1793295344462169300,
+      "sha256": "44560d0b8695ffde09974abfd9e65e015b16ded83b2c0b89a1c3f905b9ad3f39"
+    },
+    "Ismini/derived/tgd_core/v0.1/media_intervals.parquet": {
+      "size": 31723,
+      "mtime_ns": 1793295344429140300,
+      "sha256": "c7d0995db627f6fa5ae38c62e15df329a71eddda5cdee983f98562c28a217c37"
+    },
+    "Ismini/reports/participant_coverage/participant_by_phase.csv": {
+      "size": 2872,
+      "mtime_ns": 1793296625235885500,
+      "sha256": "c2ef7e4a0ed4653b7a9475358d54211c7e517f2796d814492a8339bc6dbc695d"
+    },
+    "Ismini/reports/experimental_reconstruction/recording_linkage.csv": {
+      "size": 55128,
+      "mtime_ns": 1793356307933613100,
+      "sha256": "6fee26e256a9930b59f8f761b8a31fed02bed1c7c882294d6fd94d508dda1e31"
+    },
+    "Ismini/reports/experimental_reconstruction/participant_phase_route_condition.csv": {
+      "size": 7432,
+      "mtime_ns": 1793356307929585100,
+      "sha256": "4bd2fa30ef8c6b4315937a7127e814444fc99c188b1c97d8edda5503ae590196"
+    },
+    "Ismini/reports/quality_eda/movie_interval_quality.csv": {
+      "size": 1200435,
+      "mtime_ns": 1793366124102563500,
+      "sha256": "fac0e505c15d42f72f7d7ad8a1532aff9f44ae6a02e8e00f7e27ab8c3c7966ed"
+    },
+    "Ismini/reports/quality_eda/methods.md": {
+      "size": 10750,
+      "mtime_ns": 1793367498498608400,
+      "sha256": "9ec5fd05401099e93b2a20343443ddbe1d9388c16ede0c7cdc27d593a5b2ad8d"
+    },
+    "runs/2026-11-11_survey-integrate_v3/ismini/reports/participant_coverage_wide.csv": {
+      "size": 17447,
+      "mtime_ns": 1794392290176450000,
+      "sha256": "4521cdd97f37afb095b6a3f9e97a8fd656e017e65940f047a21df54e434e24f4"
+    },
+    "runs/2026-11-14_ismini_handover_source_integration_v1/source_manifest.csv": {
+      "size": 16658,
+      "mtime_ns": 1794666427420003900,
+      "sha256": "1a807d6efed55c0e20d13c4b2d2b71a28cb5609a9317de9aa77199da48dfc1f9"
+    },
+    "Ismini/survey_data/raw/handover_2026-11-13/READ_ME.docx": {
+      "size": 105829,
+      "mtime_ns": 1794666425921363600,
+      "sha256": "7ceeed1a3fa2ba8aa670b76d2771a7d8c8b87ff8c7262a80bb9a373ed700cdc6"
+    },
+    "Ismini/survey_data/raw/handover_2026-11-13/References/Eye-movement Analysis Leticia Handover.docx": {
+      "size": 357464,
+      "mtime_ns": 1794666427345284200,
+      "sha256": "04c57fd51eb4c5a38a663e8aab0b197df8195e6f68e6fc31b85dfc96ac3d3737"
+    },
+    "Ismini/survey_data/raw/handover_2026-11-13/Data/TasksInPublications/All.Accuracy.txt": {
+      "size": 20598,
+      "mtime_ns": 1794666425826143900,
+      "sha256": "1707e1fa646b368413fbb64253b8835c6fcc4fe92862b91086b9541ad3218968"
+    },
+    "Ismini/survey_data/raw/handover_2026-11-13/Data/TasksInPublications/Young.Accuracy.W0.W1.txt": {
+      "size": 11022,
+      "mtime_ns": 1794666425877147100,
+      "sha256": "2911e93732fc97e8bb092abf5ee2eddd2a14b499d40101dfc6c6a94b1f193113"
+    },
+    "Ismini/survey_data/raw/handover_2026-11-13/Data/TasksInPublications/older.Accuracy.W0.W1.txt": {
+      "size": 10272,
+      "mtime_ns": 1794666425870147400,
+      "sha256": "8c372bb69ca08b840e89fe8ad11353e1f07f2ff1d89ecb7dcbbe7ff87ad78310"
+    },
+    "Ismini/survey_data/raw/handover_2026-11-13/Data/AccuracyYoung.txt": {
+      "size": 9988,
+      "mtime_ns": 1794666425967401200,
+      "sha256": "bee93c7faa99c11eb79204105e6cf061a4439fbadef7d34cbf44f3a4bbb7b1c5"
+    },
+    "Ismini/survey_data/raw/handover_2026-11-13/Data/AccuracyOlder.txt": {
+      "size": 9294,
+      "mtime_ns": 1794666425843143100,
+      "sha256": "4549d1b655e2afe649b5585cc17edcd90250b17b3e634f992109b51bb9cf8313"
+    }
+  },
+  "study_provenance": {
+    "study": "ismini",
+    "configuration_sha256": "73048d879adf5fbb2ef66d62a0c4e0989661daaabf2350b65d0b7615eb64c0c2",
+    "source_manifest_sha256": "44560d0b8695ffde09974abfd9e65e015b16ded83b2c0b89a1c3f905b9ad3f39",
+    "source_manifest": "Ismini/derived/tgd_core/v0.1/manifest.json",
+    "quality_policy": "ismini-step12-v1",
+    "source_intervals_sha256": "c7d0995db627f6fa5ae38c62e15df329a71eddda5cdee983f98562c28a217c37",
+    "quality_reference_sha256": "199cdab645cba570dbe35180bca6edc12d6493fc0aa8743b9674ee28d9e49ab2"
+  },
+  "configuration": {
+    "version": "ismini-rq1-preparation-v1",
+    "study": "ismini",
+    "date": "2026-11-14",
+    "rq": "How are age group and spatial ability associated with gaze patterns during route learning, accounting for rendering condition and tracking quality?",
+    "handover_root": "Ismini/survey_data/raw/handover_2026-11-13",
+    "handover_manifest": "runs/2026-11-14_ismini_handover_source_integration_v1/source_manifest.csv",
+    "score_reference": "Data/TasksInPublications/All.Accuracy.txt",
+    "score_views": [
+      "Data/TasksInPublications/All.Accuracy.txt",
+      "Data/TasksInPublications/Young.Accuracy.W0.W1.txt",
+      "Data/TasksInPublications/older.Accuracy.W0.W1.txt",
+      "Data/AccuracyYoung.txt",
+      "Data/AccuracyOlder.txt"
+    ],
+    "scores": {
+      "MRT40": {
+        "minimum": 0,
+        "maximum": 40
+      },
+      "VSM24": {
+        "minimum": -24,
+        "maximum": 24
+      }
+    },
+    "expected_source_codes": 81,
+    "expected_groups": {
+      "Younger": 42,
+      "Older": 39
+    },
+    "expected_stimuli": [
+      "P1A",
+      "P1M",
+      "P1R",
+      "P2A",
+      "P2M",
+      "P2R"
+    ],
+    "styles": {
+      "A": "Abstract",
+      "M": "Mixed",
+      "R": "Realistic"
+    },
+    "coverage": "Ismini/reports/participant_coverage/participant_by_phase.csv",
+    "recording_links": "Ismini/reports/experimental_reconstruction/recording_linkage.csv",
+    "reconstruction_coverage": "Ismini/reports/experimental_reconstruction/participant_phase_route_condition.csv",
+    "movie_quality": "Ismini/reports/quality_eda/movie_interval_quality.csv",
+    "quality_methods": "Ismini/reports/quality_eda/methods.md",
+    "survey_coverage": "runs/2026-11-11_survey-integrate_v3/ismini/reports/participant_coverage_wide.csv",
+    "descriptive_support_markers_percent": [
+      50,
+      80
+    ],
+    "support_policy": "No feature eligibility threshold or participant exclusion is applied. Markers describe source-sample availability only, not time coverage or feature suitability.",
+    "source_priority": "Use All.Accuracy as supplied-score reference only if both supplied scores agree with every detailed/subgroup view for each participant. Contradictions stop preparation; do not choose a favorable view.",
+    "identity_policy": "Exact native foreign-key links remain exact; normalization of supplied source codes to reconstructed candidate people is evidence-qualified. Do not assign YO08/U02 to O08.",
+    "score_policy": "Import historical supplied scores, retain their source strings, hashes and row/column provenance. Do not rescore tests, select raw submissions, median-split ability or infer exact ages.",
+    "task_policy": "Learning-video episodes only. All native recordings remain in the registry, but questionnaire/follow-up gaze is not relabelled learning. No gaze features, filters, inferential tests or models in phases 1-2."
+  }
+}

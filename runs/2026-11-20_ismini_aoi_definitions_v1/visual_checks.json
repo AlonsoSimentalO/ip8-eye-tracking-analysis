@@ -1,0 +1,44 @@
+[
+  {
+    "stimulus": "P1M",
+    "aoi_name": "B1",
+    "time_us": 5630000,
+    "movie": "Ismini\\data\\ismini_original_data\\Movies\\6d63eda6-9034-4ae9-987a-0f486135670f.avi",
+    "vertices_count": 9
+  },
+  {
+    "stimulus": "P1M",
+    "aoi_name": "Build1",
+    "time_us": 20356000,
+    "movie": "Ismini\\data\\ismini_original_data\\Movies\\6d63eda6-9034-4ae9-987a-0f486135670f.avi",
+    "vertices_count": 8
+  },
+  {
+    "stimulus": "P1M",
+    "aoi_name": "T1",
+    "time_us": 11848000,
+    "movie": "Ismini\\data\\ismini_original_data\\Movies\\6d63eda6-9034-4ae9-987a-0f486135670f.avi",
+    "vertices_count": 8
+  },
+  {
+    "stimulus": "P2M",
+    "aoi_name": "B1",
+    "time_us": 19991000,
+    "movie": "Ismini\\data\\ismini_original_data\\Movies\\3e6db312-06e1-456c-9805-7c581e384a9a.avi",
+    "vertices_count": 4
+  },
+  {
+    "stimulus": "P2M",
+    "aoi_name": "Buildings2",
+    "time_us": 25090000,
+    "movie": "Ismini\\data\\ismini_original_data\\Movies\\3e6db312-06e1-456c-9805-7c581e384a9a.avi",
+    "vertices_count": 6
+  },
+  {
+    "stimulus": "P2M",
+    "aoi_name": "Route",
+    "time_us": 19991000,
+    "movie": "Ismini\\data\\ismini_original_data\\Movies\\3e6db312-06e1-456c-9805-7c581e384a9a.avi",
+    "vertices_count": 13
+  }
+]

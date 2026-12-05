@@ -1,0 +1,100 @@
+{
+  "format": "rebecca-quality-eda-v1",
+  "summary": {
+    "phase": "F",
+    "recordings": 59,
+    "samples": 7058052,
+    "study_codes_behaviour": 60,
+    "overall_any_code0_percent": 82.21765722326784,
+    "overall_both_code0_percent": 78.40812167436567,
+    "overall_any_on_display_percent": 81.31466019235903,
+    "video_samples": 3310598,
+    "video_any_code0_percent": 85.5657799587869,
+    "video_any_on_display_percent": 85.01430859319072,
+    "recording_any_code0_min_percent": 1.5580206007347115,
+    "recording_any_code0_median_percent": 91.52621948283334,
+    "recording_any_code0_max_percent": 98.87811076331856,
+    "relative_gap_gt25ms": 0,
+    "tracker_gap_gt25ms": 0,
+    "median_relative_period_us": 16621.0,
+    "median_tracker_hz": 60.009123931540294,
+    "behaviour_person_route_rows": 240,
+    "recognition_trials": 3840,
+    "recognition_keyed": 3840,
+    "recognition_missing": 7,
+    "jrd_trials": 1920,
+    "jrd_keyed": 1920,
+    "sequence_trials": 480,
+    "valid_sequence_permutations": 480,
+    "core_outputs_unchanged": true,
+    "restrictions": [
+      "No calibration-accuracy estimate",
+      "No video/AOI semantic gaze assignment",
+      "No fixation/blink detection",
+      "Pupil differences uncorrected for light/position",
+      "No inferential tests or filtering"
+    ],
+    "unresolved_scores": [
+      "sequence ordering error",
+      "VSM score"
+    ]
+  },
+  "files": {
+    "behaviour_person_route.csv": {
+      "bytes": 20231,
+      "mtime_ns": 1793991447590960900,
+      "sha256": "11cc26bb01fdccba606e82b642d405dccda0add26936d560ee09401372d1230a"
+    },
+    "interval_quality.parquet": {
+      "bytes": 404011,
+      "mtime_ns": 1793991447454463100,
+      "sha256": "f3fa3bd657ead50c29321c13bc44d31908d9edb913ef3a304049ea63b0eae8da"
+    },
+    "measurement_histograms.npz": {
+      "bytes": 378865,
+      "mtime_ns": 1793991447230754100,
+      "sha256": "0fc41e7c097d7157316e960bb55eec6816a6a8ba41af53837c959b6f3a139b57"
+    },
+    "pooled_quality.csv": {
+      "bytes": 88079,
+      "mtime_ns": 1793991447359846100,
+      "sha256": "f51d43ad9ca133b00597988601c2c67f39299ccf91726bd0a5becd50071b4a85"
+    },
+    "protocol.json": {
+      "bytes": 1344,
+      "mtime_ns": 1793991434947789600,
+      "sha256": "2372f8667e94624b77fb0b61fcdd10c8470309aae7af85fd8a216a29bc7c4b21"
+    },
+    "recording_quality.csv": {
+      "bytes": 89895,
+      "mtime_ns": 1793991447294752700,
+      "sha256": "e3de5ad63ff3cae754bc229973c3fc7f7288bf141d8861d892d2c304e0a38542"
+    },
+    "recording_task_route_quality.csv": {
+      "bytes": 1510968,
+      "mtime_ns": 1793991447353845400,
+      "sha256": "58636447c6a6cd8c43e64a8a835a646b4329f7c72fd7acac8e8a1f62e064cffe"
+    },
+    "spatial_histograms.npz": {
+      "bytes": 323567,
+      "mtime_ns": 1793991447281753000,
+      "sha256": "a13e81b1794f3870ffcacd18c75e19506ad1e54399cb187528ae830125af8a41"
+    },
+    "timestamp_interval_histograms.json": {
+      "bytes": 15758,
+      "mtime_ns": 1793991447290754100,
+      "sha256": "2dc9ec2605e496c7bca402a1ca37e0a4c08fa32876ba3d185bf3cb9b253989fe"
+    },
+    "time_bins_5s.csv": {
+      "bytes": 1153813,
+      "mtime_ns": 1793991447408883300,
+      "sha256": "1ed7273aad6bbf4a2c3add2d9dc510b74896cdc86c98036f026b97797dff41de"
+    },
+    "unavailable_runs.npz": {
+      "bytes": 142142,
+      "mtime_ns": 1793991447289753000,
+      "sha256": "78c6580a19eda11a37d889e612a771283f08edfb63a59ed1bcc558febec94a06"
+    }
+  },
+  "script_sha256": "0bbba6b01d12f8441cb7bec721cf1750c49e5377858286cbd731ad03795e1faa"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "source": "Data/TasksInPublications/All.Accuracy.txt",
+    "issue": "Leading unlabelled export index explicitly named _source_row_index; original unchanged."
+  },
+  {
+    "source": "Data/TasksInPublications/Young.Accuracy.W0.W1.txt",
+    "issue": "Leading unlabelled export index explicitly named _source_row_index; original unchanged."
+  },
+  {
+    "source": "Data/TasksInPublications/older.Accuracy.W0.W1.txt",
+    "issue": "Leading unlabelled export index explicitly named _source_row_index; original unchanged."
+  },
+  {
+    "source": "Data/AccuracyYoung.txt",
+    "issue": "Leading unlabelled export index explicitly named _source_row_index; original unchanged."
+  },
+  {
+    "source": "Data/AccuracyOlder.txt",
+    "issue": "Leading unlabelled export index explicitly named _source_row_index; original unchanged."
+  }
+]

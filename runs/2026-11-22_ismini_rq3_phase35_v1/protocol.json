@@ -1,0 +1,17 @@
+{
+  "prepared": "runs/2026-11-22_ismini_rq3_phases1_2_v2",
+  "masks": "runs/2026-11-21_ismini_aoi_phase4_v1",
+  "stimulus": "P1M",
+  "target": "B1",
+  "comparators": [
+    "other_non_route",
+    "route_only"
+  ],
+  "minimum_visible_seconds": 1,
+  "minimum_observed_seconds": 1,
+  "minimum_coverage": 0.5,
+  "high_coverage": 0.8,
+  "minimum_people": 20,
+  "minimum_positive_share": 5,
+  "step_fraction": 0.1
+}

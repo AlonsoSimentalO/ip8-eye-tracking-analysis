@@ -1,0 +1,36 @@
+{
+  "pupil_episode_coverage": {
+    "ismini": {
+      "Flexible": {
+        "episodes": 315,
+        "people": 79,
+        "median_binocular_sensitivity_abs_mm": 0.00080108642578125,
+        "median_loss_trim_sensitivity_abs_mm": 0.00719451904296875
+      },
+      "Strict": {
+        "episodes": 226,
+        "people": 67,
+        "median_binocular_sensitivity_abs_mm": 0.00032806396484375,
+        "median_loss_trim_sensitivity_abs_mm": 0.00359344482421875
+      }
+    },
+    "rebecca": {
+      "Flexible": {
+        "episodes": 207,
+        "people": 56,
+        "median_binocular_sensitivity_abs_mm": 0.00171661376953125,
+        "median_loss_trim_sensitivity_abs_mm": 0.00225830078125
+      },
+      "Strict": {
+        "episodes": 196,
+        "people": 55,
+        "median_binocular_sensitivity_abs_mm": 0.0015869140625,
+        "median_loss_trim_sensitivity_abs_mm": 0.00212860107421875
+      }
+    }
+  },
+  "pupil_diameter_candidate_admitted": true,
+  "task_evoked_pupil_cognitive_interpretation_admitted": false,
+  "ismini_frame_and_gaze_local_brightness_proxy": true,
+  "rebecca_brightness_available": false
+}

@@ -1,0 +1,215 @@
+{
+  "M1_design/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.12476741186467978,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    }
+  ],
+  "M2_abilities/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.148203642275438,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M3_quality/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.15134599972523996,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M4_age_MRT/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.15403175707717492,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M5_age_VSM/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.15789333177969433,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "M6_age_rendering/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.14848221265116573,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_common_M3/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.15134599972523996,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_no_realistic_M3/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.16776135817145643,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_window20_M3/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.14766691694268655,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_raw_M3/temporal_rms_change": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": false,
+      "valid_covariance": true,
+      "icc": 0.0038311971297428343,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": false,
+      "warnings": [
+        "Maximum Likelihood optimization failed to converge. Check mle_retvals",
+        "MixedLM optimization failed, trying a different optimizer may help.",
+        "Gradient optimization failed, |grad| = 0.571964"
+      ]
+    },
+    {
+      "optimizer": "powell",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 2.1618319120183048e-09,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": false,
+      "warnings": []
+    },
+    {
+      "optimizer": "declared_cluster_OLS_fallback",
+      "usable": true,
+      "reason": "No numerically adequate interior random-intercept fit"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "recording_id": "f8a71a3f-8d8d-4a25-9470-dbf00f467635",
+  "participant_id": "a801ea80-8b43-4640-a1bd-997ae1af31a9",
+  "test_id": "d0214378-1007-4206-bb64-5355631b0b37",
+  "database_valid": true,
+  "db_start": 24967715410,
+  "db_stop": 26746251810,
+  "recording_version": "3.4.6",
+  "data_quality": 35,
+  "gaze_quality": 51,
+  "tracking_width_mm": 2406.0,
+  "tracking_height_mm": 1344.997802734375,
+  "test_label": "01-Part2-EN",
+  "project_id": "0a5c3262-55a4-47f4-8ca3-597e119df557",
+  "participant_key": "P0171",
+  "candidate_person_key": "C0042",
+  "candidate_cohort_code": "Y",
+  "candidate_identity_status": "pattern_based_unconfirmed",
+  "session_label": "Part2",
+  "test_order_code": "01",
+  "display_width_px": 1280,
+  "display_height_px": 720,
+  "stage": "valid_expansion",
+  "source": "data\\ismini_original_data\\GazeData\\f8a71a3f-8d8d-4a25-9470-dbf00f467635.tgd",
+  "status": "completed",
+  "started_utc": "2026-10-29T17:35:17.069212+00:00",
+  "decoder_version": "tgd-core-0.1",
+  "native_samples": 533644,
+  "companion": {
+    "exists": true,
+    "count": 533644,
+    "size_formula_matches": true,
+    "count_matches_tgd": true
+  },
+  "source_sha256": "8e4991e5c86586e7df56a55469a463fff750fd5f35d5832f8f221a1f6ffea98e",
+  "source_size": 36289092,
+  "source_mtime_ns": 1464014120000000000,
+  "samples_written": 533644,
+  "validity_pair_counts": {
+    "0,0": 103246,
+    "0,4": 22753,
+    "1,3": 30442,
+    "2,2": 57958,
+    "3,1": 31192,
+    "4,0": 25367,
+    "4,4": 262686
+  },
+  "eye_unavailable_counts": {
+    "left_code4": 288053,
+    "right_code4": 285439,
+    "both_code4": 262686
+  },
+  "nonfinite_native_float_counts": {
+    "gaze_left_x_mm": 0,
+    "gaze_left_y_mm": 0,
+    "gaze_right_x_mm": 0,
+    "gaze_right_y_mm": 0,
+    "pupil_left_mm": 0,
+    "pupil_right_mm": 0
+  },
+  "clock_statistics": {
+    "clock0": {
+      "nonpositive_steps": 0,
+      "max_step_us": 3507,
+      "steps_over_10000us": 0,
+      "first_us": 4080,
+      "last_us": 1778525246
+    },
+    "clock8": {
+      "nonpositive_steps": 0,
+      "max_step_us": 3507,
+      "steps_over_10000us": 0,
+      "first_us": 1464014513260150,
+      "last_us": 1464016291780365
+    }
+  },
+  "condition_sample_counts": {
+    "unassigned": 452993,
+    "A": 26721,
+    "M": 27004,
+    "R": 26926
+  },
+  "stimulus_sample_counts": {
+    "unassigned": 452993,
+    "P2A.avi": 26721,
+    "P1M.avi": 27004,
+    "P2R.avi": 26926
+  },
+  "interval_sample_counts": {
+    "ab14afc0-1681-499f-b3ad-ee082a035d05": 26721,
+    "39e91149-8b8a-42ea-906f-45dd7d491ce9": 27004,
+    "5d215d94-f279-4a27-80a1-f50b9c47e2c9": 26926
+  },
+  "ambiguous_interval_samples": 0,
+  "schema_sha256": "9921e98ce2fe177a0430dc9a783f1707b6e2e8e1b991fe47bfaf8f805da264d6",
+  "pipeline_sha256": "9aa87d3aa7363bde6afd2ad26f18586c8f7d382fa94f6711c443b08eaeb8a134",
+  "frozen_reference_reader_sha256": "bec48b28fe867aad326f9d250c6aa67c6e7ac637303aebf0c85cd6a80f0803ea",
+  "roundtrip": {
+    "rows_verified": 533644,
+    "all_numeric_cells_source_equal": true,
+    "all_float32_bits_source_equal": true,
+    "linkage_and_condition_columns_verified": true,
+    "page_checksums_verified": true
+  },
+  "source_unchanged": true,
+  "output_sha256": "cb9917f2db0f1e7bb3e6a157dcde5f3e9a510078e625bd94979d3e42510db7ea",
+  "output_bytes": 7940541,
+  "output": "samples\\f8a71a3f-8d8d-4a25-9470-dbf00f467635.parquet",
+  "completed_utc": "2026-10-29T17:35:19.821659+00:00"
+}

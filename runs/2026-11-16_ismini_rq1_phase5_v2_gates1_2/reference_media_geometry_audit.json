@@ -1,0 +1,35 @@
+{
+  "fields": [
+    "MediaPosX (ADCSpx)",
+    "MediaPosY (ADCSpx)",
+    "MediaWidth",
+    "MediaHeight",
+    "RecordingResolution"
+  ],
+  "workbooks": {
+    "data/IsminiLokkaExperiment1_03-Part1-DE_P1M.avi.xlsx": [
+      {
+        "values": [
+          "-320",
+          "-180",
+          "1920",
+          "1080",
+          "1280 x 720"
+        ],
+        "rows": 190270
+      }
+    ],
+    "data/IsminiLokkaExperiment1_03-Part2-DE_P2M.avi.xlsx": [
+      {
+        "values": [
+          "-320",
+          "-180",
+          "1920",
+          "1080",
+          "1280 x 720"
+        ],
+        "rows": 187282
+      }
+    ]
+  }
+}

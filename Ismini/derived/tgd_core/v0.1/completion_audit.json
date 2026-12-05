@@ -1,0 +1,68 @@
+{
+  "step": 9,
+  "completed_utc": "2026-10-29T17:38:15.803912+00:00",
+  "all_264_database_rows_reconciled": true,
+  "all_native_tgd_files_accounted_for": true,
+  "parquet_sample_files_verified": 264,
+  "sample_rows_reconciled": 114752185,
+  "every_numeric_value_verified_by_converter": true,
+  "native_float32_bits_preserved": true,
+  "original_sources_unchanged": true,
+  "invalid_recording_audit": {
+    "recordings": 15,
+    "samples": 2090,
+    "minimum_samples": 13,
+    "maximum_samples": 265,
+    "all_core_bits_recovered": true,
+    "movie_intervals": 0,
+    "interpretation": "Native data are technically recoverable; database invalid flag preserved. Why recordings were marked invalid is not established."
+  },
+  "source_time_warnings": [
+    {
+      "recording_id": "35ce6a3e-a244-4994-8f4e-53d17a7923e5",
+      "database_valid": true,
+      "reasons": [
+        "native_recording_time_outside_database_duration"
+      ],
+      "first_recording_time_us": -931,
+      "negative_samples_in_first_row_group": 1,
+      "last_time_within_database_duration": true,
+      "action": "preserved_exactly; warning in manifest; no trimming or time shift"
+    },
+    {
+      "recording_id": "90115175-5ad7-40eb-8802-ff67ea703ec7",
+      "database_valid": true,
+      "reasons": [
+        "native_recording_time_outside_database_duration"
+      ],
+      "first_recording_time_us": -820,
+      "negative_samples_in_first_row_group": 1,
+      "last_time_within_database_duration": true,
+      "action": "preserved_exactly; warning in manifest; no trimming or time shift"
+    },
+    {
+      "recording_id": "93f9a372-a999-4c00-8ef5-8cb87e1e5ce2",
+      "database_valid": true,
+      "reasons": [
+        "native_recording_time_outside_database_duration"
+      ],
+      "first_recording_time_us": -157,
+      "negative_samples_in_first_row_group": 1,
+      "last_time_within_database_duration": true,
+      "action": "preserved_exactly; warning in manifest; no trimming or time shift"
+    },
+    {
+      "recording_id": "98ef78a3-ef44-482a-a2ad-1416196063cf",
+      "database_valid": false,
+      "reasons": [
+        "native_recording_time_outside_database_duration"
+      ],
+      "first_recording_time_us": -3483,
+      "negative_samples_in_first_row_group": 2,
+      "last_time_within_database_duration": true,
+      "action": "preserved_exactly; warning in manifest; no trimming or time shift"
+    }
+  ],
+  "unlinked_temporary_asset_groups": 1,
+  "recovery_script_sha256": "9aa87d3aa7363bde6afd2ad26f18586c8f7d382fa94f6711c443b08eaeb8a134"
+}

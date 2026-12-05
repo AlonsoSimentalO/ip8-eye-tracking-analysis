@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "source_rows": 81,
+  "score_cells": 486,
+  "exact_source_view_cells": 486,
+  "linked_intervals": 483,
+  "scores_without_gaze": 3,
+  "questionnaire_item_fields": 84,
+  "sources": [
+    {
+      "source_file": "Ismini/survey_data/raw/handover_2026-11-13/Data/AccuracyYoung.txt",
+      "rows": 42,
+      "score_cells": 252,
+      "archive_member": "DocumentsForHandover/Data/AccuracyYoung.txt",
+      "sha256": "bee93c7faa99c11eb79204105e6cf061a4439fbadef7d34cbf44f3a4bbb7b1c5",
+      "original_archive_member_agrees": true,
+      "source_view_exact_string_agreement": true
+    },
+    {
+      "source_file": "Ismini/survey_data/raw/handover_2026-11-13/Data/AccuracyOlder.txt",
+      "rows": 39,
+      "score_cells": 234,
+      "archive_member": "DocumentsForHandover/Data/AccuracyOlder.txt",
+      "sha256": "4549d1b655e2afe649b5585cc17edcd90250b17b3e634f992109b51bb9cf8313",
+      "original_archive_member_agrees": true,
+      "source_view_exact_string_agreement": true
+    }
+  ],
+  "unclassified_native_intervals": "Four remain separate in frozen reconstruction; not reassigned"
+}

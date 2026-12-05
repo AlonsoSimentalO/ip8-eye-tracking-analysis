@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-18",
+  "scope": "append-only figures and current README companions; no model refits",
+  "baseline_family_mapping": {
+    "01_model_coverage": "01_coverage",
+    "02_primary_estimates": "03_primary_coefficients",
+    "03_model_sequence": "04_model_sequence",
+    "04_interactions": "05_interactions",
+    "05_residual_diagnostics": "06_residual_diagnostics",
+    "06_residual_groups": "12_residual_groups",
+    "07_participant_influence": "07_influence",
+    "08_ability_overlap": "13_ability_overlap",
+    "09_subset_sensitivities": "14_subset_sensitivities"
+  },
+  "baseline_comparison_mapping": {
+    "01_primary_comparison": "01_primary_comparison",
+    "02_common_set": "02_common_set",
+    "03_cluster_robust_sensitivity": "04_cluster_OLS_comparison",
+    "04_interactions_comparison": "05_interactions_comparison"
+  },
+  "new_files": [
+    "Strict/figures/12_residual_groups.png",
+    "Strict/figures/12_residual_groups.svg",
+    "Strict/figures/12_residual_groups.pdf",
+    "Strict/figures/13_ability_overlap.png",
+    "Strict/figures/13_ability_overlap.svg",
+    "Strict/figures/13_ability_overlap.pdf",
+    "Strict/figures/14_subset_sensitivities.png",
+    "Strict/figures/14_subset_sensitivities.svg",
+    "Strict/figures/14_subset_sensitivities.pdf",
+    "Flexible/figures/12_residual_groups.png",
+    "Flexible/figures/12_residual_groups.svg",
+    "Flexible/figures/12_residual_groups.pdf",
+    "Flexible/figures/13_ability_overlap.png",
+    "Flexible/figures/13_ability_overlap.svg",
+    "Flexible/figures/13_ability_overlap.pdf",
+    "Flexible/figures/14_subset_sensitivities.png",
+    "Flexible/figures/14_subset_sensitivities.svg",
+    "Flexible/figures/14_subset_sensitivities.pdf",
+    "Comparison/figures/05_interactions_comparison.png",
+    "Comparison/figures/05_interactions_comparison.svg",
+    "Comparison/figures/05_interactions_comparison.pdf",
+    "Strict/README_figures_complete.md",
+    "Flexible/README_figures_complete.md",
+    "Comparison/README_figures_complete.md",
+    "README_figures_complete.md"
+  ],
+  "current_families_per_version": 14,
+  "current_comparison_families": 5
+}

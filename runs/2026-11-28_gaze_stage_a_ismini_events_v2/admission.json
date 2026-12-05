@@ -1,0 +1,15 @@
+{
+  "reference_segments": 14,
+  "reference_people": 7,
+  "export_pairing_confirmed_by_policy": {
+    "Strict": true,
+    "Flexible": true
+  },
+  "native_event_transfer_passed_by_policy": {
+    "Strict": false,
+    "Flexible": false
+  },
+  "historical_k_pairs_both_policies": 3204,
+  "advance_ismini_event_metrics_to_models": false,
+  "manuscript_exact_reproduction": false
+}

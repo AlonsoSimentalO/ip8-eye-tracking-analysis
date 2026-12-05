@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "independent_dwell_rows": 748,
+  "max_dwell_seconds_error": 0.0,
+  "independent_transition_count_checks": 176,
+  "independent_scalar_polygon_checks": 2975,
+  "reference_domains": [
+    {
+      "scope": "after_movie_tail",
+      "object_cases": 119,
+      "screens_passed": 91
+    },
+    {
+      "scope": "full_export",
+      "object_cases": 119,
+      "screens_passed": 115
+    },
+    {
+      "scope": "known_movie_domain",
+      "object_cases": 119,
+      "screens_passed": 119
+    },
+    {
+      "scope": "pilot_windows",
+      "object_cases": 119,
+      "screens_passed": 119
+    }
+  ],
+  "dwell_summary": [
+    {
+      "policy": "Strict",
+      "all_window_object_rows": 374,
+      "observed_fractions": 202,
+      "unobserved_or_not_visible": 172,
+      "sensitivity_005_flags": 56,
+      "median_maximum_absolute_change": 0.02934781138504411,
+      "coverage_above1_quadrature_cases": 4,
+      "maximum_quadrature_coverage": 1.0138708333333333
+    },
+    {
+      "policy": "Flexible",
+      "all_window_object_rows": 374,
+      "observed_fractions": 202,
+      "unobserved_or_not_visible": 172,
+      "sensitivity_005_flags": 56,
+      "median_maximum_absolute_change": 0.029244251279653702,
+      "coverage_above1_quadrature_cases": 4,
+      "maximum_quadrature_coverage": 1.0138708333333333
+    }
+  ],
+  "source_sealed_files_unchanged": 119,
+  "no_new_model_or_full_cohort_measurements": true
+}

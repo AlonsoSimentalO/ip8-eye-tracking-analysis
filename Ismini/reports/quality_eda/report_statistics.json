@@ -1,0 +1,13 @@
+{
+  "valid_recordings": 249,
+  "candidate_codes": 81,
+  "hz_distribution": {
+    "min": 299.21565671697,
+    "p25": 300.0486191994154,
+    "median": 300.0496422095015,
+    "p75": 300.05144626040334,
+    "max": 300.06446384898356
+  },
+  "anomaly_ledger_recordings": 222,
+  "scope": "descriptive, no exclusions"
+}

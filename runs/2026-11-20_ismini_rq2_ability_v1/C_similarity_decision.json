@@ -1,0 +1,5 @@
+{
+  "status": "unresolved_no_independently_justified_margin",
+  "formal_equivalence_tests": 0,
+  "decision": "No project evidence defines a scientifically negligible difference for these four metrics. Numerical precision, decoder agreement and processing stability are not cognitive similarity margins. Report supported contrasts and uncertainty, without TOST, post-hoc margins or claims of equivalence."
+}

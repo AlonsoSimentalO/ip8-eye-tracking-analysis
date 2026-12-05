@@ -1,0 +1,47 @@
+{
+  "study": "ismini+rebecca",
+  "command": "gaze-metrics-stage-a-ismini-events",
+  "status": "complete",
+  "package_sha256": "7cbd5d31b7d05a0b2483d9c879636b7d5b214c6d87771a2c2b473ea22d097715",
+  "started_utc": "2026-11-28T17:26:06.348851+00:00",
+  "result": {
+    "reference_segments": 14,
+    "reference_people": 7,
+    "export_pairing_confirmed_by_policy": {
+      "Strict": true,
+      "Flexible": true
+    },
+    "native_event_transfer_passed_by_policy": {
+      "Strict": false,
+      "Flexible": false
+    },
+    "historical_k_pairs_both_policies": 3204,
+    "advance_ismini_event_metrics_to_models": false,
+    "manuscript_exact_reproduction": false
+  },
+  "completed_utc": "2026-11-28T17:26:10.163452+00:00",
+  "outputs": {
+    "admission.json": "91ac1a8143be28386569223a704a63deba47ab79a62b2057ede231c36fd6d624",
+    "figures/01_ismini_saccadic_amplitude_alignment.pdf": "093f619f30ac0e3afc3e04b488fc685ededda31db2e0609c2841ff050e240d82",
+    "figures/01_ismini_saccadic_amplitude_alignment.png": "d56343402f4d76f8bc02eb1f2689d57facb1b2e7020379e5da706234974f66fe",
+    "figures/01_ismini_saccadic_amplitude_alignment.svg": "ef7c50e62924f98566a564abcd8786ac0bd52376585bef42ececcc3ad825ea82",
+    "fixed_event_subsampling.csv": "572d8a5749554bbef807fbc4f44e73bde6ab3a7d095f6bedf698b225cb1e2283",
+    "fixed_event_subsampling.parquet": "e3a13be936a05967c1dc0064a8473bb1850da91fb06864b83563c5d804163bed",
+    "heldout_agreement.csv": "43999666a8ea48ba0d591ba829dc80652f0677c4c8a487401845dc119637b62c",
+    "heldout_agreement.parquet": "0362343524ff77a9c7468a3765766445e1f82822a62331459757b32dc4b5b12b",
+    "historical_k_pilot_bins.csv": "64d3dd2c99c5f48411813ba1f594ffdfcf1ab526a598ba158bfffca7738d0754",
+    "historical_k_pilot_bins.parquet": "e606e2110d0cf9509cc1b691df8fd1e96ebbb5694a2861653b7df9ee6aba63ff",
+    "historical_k_pilot_pairs.csv": "26078439d1c648715e947e1869266a60bd0e716ba82c6767e0a42231262e56c4",
+    "historical_k_pilot_pairs.parquet": "5b1054ac8f9880c154551510fef5a67a68dbe024e7d4b9d29909db696d3d9686",
+    "historical_k_pilot_scaling.csv": "c3ca0dc840a6576c7718e94fcca5ae7213c067cbd51368f2cb21b8f38b3b6c07",
+    "historical_k_pilot_scaling.parquet": "873b5fc1e5c29b0da181a21446b9e5dcc416fe64392ee6c91390841ab0f4a865",
+    "ismini_export_pairing.csv": "286635cf2d657920748f1bed771281cacb43f6f7498cf951d7af125ff6e127cf",
+    "ismini_export_pairing.parquet": "2b3564a83cce68408e4c47251463e047dd46ac3c63bb0d9ebd891c12db299232",
+    "native_matched_triplets.csv": "4c9871def3111e1bfaea0c69656eb2861fc3200eea24fe8a5a1d4ef095d3af79",
+    "native_matched_triplets.parquet": "f7ceb5cda28401f80490ab748e6b9be867102d95cba0964594731c94d945dcc5",
+    "pair_inventory.csv": "2ae177faaf234724deb9563d1168ebc79f2561b8855bb29310329a4b5cb9056a",
+    "pair_inventory.parquet": "5d8aea1f0f85c6aa2f61f49d33f9ae8521f305b3689d7f06659dbe2b201dff50",
+    "protocol.json": "7409ad84ee06776d46962cb174b3c2f92af0021b37cdf86158d6caf902f7cfea",
+    "sources.json": "dd4bd76bfb956cfa8d7ef4dc975403d3b15132d455f96bca2c0492a6cec6c5de"
+  }
+}

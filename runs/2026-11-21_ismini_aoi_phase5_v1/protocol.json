@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-21",
+  "primary_region": "Route",
+  "strata": "Stimulus and age",
+  "screening": [
+    "observed",
+    "coverage50",
+    "coverage80",
+    "prior_episode_eligible",
+    "probe_within_5pp"
+  ],
+  "association": "Pairwise descriptive Spearman rho with no significance testing",
+  "repeated_people": "One person per stimulus. Cross-route differences are paired by person.",
+  "legacy_metrics": "Require the original endpoint-specific eligibility for each redundancy comparison.",
+  "object_ids": "Describe all original IDs within stimulus. No inferred homologs or object-wise association search."
+}

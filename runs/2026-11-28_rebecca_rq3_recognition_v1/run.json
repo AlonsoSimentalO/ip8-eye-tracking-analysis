@@ -1,0 +1,40 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-recognition",
+  "status": "complete",
+  "package_sha256": "2a9bae5f0e85e4ff9d9b91c308590b353452f5f2a1b38b58f3f0716d71a6cca2",
+  "started_utc": "2026-11-28T15:26:28.150991+00:00",
+  "result": {
+    "recognition_trials": 3840,
+    "recognition_routes": 240,
+    "linked_gaze_trials": 3776,
+    "fits": 91,
+    "age_encoded_from": "runs/2026-11-28_rebecca_rq3_age_v1"
+  },
+  "completed_utc": "2026-11-28T15:26:30.447203+00:00",
+  "outputs": {
+    "age_curve.csv": "988dc46c1fcdb9038ceae7834cf764fc80a6e3c94d55f70fe12a152271fab93e",
+    "age_curve.parquet": "d15268810c695a49702a4d2c5461b7d93dca56d89ed58fd8f8015885d757f928",
+    "coverage.csv": "e4d379273c775fe07ba69b3826631b3e4fdb2e5eac65e312dc4b46d744be5b24",
+    "coverage.parquet": "bce351adfa7bd9035a5f41c15614d98304868c2b8ce7ecdc9d189045f8605683",
+    "diagnostics.csv": "6ad8836275e866165cdceeaf109c306407dcc38caba4e98af063b0e12e8c4d53",
+    "diagnostics.parquet": "1ab213553cb6960972e877e6ce2aedf7230331adcc149a31da31ed677db05d1c",
+    "effects.csv": "9d0965f64bba94027791ad6b45bddc1ad0b52235c3ad114e87bde7e3da232e0e",
+    "effects.parquet": "29c274df5e2fed11cfe22ac5cf1ec51ba9cedd0544f69b64f899e8cf6fa6439e",
+    "figures/01_recognition_accuracy_age_adjustment.pdf": "d598c545780e81f568b7a5eaf854199dedda98fbfd56d1dacee53f4cdf201a68",
+    "figures/01_recognition_accuracy_age_adjustment.png": "32a4ef8270935e918ce9716cbbf0165bfd1d9b6823674e4802c235d5180ff91f",
+    "figures/01_recognition_accuracy_age_adjustment.svg": "b63cb8561640f44b4392155ef3a04d32200aa747b124a4fa8002d28c1b4b8ce8",
+    "figures/02_secondary_recognition_outcomes.pdf": "f2f3815d65bccd3f371c8f44716e44918758a2d1c1579cb5b4917df509ea2b81",
+    "figures/02_secondary_recognition_outcomes.png": "7f04d18e1eb04a71c1c66c3b80853ddfd28cd977709f9529b0f2c4453552c878",
+    "figures/02_secondary_recognition_outcomes.svg": "6ddf077296d2f286c371fb74b357b3021e9e7b1478989df99448a6f4a071abb4",
+    "figures/03_continuous_age_and_accuracy.pdf": "8263d4547ead202b039c1ee48e5554ee20a55096e0ce631c12cd69d2b5d2ca42",
+    "figures/03_continuous_age_and_accuracy.png": "223d97aafa42c751cc79a34e20f67855b7b08631c3935b37c3af7548018a170d",
+    "figures/03_continuous_age_and_accuracy.svg": "6266d36824c1f756e5cf0b0660e41970707537a3ecabab96d0d87060890904db",
+    "linkage_audit.json": "8d9dfb3015cba722e8557d89164441b67a448cccb2b380e4a387186ba198d927",
+    "matched_age_comparisons.csv": "0312e8deeded7f7b7246bd2b380897278f7191176df5aba204d40176320fd5a5",
+    "matched_age_comparisons.parquet": "a2ffd3dad8f8d781caa73507af5e27b45eef4a38f3958e22a24bf8bb0e350a00",
+    "model_verification.json": "dab3df3fce6ceec1967ee967a61f084264166687e3289dfd158f67bb06ce8f0d",
+    "protocol.json": "3ede796dca99695264eafc4b4b8df0e101d550fc08139d71b86e0eb5d996e9f7",
+    "sources.json": "bfde2bd9ad7ba4334d8a831c34914ef425875bef7403b9b8163e7ee952e0a058"
+  }
+}

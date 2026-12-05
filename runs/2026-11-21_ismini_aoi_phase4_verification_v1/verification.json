@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "sealed_files": 191,
+  "masks": 161,
+  "dwell_rows": 5474,
+  "maximum_absolute_accounting_error": 2.220446049250313e-16,
+  "zero_offset_route_checks": 322
+}

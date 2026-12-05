@@ -1,0 +1,142 @@
+{
+  "Ismini/data/ismini_original_data/database.db3": {
+    "size": 300561408,
+    "mtime_ns": 1790951937911804300,
+    "sha256": "df3a207ad0b4988da660e6474044fbd826d37aa9c3ad967e344dba540730020d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/reference_manifest.json": {
+    "size": 9859,
+    "mtime_ns": 1794856637427766400,
+    "sha256": "d973311a1f9bcb793130d328ef23a87ea53e9c9435c7a264c41c0e2020f5f99b"
+  },
+  "configs/studies/ismini.json": {
+    "size": 921,
+    "mtime_ns": 1793999833612088200,
+    "sha256": "73048d879adf5fbb2ef66d62a0c4e0989661daaabf2350b65d0b7615eb64c0c2"
+  },
+  "Ismini/data/IsminiLokkaExperiment1_03-Part1-DE_P1M.avi.xlsx": {
+    "size": 21565992,
+    "mtime_ns": 1604828784000000000,
+    "sha256": "e6e876b52cdece037d743fb63fe7b74db8a3b13b97e70e12eadda8ad37999c86"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R233.npz": {
+    "size": 1188178,
+    "mtime_ns": 1794856590014904600,
+    "sha256": "975e91c84d601fb0a6765651900596c3bddefcd5e0b57ac2a805011a7414e71a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R250.npz": {
+    "size": 1529341,
+    "mtime_ns": 1794856590305135300,
+    "sha256": "1e9a7946fed095e82fe0b45327789fe6274b62299e975cff03c78ad10de5d77a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R223.npz": {
+    "size": 1515202,
+    "mtime_ns": 1794856590587642600,
+    "sha256": "bb49846117318880707fcc97a1b7b6503deeba530a269a45b439d949a217fafd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R178.npz": {
+    "size": 1481263,
+    "mtime_ns": 1794856590864171200,
+    "sha256": "9eeae5aefecdbf8164ebee804479658e5da05fa9a9941efcbe980aeef9a69b9a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R243.npz": {
+    "size": 1498719,
+    "mtime_ns": 1794856591137125600,
+    "sha256": "a4045f0d6c6097efb8854ac4415f160dc4fbb2cf28bdfba8313e047a78331746"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R241.npz": {
+    "size": 1432162,
+    "mtime_ns": 1794856591416960900,
+    "sha256": "ac45daaddc497f3550f53dba1a072f50e64e8545b36b884fe1d4e2ad0985c6ea"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R108.npz": {
+    "size": 1513523,
+    "mtime_ns": 1794856591732122200,
+    "sha256": "f7a09346956e8f1d7161694510bfe70f85b8b5fdcc9d055ffa21ac700132a339"
+  },
+  "Ismini/data/IsminiLokkaExperiment1_03-Part2-DE_P2M.avi.xlsx": {
+    "size": 20407186,
+    "mtime_ns": 1604828958000000000,
+    "sha256": "5f8669ed3635c14c7a85d55d30593a45eee797159cc224420fb081abb3bac01b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R080.npz": {
+    "size": 1392503,
+    "mtime_ns": 1794856635807231700,
+    "sha256": "95e9686db5ed0c65d01d177112b83f9025cb77ec853c26fa69a5ddd57b0a6d25"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R107.npz": {
+    "size": 1553170,
+    "mtime_ns": 1794856636093840900,
+    "sha256": "8ace12797a2d0e290071e3be2b62c6943cf7336a05177b136147211815c53c7b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R151.npz": {
+    "size": 1453908,
+    "mtime_ns": 1794856636360673300,
+    "sha256": "01e82d92d2bb8303e514e6f02f0611738e1ce6cd1128f6240b66236abc5b4198"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R024.npz": {
+    "size": 1544530,
+    "mtime_ns": 1794856636647353400,
+    "sha256": "7ebe3c7371ce1a50b2f33762495a8a8eda922209cd635ccb2d1aebdb65868d8f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R144.npz": {
+    "size": 1380246,
+    "mtime_ns": 1794856636900555100,
+    "sha256": "ad4db1c04250bfbc5e15f72b25f96c62253141bfadbca4ba05d5fc6244b95d83"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R244.npz": {
+    "size": 1330659,
+    "mtime_ns": 1794856637169654900,
+    "sha256": "bf16cd127d74f106524c33ab97437eed2aacc7a896b7b56ac1d94d59d53631f0"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R262.npz": {
+    "size": 1192643,
+    "mtime_ns": 1794856637426765800,
+    "sha256": "4cdf39cc24f94251cba6eafe5b704fbe787b0dd29faf2ef01e34a090d2b8eb86"
+  },
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery/all_movie_interval_linkage.parquet": {
+    "size": 61310,
+    "mtime_ns": 1795098468280614200,
+    "sha256": "f14a8a0a3c8c058ee373e23522c1e616edac37b9a0f299d78615a34ddcec9a55"
+  },
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery/movie_probes.parquet": {
+    "size": 2634,
+    "mtime_ns": 1795098469045199200,
+    "sha256": "39fb92d3c6eeb8ba122b76a8acb5d20540fe337956220de00264d38b4b7db702"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/episode_registry.parquet": {
+    "size": 121924,
+    "mtime_ns": 1794850323582952300,
+    "sha256": "81bcb4d0dbf74889c0f30a9c73baa2ada2e1b826a47918c6023708f2f4b66c83"
+  },
+  "Ismini/data/ismini_original_data/Movies/3e6db312-06e1-456c-9805-7c581e384a9a.avi": {
+    "size": 83712814,
+    "mtime_ns": 1461662968000000000,
+    "sha256": "03acdd61a1a705944c597164ee410e141286aa008779ad156ea46ff6be6f218c"
+  },
+  "Ismini/data/ismini_original_data/Movies/48f6acf7-39de-4032-a387-fdf2ed2492a1.avi": {
+    "size": 47207314,
+    "mtime_ns": 1461662952000000000,
+    "sha256": "2e977b978cb1eefdf9064205325664f13b8afe6e77d8a533098be71097f7768b"
+  },
+  "Ismini/data/ismini_original_data/Movies/6d63eda6-9034-4ae9-987a-0f486135670f.avi": {
+    "size": 91992494,
+    "mtime_ns": 1461662960000000000,
+    "sha256": "f7a9d00875b7785f5baaa044457eb7b0adef60d07c953c1cf0d3071e4251cb22"
+  },
+  "Ismini/data/ismini_original_data/Movies/a1722470-c9d2-4073-b558-6158973a20d8.avi": {
+    "size": 112754724,
+    "mtime_ns": 1461585672000000000,
+    "sha256": "e95beead5a9d092d4ba6ea64a96cdc1ef746069913cf5e3b10edda13c9629932"
+  },
+  "Ismini/data/ismini_original_data/Movies/a1b2159a-a1e8-49d8-a956-8838f239c18f.avi": {
+    "size": 39762992,
+    "mtime_ns": 1461664770000000000,
+    "sha256": "464d64fb8d105181fd583c2bf0f9c16fdb14824e499a8cd5c74281dbd4aae241"
+  },
+  "Ismini/data/ismini_original_data/Movies/cbc253bd-3a6e-4334-8499-5d58198a3fd9.avi": {
+    "size": 109950186,
+    "mtime_ns": 1461662974000000000,
+    "sha256": "7097821c151f150c4d805a2eb406b039da2dff10ece0eab5fda346bf53acd893"
+  }
+}

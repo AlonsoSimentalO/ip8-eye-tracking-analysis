@@ -1,0 +1,40 @@
+{
+  "study": "ismini",
+  "command": "ismini-rq3-prepare",
+  "status": "complete",
+  "package_sha256": "757c4760ad1ee1623e53da9d5e64013bdb32bf0e3f6f4b1685b2c72aae9c2e60",
+  "started_utc": "2026-11-22T16:08:45.946817+00:00",
+  "result": {
+    "linked_episodes": 483,
+    "participants": 81,
+    "source_only_scores": 3,
+    "aoi_rows": 5798
+  },
+  "completed_utc": "2026-11-22T16:08:49.033655+00:00",
+  "outputs": {
+    "aoi_dwell.csv": "9811f64132d6582a85216e7f0093fc96f4db68735d761bd42a1b59d2be3e3491",
+    "aoi_dwell.parquet": "1d790c097c12900b4cadb3719a3245d24ad95b220bf6b3e4ee0fd540e1de04b9",
+    "coverage_by_age_stimulus.csv": "d51d61314b6ba01927d4894c19731c17d0ea4e9d37ad01cb43d41c4bcf338c48",
+    "coverage_by_age_stimulus.parquet": "3e879d230777497de4c3dbfbec63fc4d75f50365e3636803177718b1d7ccc501",
+    "coverage_by_age_stimulus_recall.csv": "a8824bda7c968bc1d1d53a2008e93a5341c36c574362ce085671e4e47639e6e7",
+    "coverage_by_age_stimulus_recall.parquet": "5937f04ceb3d2607de279f3b6293a5f40a466fbe7f468f9e9e83999e6fb4b526",
+    "coverage_by_recall.csv": "250991ee2ab0713fafbe1312ad8c9fbbc58c88dad308e8c4352f5683b3face76",
+    "coverage_by_recall.parquet": "d627dfc97ee31ecbd3baed871b52df3760d2b7f7e2e88a775aac625ba9e3d821",
+    "eligibility_counts.csv": "d02207c23c245dc3295f81bfe188f5308a7aeaf1e95fe11c047c415803aa3e8f",
+    "eligibility_counts.parquet": "0652a6ed25b44a29700f995bfc63f58ba7282b5237a48b3731d60a2737703b5e",
+    "feature_coverage.csv": "9c3669c075731813e20eb0665e2b1ccbdea0adf2234acdd9e99739adeee23d66",
+    "feature_coverage.parquet": "389559d30a2e5ce8b0f385bd44d041e1600fb150379b5bd08b38c68937681e8e",
+    "figures/01_aoi_coverage.pdf": "39dde664fa25bdb719579f700441dc4a52f42448de2dd23350f8471c5eb06bca",
+    "figures/01_aoi_coverage.png": "c51a392d2f03d4c7a4b34f9e8538e618c390120e8dd015df702104659d885ee9",
+    "figures/01_aoi_coverage.svg": "41dc12e7b10b023c8f5a0f5133386c374b02e1dded88648efbfbfd1eb9623fd4",
+    "figures/02_recall_coverage.pdf": "7d683235cb997b1cbf59fcd3e50202501c1d9a06179c9dc3082c3c3b9b7ff949",
+    "figures/02_recall_coverage.png": "92135f679184481066d84fc61c56341ed2a3755445d40b387deba8818860b7f1",
+    "figures/02_recall_coverage.svg": "936d6e2729668a96b6f0d0b76b0cd77e8c6a969f037c11d342396f5e5aed062a",
+    "learning_episodes.csv": "05305c6884d6191d9d54853d2fb143d8c00355c621b6154bc8845b048183a21b",
+    "learning_episodes.parquet": "94402cc2d3c2a0dc911b1f868c79fb20a7fbc7d61cb5ca852115b9169acced89",
+    "outcome_registry.csv": "4de265f411306ca54fd0940a5e3a7bb60f29dd6d3b17b6e077a97ed32f5290d2",
+    "outcome_registry.parquet": "e2e40b205b614d94b35d2ad311eb6f52b9bba33b828a3b1a5daa38ee92f0b35c",
+    "protocol.json": "a068faf6bebd38f27c8d23bd0bdb2754d521c2ade3389557a0f44d8b4a507e89",
+    "sources.json": "a3d660c80c44fe2fd0229342df77ebcb6a64d07c063e7bf8639656cf42c87029"
+  }
+}

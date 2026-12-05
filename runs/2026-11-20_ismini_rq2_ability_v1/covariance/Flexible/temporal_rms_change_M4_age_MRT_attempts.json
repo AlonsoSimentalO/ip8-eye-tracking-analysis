@@ -1,0 +1,20 @@
+[
+  {
+    "optimizer": "lbfgs",
+    "error": "LinAlgError: Singular matrix",
+    "usable": false,
+    "warnings": [
+      "Random effects covariance is singular"
+    ]
+  },
+  {
+    "optimizer": "bfgs",
+    "converged": true,
+    "valid_covariance": true,
+    "icc": 0.09267633004794032,
+    "negative_hessian_positive_definite": true,
+    "hessian_singular": false,
+    "usable": true,
+    "warnings": []
+  }
+]

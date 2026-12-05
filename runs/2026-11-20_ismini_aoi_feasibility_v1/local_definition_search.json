@@ -1,0 +1,10 @@
+{
+  "filename_candidates": [],
+  "archive_member_search": [
+    {
+      "file": "ResourcesFrom13Nov/DocumentsForHandover-20261113T143439Z-1-001.zip",
+      "matching_members": []
+    }
+  ],
+  "scope": "Ismini/data, Ismini/survey_data/raw, ResourcesFrom13Nov; filenames and ZIP central directories only; no remote inventory"
+}

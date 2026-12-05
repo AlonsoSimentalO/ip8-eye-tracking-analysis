@@ -1,0 +1,137 @@
+{
+  "source": "Ismini\\survey_data\\raw\\handover_2026-11-13\\READ_ME.docx",
+  "paragraphs": [
+    {
+      "paragraph_index_zero_based": 24,
+      "text": ""
+    },
+    {
+      "paragraph_index_zero_based": 25,
+      "text": "W0.immed: first session (week 0: W0) immediate after each visualization"
+    },
+    {
+      "paragraph_index_zero_based": 26,
+      "text": "Participants come to the lab and sign consent form"
+    },
+    {
+      "paragraph_index_zero_based": 27,
+      "text": "starting with Demographic_Pre-questionnaire - EN.pdf (Questionnaire folder): collect their initial preference for visualization condition only from an image"
+    },
+    {
+      "paragraph_index_zero_based": 28,
+      "text": "video of walkthrough (controlling for the order of presentation of one of the three visualizations. Participants experienced each visualization twice, of two different paths, meaning watching in total 6 videos)"
+    },
+    {
+      "paragraph_index_zero_based": 29,
+      "text": "Questions about visualization: e.g., P1A.pdf (AllConditions folder): all questions about the specific visualization (included tasks: visual, visuospatial, spatial, map task A) "
+    },
+    {
+      "paragraph_index_zero_based": 30,
+      "text": "Steps 2 & 3 are repeated 5 more times, with a small 3min break after watching 3 videos."
+    },
+    {
+      "paragraph_index_zero_based": 31,
+      "text": ""
+    },
+    {
+      "paragraph_index_zero_based": 32,
+      "text": "W0.delayed: first session (week 0: W0) after all visualizations have been experienced"
+    },
+    {
+      "paragraph_index_zero_based": 33,
+      "text": "Overall Final-Questions.pdf (Questionnaire folder): collecting a mixture of their recall of visual information, combining all visualizations together and mixing up their order (included task: visual)"
+    },
+    {
+      "paragraph_index_zero_based": 34,
+      "text": "Wrong1.pdf (Examples folder): asking participants to sketch all the 6 routes they have seen, in the order they have experienced them. (included tasks: map task B)"
+    },
+    {
+      "paragraph_index_zero_based": 35,
+      "text": "Preference post-questionnaire.pdf (Questionnaire folder): collecting visualization preference "
+    },
+    {
+      "paragraph_index_zero_based": 36,
+      "text": ""
+    },
+    {
+      "paragraph_index_zero_based": 37,
+      "text": "W1: second session after a week (week 1: W1) "
+    },
+    {
+      "paragraph_index_zero_based": 38,
+      "text": "Participants come to the lab one week later (6-8 days after their first session):"
+    },
+    {
+      "paragraph_index_zero_based": 55,
+      "text": ""
+    },
+    {
+      "paragraph_index_zero_based": 56,
+      "text": ""
+    },
+    {
+      "paragraph_index_zero_based": 57,
+      "text": "Take a look at the images below. Which of them was your starting point?"
+    },
+    {
+      "paragraph_index_zero_based": 58,
+      "text": "Visuospatial: turn-by-turn direction"
+    },
+    {
+      "paragraph_index_zero_based": 59,
+      "text": "Please indicate the direction you followed during your walk at this intersection presented in the following seven images:"
+    },
+    {
+      "paragraph_index_zero_based": 60,
+      "text": "Visuospatial: turn-by-turn direction"
+    },
+    {
+      "paragraph_index_zero_based": 61,
+      "text": "How many times did you turn (how many turns you took) during your walk? If you don't know, please mark"
+    },
+    {
+      "paragraph_index_zero_based": 62,
+      "text": ""
+    },
+    {
+      "paragraph_index_zero_based": 123,
+      "text": "W1P1MVSstartEndPoint2, W1P2RVSstartEndPoint2"
+    },
+    {
+      "paragraph_index_zero_based": 124,
+      "text": "W1P1AVSstartEndPoint2, W1P2MVSstartEndPoint2"
+    },
+    {
+      "paragraph_index_zero_based": 125,
+      "text": "startEndpoint: Highest accuracy: 2/2"
+    },
+    {
+      "paragraph_index_zero_based": 126,
+      "text": "Visuospatial: turn-by-turn direction"
+    },
+    {
+      "paragraph_index_zero_based": 127,
+      "text": "W0.immed stage"
+    },
+    {
+      "paragraph_index_zero_based": 128,
+      "text": "P1AVSpathturns7, P2AVSpathturns7"
+    },
+    {
+      "paragraph_index_zero_based": 129,
+      "text": "P1MVSpathturns7, P2MVSpathturns7"
+    },
+    {
+      "paragraph_index_zero_based": 130,
+      "text": "P1RVSpathturns7, P2RVSpathturns7"
+    },
+    {
+      "paragraph_index_zero_based": 131,
+      "text": "Pathturns: Highest accuracy: 7/7"
+    },
+    {
+      "paragraph_index_zero_based": 132,
+      "text": ""
+    }
+  ]
+}

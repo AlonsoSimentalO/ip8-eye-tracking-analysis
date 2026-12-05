@@ -1,0 +1,29 @@
+{
+  "study": "ismini",
+  "command": "ismini-aoi-audit",
+  "status": "complete",
+  "package_sha256": "69892a360995fa05d87bbccac645ab0d05cd01bcbb3457ca3a81cc784e06c15b",
+  "started_utc": "2026-11-20T12:39:22.459274+00:00",
+  "result": {
+    "workbooks": 2,
+    "sample_rows": 377552,
+    "movies": 6,
+    "new_metrics": 0,
+    "preserved_originals": true
+  },
+  "completed_utc": "2026-11-20T12:40:54.296890+00:00",
+  "outputs": {
+    "existing_annotation_counts.csv": "dd8f47b7fb8df436bd8810bef6c089325748c76a118858dbd28023e9bc8d21f4",
+    "existing_annotation_counts.parquet": "b8809eecc621cc0e7c717abd01d3d86fd2047f0e3771ce930f71873e7839f408",
+    "export_aoi_inventory.json": "1d307707908e2599338ded0bf9c24f6ef9ea52ba36edc3a8002c0ce2bd6e5042",
+    "inputs.json": "6bb8fa62b71623b35e87649d2358cf9880cd55dea01758f6a58102d25d2209bb",
+    "local_definition_search.json": "4401da69cb614d91eb38767dd220181241eb32cb6d9641ef402ed74d4f69c750",
+    "movie_timing_audit.csv": "0f2829cfb2ca1fc877b5f32a78eacfe026ba54882b20ace50209d0f53fd8f1e6",
+    "movie_timing_audit.parquet": "c2e4f52fcc34d7abbdd7ff49bfacbbd2f910e36d67f43e00f8f6df2f1d414b1e",
+    "native_aoi_inventory.json": "18abd15a4ad8f58c91c40fd6a96d5edcae4288dea7107e64cd0f77b5f40f61b6",
+    "preservation.json": "0b5eccdaacbf36cc7206b73709d64431896e70e3ee689c65cf8e1aa2deadf058",
+    "preservation_before.json": "adf175c2dcc7bdf187520b5b056d26edd30361573b1bf95293932103b9a2ff63",
+    "README.md": "dfa8c4080646c211511ca934d36c9fd59cbeecc28997db63fc3f31b4be34dfa3",
+    "summary.json": "da55fcfbc4bb5de1bd6b648e7e5833bb433916f2cb6ac50fefcf5901e63ab60d"
+  }
+}

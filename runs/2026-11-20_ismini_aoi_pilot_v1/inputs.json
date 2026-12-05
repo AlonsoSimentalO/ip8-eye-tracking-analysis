@@ -1,0 +1,177 @@
+{
+  "configs/studies/ismini_aoi_pilot.json": {
+    "size": 3187,
+    "mtime_ns": 1795186587335224500,
+    "sha256": "02ebbb6573df3967edd26376fe7fa94021a72429f14d28f520b083d377f4521c"
+  },
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery/all_movie_interval_linkage.parquet": {
+    "size": 61310,
+    "mtime_ns": 1795098468280614200,
+    "sha256": "f14a8a0a3c8c058ee373e23522c1e616edac37b9a0f299d78615a34ddcec9a55"
+  },
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery/movie_probes.parquet": {
+    "size": 2634,
+    "mtime_ns": 1795098469045199200,
+    "sha256": "39fb92d3c6eeb8ba122b76a8acb5d20540fe337956220de00264d38b4b7db702"
+  },
+  "Ismini/data/P1M_All_AOIs_3Part1_DE.txt": {
+    "size": 498928,
+    "mtime_ns": 1604723102000000000,
+    "sha256": "239cef589aae24caa68fe399e648c220fd82e32a10613540b9c282306166bba8"
+  },
+  "Ismini/data/P2M_All_AOIs.txt": {
+    "size": 429415,
+    "mtime_ns": 1616557476687055100,
+    "sha256": "f0de28cf565aa8acc5260dfbd19c676ffdc138297f80b263775ed000fbd8067c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/reference_manifest.json": {
+    "size": 9859,
+    "mtime_ns": 1794856637427766400,
+    "sha256": "d973311a1f9bcb793130d328ef23a87ea53e9c9435c7a264c41c0e2020f5f99b"
+  },
+  "Ismini/data/ismini_original_data/database.db3": {
+    "size": 300561408,
+    "mtime_ns": 1790951937911804300,
+    "sha256": "df3a207ad0b4988da660e6474044fbd826d37aa9c3ad967e344dba540730020d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R233.npz": {
+    "size": 1188178,
+    "mtime_ns": 1794856590014904600,
+    "sha256": "975e91c84d601fb0a6765651900596c3bddefcd5e0b57ac2a805011a7414e71a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R250.npz": {
+    "size": 1529341,
+    "mtime_ns": 1794856590305135300,
+    "sha256": "1e9a7946fed095e82fe0b45327789fe6274b62299e975cff03c78ad10de5d77a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R223.npz": {
+    "size": 1515202,
+    "mtime_ns": 1794856590587642600,
+    "sha256": "bb49846117318880707fcc97a1b7b6503deeba530a269a45b439d949a217fafd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R178.npz": {
+    "size": 1481263,
+    "mtime_ns": 1794856590864171200,
+    "sha256": "9eeae5aefecdbf8164ebee804479658e5da05fa9a9941efcbe980aeef9a69b9a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R243.npz": {
+    "size": 1498719,
+    "mtime_ns": 1794856591137125600,
+    "sha256": "a4045f0d6c6097efb8854ac4415f160dc4fbb2cf28bdfba8313e047a78331746"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R241.npz": {
+    "size": 1432162,
+    "mtime_ns": 1794856591416960900,
+    "sha256": "ac45daaddc497f3550f53dba1a072f50e64e8545b36b884fe1d4e2ad0985c6ea"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R108.npz": {
+    "size": 1513523,
+    "mtime_ns": 1794856591732122200,
+    "sha256": "f7a09346956e8f1d7161694510bfe70f85b8b5fdcc9d055ffa21ac700132a339"
+  },
+  "Ismini/data/IsminiLokkaExperiment1_03-Part1-DE_P1M.avi.xlsx": {
+    "size": 21565992,
+    "mtime_ns": 1604828784000000000,
+    "sha256": "e6e876b52cdece037d743fb63fe7b74db8a3b13b97e70e12eadda8ad37999c86"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/episode_registry.parquet": {
+    "size": 121924,
+    "mtime_ns": 1794850323582952300,
+    "sha256": "81bcb4d0dbf74889c0f30a9c73baa2ada2e1b826a47918c6023708f2f4b66c83"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/episode_registry.parquet": {
+    "size": 134048,
+    "mtime_ns": 1794850324782535100,
+    "sha256": "6c4f6ff599bc4e56a11ec33b6dade708d07f1a737c60493b4e0089caa38bc3a5"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/da5dfb48-d755-43ec-8213-31fce06dfe83.parquet": {
+    "size": 10032026,
+    "mtime_ns": 1793295277158959700,
+    "sha256": "efadec093be68972b6d3a412e875eba2b3962153e02c2cf4ecd880fcc53e73fb"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/f4a5103b-39e9-4090-af76-a36e32113bb3.parquet": {
+    "size": 11223564,
+    "mtime_ns": 1793295302548081600,
+    "sha256": "140e23a5d55b7a7f5db1ff5bee5b5f5bff05f1799d7a8a3d91032081ed9d9a6e"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/cc23817e-21b6-4108-8a7e-923130f48c48.parquet": {
+    "size": 11744820,
+    "mtime_ns": 1793295255902400300,
+    "sha256": "33da5b8d0199a11707727ac49f697538102826435a6b836086de15cc313e5b2b"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/a4414920-9373-4e34-92fe-11e77d2f34d6.parquet": {
+    "size": 10989962,
+    "mtime_ns": 1793295218327512800,
+    "sha256": "4df1cda014f145e48be7b014a95bb39ee00d22f29bc371fe5615defd7e7f5334"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/e3a68335-3d91-4734-a66f-4865eab5c3e1.parquet": {
+    "size": 7863838,
+    "mtime_ns": 1793295292838105300,
+    "sha256": "d6158078c129b8f6cfb4226fb6b8a76405f1e42411b7117c93f2b847f489fb4e"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/b9954d25-c504-425c-bdc0-bd7c588ec83a.parquet": {
+    "size": 10141934,
+    "mtime_ns": 1793295238613505700,
+    "sha256": "1f0e7f400fd23bd1b39ab5c228ea85b4158466714a999d21fc4604355cb43d59"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/43b6b2ce-5563-4cd6-a0ff-0dd1328c7c96.parquet": {
+    "size": 11115435,
+    "mtime_ns": 1793295126604027000,
+    "sha256": "fd8c2e353a87468088b8b2c92c51640d2e0353e9350accdec901c697a532fb05"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/e306e7c1-9788-4b0d-89ad-9ad34ff4ee68.parquet": {
+    "size": 12578358,
+    "mtime_ns": 1793295291084236600,
+    "sha256": "395e0d127b85b101238e265b4538801129f8bf8f593edb069c2ae4c965479ade"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/6d162163-7009-48e1-b182-0a637eb8173d.parquet": {
+    "size": 14565377,
+    "mtime_ns": 1793295162096127500,
+    "sha256": "95d03bd70b9bb261caeeeaee7e48723acce97aa86347a19d718e14c510b9cc1b"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/174683d4-a615-4805-8edd-7a1d9379444d.parquet": {
+    "size": 11372236,
+    "mtime_ns": 1793295095172061600,
+    "sha256": "19a6cf95125e594947a7f40bc90b4bac4e5a3dca7f91efecf6ab7241125aae40"
+  },
+  "Ismini/derived/tgd_core/v0.1/samples/0abc147f-3fd5-4b5e-8268-3b38ba7d4343.parquet": {
+    "size": 11583580,
+    "mtime_ns": 1793295080653684200,
+    "sha256": "5f71356d18ba14e15305e52a456ac6fe8b265ff7e7f2fb9152ec4fbe122a54e0"
+  },
+  "configs/tools.local.json": {
+    "size": 224,
+    "mtime_ns": 1794000632146083200,
+    "sha256": "93eefbc368b505aec307689c977f1539ab46c3ed681cb6cfc8eb896ff09715e4"
+  },
+  "Ismini/data/ismini_original_data/Movies/6d63eda6-9034-4ae9-987a-0f486135670f.avi": {
+    "size": 91992494,
+    "mtime_ns": 1461662960000000000,
+    "sha256": "f7a9d00875b7785f5baaa044457eb7b0adef60d07c953c1cf0d3071e4251cb22"
+  },
+  "Ismini/data/ismini_original_data/Movies/a1b2159a-a1e8-49d8-a956-8838f239c18f.avi": {
+    "size": 39762992,
+    "mtime_ns": 1461664770000000000,
+    "sha256": "464d64fb8d105181fd583c2bf0f9c16fdb14824e499a8cd5c74281dbd4aae241"
+  },
+  "Ismini/data/ismini_original_data/Movies/a1722470-c9d2-4073-b558-6158973a20d8.avi": {
+    "size": 112754724,
+    "mtime_ns": 1461585672000000000,
+    "sha256": "e95beead5a9d092d4ba6ea64a96cdc1ef746069913cf5e3b10edda13c9629932"
+  },
+  "Ismini/data/ismini_original_data/Movies/3e6db312-06e1-456c-9805-7c581e384a9a.avi": {
+    "size": 83712814,
+    "mtime_ns": 1461662968000000000,
+    "sha256": "03acdd61a1a705944c597164ee410e141286aa008779ad156ea46ff6be6f218c"
+  },
+  "Ismini/data/ismini_original_data/Movies/48f6acf7-39de-4032-a387-fdf2ed2492a1.avi": {
+    "size": 47207314,
+    "mtime_ns": 1461662952000000000,
+    "sha256": "2e977b978cb1eefdf9064205325664f13b8afe6e77d8a533098be71097f7768b"
+  },
+  "Ismini/data/ismini_original_data/Movies/cbc253bd-3a6e-4334-8499-5d58198a3fd9.avi": {
+    "size": 109950186,
+    "mtime_ns": 1461662974000000000,
+    "sha256": "7097821c151f150c4d805a2eb406b039da2dff10ece0eab5fda346bf53acd893"
+  }
+}

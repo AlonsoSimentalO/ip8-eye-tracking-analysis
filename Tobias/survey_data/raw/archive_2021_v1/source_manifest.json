@@ -1,0 +1,1814 @@
+{
+  "version": "surveymonkey-integration-v1",
+  "archive_path": "SurveyMonkey_Fernando_January2021.zip",
+  "archive_sha256": "9bfbe01cef46d1f11d66b56d76a7a3706113544c697f848e41be4abcb3c26df6",
+  "study": "tobias",
+  "members": [
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/TC_Q1A_AC_PS_design.pdf",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 651120,
+      "zip_crc32": "3b7e95d9",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AC_PS/TC_Q1A_AC_PS_design.pdf",
+      "sha256": "dea4ee29129226a9e17005a5eb0f221da956344b33ddf04eedd45326d3038321"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/individual_responses/TC_Q1A_AC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 61146,
+      "zip_crc32": "5d38e2a9",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AC_PS/individual_responses/TC_Q1A_AC_PS_individual-responses.pdf",
+      "sha256": "6afd5fa09a1fc99311adaf4d24c772fe6e8e4473552a93a79244f0fac9895e48"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/responses_data/TC_Q1A_AC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 3817,
+      "zip_crc32": "d9c5febb",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AC_PS/responses_data/TC_Q1A_AC_PS_responses_condensed.csv",
+      "sha256": "e23a698d9b793281b1690124e589411139ec1085b1c98d14dde4fca72eb46ebe"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/responses_data/TC_Q1A_AC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 5267,
+      "zip_crc32": "1567ff5b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/responses_data/TC_Q1A_AC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 4798,
+      "zip_crc32": "d2ace525",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/responses_data/TC_Q1A_AC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 5565,
+      "zip_crc32": "872c603e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/summary_data/TC_Q1A_AC_PS_summary.csv",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 4358,
+      "zip_crc32": "17c685ac",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/summary_data/TC_Q1A_AC_PS_summary.pdf",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 97260,
+      "zip_crc32": "8b149934",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/summary_data/TC_Q1A_AC_PS_summary.pptx",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 321292,
+      "zip_crc32": "69a7ba58",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_PS/summary_data/TC_Q1A_AC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1A_AC_PS",
+      "bytes": 38844,
+      "zip_crc32": "7fce85d4",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/TC_Q1A_AC_vS_design.pdf",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 99776,
+      "zip_crc32": "623eb6d2",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AC_vS/TC_Q1A_AC_vS_design.pdf",
+      "sha256": "41188baabc20b12b4300188496f19d3ef4a51887fa2ccdc73b4a03714af600b6"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/individual_responses/TC_Q1A_AC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 288240,
+      "zip_crc32": "161812bf",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AC_vS/individual_responses/TC_Q1A_AC_vS_individual-responses.pdf",
+      "sha256": "cfca97c9307f54efc477b5f90fe136cde44dfb93fdb68d9760a4d261abdbdba5"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/responses_data/TC_Q1A_AC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 21692,
+      "zip_crc32": "f95d7462",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AC_vS/responses_data/TC_Q1A_AC_vS_responses_condensed.csv",
+      "sha256": "329ab0910514907613d00086568c2c15fcc797e2a816f9568f7efba392dc7fe6"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/responses_data/TC_Q1A_AC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 9852,
+      "zip_crc32": "3d8da93f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/responses_data/TC_Q1A_AC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 24474,
+      "zip_crc32": "dfc6e483",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/responses_data/TC_Q1A_AC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 10399,
+      "zip_crc32": "acd64802",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/summary_data/TC_Q1A_AC_vS_summary.csv",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 4648,
+      "zip_crc32": "fa4d4e9c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/summary_data/TC_Q1A_AC_vS_summary.pdf",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 99776,
+      "zip_crc32": "25d4484d",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/summary_data/TC_Q1A_AC_vS_summary.pptx",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 389418,
+      "zip_crc32": "72da5ff5",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AC_vS/summary_data/TC_Q1A_AC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1A_AC_vS",
+      "bytes": 39344,
+      "zip_crc32": "f706990d",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/TC_Q1A_AnC_PS_design.pdf",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 654173,
+      "zip_crc32": "babcae0f",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AnC_PS/TC_Q1A_AnC_PS_design.pdf",
+      "sha256": "434741a92b35ce3fe186e4f94214a64955cc80e03a38416a699b2789cefb236e"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/individual_responses/TC_Q1A_AnC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 67624,
+      "zip_crc32": "2fc0083b",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AnC_PS/individual_responses/TC_Q1A_AnC_PS_individual-responses.pdf",
+      "sha256": "c3f6fef34ee1339c99dbd855ce97777ccf9ebd5e7e347165698d32edd1548752"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/responses_data/TC_Q1A_AnC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 3736,
+      "zip_crc32": "5672ad85",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AnC_PS/responses_data/TC_Q1A_AnC_PS_responses_condensed.csv",
+      "sha256": "2f2bdde19cc3beac2f86e0a4efcef6409061b7dfbf734554baf34e052acc6925"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/responses_data/TC_Q1A_AnC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 5338,
+      "zip_crc32": "8249495b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/responses_data/TC_Q1A_AnC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 4758,
+      "zip_crc32": "39629dab",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/responses_data/TC_Q1A_AnC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 5627,
+      "zip_crc32": "71872641",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/summary_data/TC_Q1A_AnC_PS_summary.csv",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 4256,
+      "zip_crc32": "96d39592",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/summary_data/TC_Q1A_AnC_PS_summary.pdf",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 97287,
+      "zip_crc32": "f78f8ae0",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/summary_data/TC_Q1A_AnC_PS_summary.pptx",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 316266,
+      "zip_crc32": "73d46a59",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_PS/summary_data/TC_Q1A_AnC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1A_AnC_PS",
+      "bytes": 38810,
+      "zip_crc32": "614ad026",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/TC_Q1A_AnC_vS_design.pdf",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 660888,
+      "zip_crc32": "f36156de",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AnC_vS/TC_Q1A_AnC_vS_design.pdf",
+      "sha256": "6d14411eb7e29df0b4a793cab47f73bd64033ebd39019d9523deff6ff4c362cf"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/individual_responses/TC_Q1A_AnC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 281467,
+      "zip_crc32": "0ad54f26",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AnC_vS/individual_responses/TC_Q1A_AnC_vS_individual-responses.pdf",
+      "sha256": "c6de7444eaa1986c2370e49ff590f953893ce7a0e1d5525ba0b8ed83311b3200"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/responses_data/TC_Q1A_AnC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 19198,
+      "zip_crc32": "27f70e0e",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_AnC_vS/responses_data/TC_Q1A_AnC_vS_responses_condensed.csv",
+      "sha256": "40470be3bde9b2bb3c65d0e5099c1290c9ca9398b6f7fb1bfd9d17290bc3e5bf"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/responses_data/TC_Q1A_AnC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 9730,
+      "zip_crc32": "d22e8982",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/responses_data/TC_Q1A_AnC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 21933,
+      "zip_crc32": "63d586d4",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/responses_data/TC_Q1A_AnC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 10297,
+      "zip_crc32": "c9bd2b34",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/summary_data/TC_Q1A_AnC_vS_summary.csv",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 4544,
+      "zip_crc32": "7779640a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/summary_data/TC_Q1A_AnC_vS_summary.pdf",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 99734,
+      "zip_crc32": "0f93ddb7",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/summary_data/TC_Q1A_AnC_vS_summary.pptx",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 383008,
+      "zip_crc32": "da1f5191",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_AnC_vS/summary_data/TC_Q1A_AnC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1A_AnC_vS",
+      "bytes": 39323,
+      "zip_crc32": "c3f59416",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/TC_Q1A_RC_PS_design.pdf",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 1221659,
+      "zip_crc32": "529e045e",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RC_PS/TC_Q1A_RC_PS_design.pdf",
+      "sha256": "7e1a65812c9e2533bea30724e41b7ff7ec6cfb695c7a655cf5cdcf3e83b629c3"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/individual_responses/TC_Q1A_RC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 61931,
+      "zip_crc32": "2e4fc0da",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RC_PS/individual_responses/TC_Q1A_RC_PS_individual-responses.pdf",
+      "sha256": "c96641df79a3680e603279a61fcbbc73be818224ac96a4662f990474e8443695"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/responses_data/TC_Q1A_RC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 4010,
+      "zip_crc32": "04fc603c",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RC_PS/responses_data/TC_Q1A_RC_PS_responses_condensed.csv",
+      "sha256": "bd7f57bf5e8225fdc54d69d143954440b6e9b6cd57d40569ef63860b494ab8f2"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/responses_data/TC_Q1A_RC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 5228,
+      "zip_crc32": "5db2c308",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/responses_data/TC_Q1A_RC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 4991,
+      "zip_crc32": "eb7a79b7",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/responses_data/TC_Q1A_RC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 5525,
+      "zip_crc32": "dc6bfcda",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/summary_data/TC_Q1A_RC_PS_summary.csv",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 4461,
+      "zip_crc32": "942c8a84",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/summary_data/TC_Q1A_RC_PS_summary.pdf",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 97261,
+      "zip_crc32": "d4bac96e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/summary_data/TC_Q1A_RC_PS_summary.pptx",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 306320,
+      "zip_crc32": "5f5e6e84",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_PS/summary_data/TC_Q1A_RC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1A_RC_PS",
+      "bytes": 38741,
+      "zip_crc32": "2c68bf1b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/TC_Q1A_RC_vS_design.pdf",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 1229284,
+      "zip_crc32": "1f5e820f",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RC_vS/TC_Q1A_RC_vS_design.pdf",
+      "sha256": "6708bafd983f439f90179718ac4e9976846d65ba61ebfa9aa930e38ce912d2ea"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/individual_responses/TC_Q1A_RC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 287979,
+      "zip_crc32": "98b1039a",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RC_vS/individual_responses/TC_Q1A_RC_vS_individual-responses.pdf",
+      "sha256": "30d894cb79b71a520efb1f649aff6faf5edadac7e55efc92ed8dda5de8a2c04c"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/responses_data/TC_Q1A_RC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 22762,
+      "zip_crc32": "dfd137e4",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RC_vS/responses_data/TC_Q1A_RC_vS_responses_condensed.csv",
+      "sha256": "6875559621fa3ba9d6cd27054fe9f4dad28eb87a2881b6a3817326aa8bae6b55"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/responses_data/TC_Q1A_RC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 9888,
+      "zip_crc32": "8c5f53c7",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/responses_data/TC_Q1A_RC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 25544,
+      "zip_crc32": "be79ef78",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/responses_data/TC_Q1A_RC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 10434,
+      "zip_crc32": "1cc1eb73",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/summary_data/TC_Q1A_RC_vS_summary.csv",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 4759,
+      "zip_crc32": "2383a20a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/summary_data/TC_Q1A_RC_vS_summary.pdf",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 100171,
+      "zip_crc32": "b265be41",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/summary_data/TC_Q1A_RC_vS_summary.pptx",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 397347,
+      "zip_crc32": "88c3e52d",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RC_vS/summary_data/TC_Q1A_RC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1A_RC_vS",
+      "bytes": 39400,
+      "zip_crc32": "05c19b26",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/TC_Q1A_RnC_PS_design.pdf",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 1214982,
+      "zip_crc32": "8e387aa7",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RnC_PS/TC_Q1A_RnC_PS_design.pdf",
+      "sha256": "8391d561f16f7ec3bd6dbd77e812cac0b27ce25a7fe08296ce1c40900dd026d3"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/individual_responses/TC_Q1A_RnC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 67853,
+      "zip_crc32": "e26bc624",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RnC_PS/individual_responses/TC_Q1A_RnC_PS_individual-responses.pdf",
+      "sha256": "a509299cb86146aed0e5ef6bdaf8b8e37f1704339cafde0c27514a367b40f6c0"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/responses_data/TC_Q1A_RnC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 4302,
+      "zip_crc32": "872a8854",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RnC_PS/responses_data/TC_Q1A_RnC_PS_responses_condensed.csv",
+      "sha256": "a231e9c245a789991e976d0cb5b07a1b42188ef624a89ea01c3d0ed3b6ef3a7d"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/responses_data/TC_Q1A_RnC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 5418,
+      "zip_crc32": "3ed5686e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/responses_data/TC_Q1A_RnC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 5324,
+      "zip_crc32": "e33c9684",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/responses_data/TC_Q1A_RnC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 5727,
+      "zip_crc32": "f2aad4ae",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/summary_data/TC_Q1A_RnC_PS_summary.csv",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 4478,
+      "zip_crc32": "58e27ba2",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/summary_data/TC_Q1A_RnC_PS_summary.pdf",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 97620,
+      "zip_crc32": "83536b3e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/summary_data/TC_Q1A_RnC_PS_summary.pptx",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 313468,
+      "zip_crc32": "9970daf5",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_PS/summary_data/TC_Q1A_RnC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1A_RnC_PS",
+      "bytes": 38843,
+      "zip_crc32": "d535ec13",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/TC_Q1A_RnC_vS_design.pdf",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 1222948,
+      "zip_crc32": "8d4e9f1d",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RnC_vS/TC_Q1A_RnC_vS_design.pdf",
+      "sha256": "2ef0ff0018283ab0edb16fd840ee0e699ed62b086748108a5befe9a058fe5f0e"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/individual_responses/TC_Q1A_RnC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 282458,
+      "zip_crc32": "c0e45c6e",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RnC_vS/individual_responses/TC_Q1A_RnC_vS_individual-responses.pdf",
+      "sha256": "4f885d4585a05a20fb5c47764470906bc878f272076beab917fb4c92fe4f4d64"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/responses_data/TC_Q1A_RnC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 21280,
+      "zip_crc32": "e30de78e",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1A_RnC_vS/responses_data/TC_Q1A_RnC_vS_responses_condensed.csv",
+      "sha256": "10895379d2a6dc6c2b938ee12032da2eb4b7ef0ded3a73167ac3584e90d32406"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/responses_data/TC_Q1A_RnC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 9936,
+      "zip_crc32": "3c7286bb",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/responses_data/TC_Q1A_RnC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 24015,
+      "zip_crc32": "271cc0ba",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/responses_data/TC_Q1A_RnC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 10464,
+      "zip_crc32": "77aafa30",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/summary_data/TC_Q1A_RnC_vS_summary.csv",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 4773,
+      "zip_crc32": "e616d328",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/summary_data/TC_Q1A_RnC_vS_summary.pdf",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 100273,
+      "zip_crc32": "9755d61b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/summary_data/TC_Q1A_RnC_vS_summary.pptx",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 397246,
+      "zip_crc32": "9149e121",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1A_RnC_vS/summary_data/TC_Q1A_RnC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1A_RnC_vS",
+      "bytes": 39416,
+      "zip_crc32": "290acf85",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/TC_Q1B_AC_PS_design.pdf",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 295604,
+      "zip_crc32": "e56c03e1",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AC_PS/TC_Q1B_AC_PS_design.pdf",
+      "sha256": "73b9ff636a4efb996a7343d5b03449d7b8bb5ffe036a4ff96940ae83978d9168"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/individual_responses/TC_Q1B_AC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 48445,
+      "zip_crc32": "bdd55e6e",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AC_PS/individual_responses/TC_Q1B_AC_PS_individual-responses.pdf",
+      "sha256": "7b80b870899708e8bf7e9e6df229c528343255d38406d8f7db0316239e85adcb"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/responses_data/TC_Q1B_AC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 980,
+      "zip_crc32": "c1455d8a",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AC_PS/responses_data/TC_Q1B_AC_PS_responses_condensed.csv",
+      "sha256": "ead4147b2e4e34239d304149e8734cffbad83772ea2acbe7e47b407ea3bbbf27"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/responses_data/TC_Q1B_AC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 4411,
+      "zip_crc32": "c1ba9f5a",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/responses_data/TC_Q1B_AC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 1514,
+      "zip_crc32": "5613470f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/responses_data/TC_Q1B_AC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 4543,
+      "zip_crc32": "f7ea3137",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/summary_data/TC_Q1B_AC_PS_summary.csv",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 1358,
+      "zip_crc32": "edb257e1",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/summary_data/TC_Q1B_AC_PS_summary.pdf",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 61873,
+      "zip_crc32": "c2e4d17d",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/summary_data/TC_Q1B_AC_PS_summary.pptx",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 167216,
+      "zip_crc32": "41984fad",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_PS/summary_data/TC_Q1B_AC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1B_AC_PS",
+      "bytes": 20073,
+      "zip_crc32": "f8bdcb8a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/TC_Q1B_AC_vS_design.pdf",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 296005,
+      "zip_crc32": "d43ee7a0",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AC_vS/TC_Q1B_AC_vS_design.pdf",
+      "sha256": "6ad63b0e30d1fc4269abfa3e8ce7571c5f4a77ea8df207c8b716058c846ed57d"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/individual_responses/TC_Q1B_AC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 171146,
+      "zip_crc32": "40ff3b95",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AC_vS/individual_responses/TC_Q1B_AC_vS_individual-responses.pdf",
+      "sha256": "77e51606f183ff9e2557655eb6140a74849e6288b411efc18ca85511f13870d6"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/responses_data/TC_Q1B_AC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 6779,
+      "zip_crc32": "8fb79a23",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AC_vS/responses_data/TC_Q1B_AC_vS_responses_condensed.csv",
+      "sha256": "8027a83c88d2f27895b4beed41aff17627c213c280f24f6ae7df981147f5b362"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/responses_data/TC_Q1B_AC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 6929,
+      "zip_crc32": "aa9f369e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/responses_data/TC_Q1B_AC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 8129,
+      "zip_crc32": "33a144f3",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/responses_data/TC_Q1B_AC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 7154,
+      "zip_crc32": "fea55c6e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/summary_data/TC_Q1B_AC_vS_summary.csv",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 1582,
+      "zip_crc32": "899abae5",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/summary_data/TC_Q1B_AC_vS_summary.pdf",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 63576,
+      "zip_crc32": "7b20bb32",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/summary_data/TC_Q1B_AC_vS_summary.pptx",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 206145,
+      "zip_crc32": "c4598dfb",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AC_vS/summary_data/TC_Q1B_AC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1B_AC_vS",
+      "bytes": 20339,
+      "zip_crc32": "223a6482",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/TC_Q1B_AnC_PS_design.pdf",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 290174,
+      "zip_crc32": "8fb095cf",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AnC_PS/TC_Q1B_AnC_PS_design.pdf",
+      "sha256": "353f87f185f7418d6b100190e6009f2c7891af1aabef7a9095fce7ad5a2306df"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/individual_responses/TC_Q1B_AnC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 44695,
+      "zip_crc32": "524b17f4",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AnC_PS/individual_responses/TC_Q1B_AnC_PS_individual-responses.pdf",
+      "sha256": "271d9049f0adcd9c1eba114d9a1da391fbcc2bb9957afab72ebf6f20cc7bad67"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/responses_data/TC_Q1B_AnC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 791,
+      "zip_crc32": "b0a68b19",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AnC_PS/responses_data/TC_Q1B_AnC_PS_responses_condensed.csv",
+      "sha256": "ec26d357d5d3fdda022e3f2dbd4ecb3f74225930650635140acf1f59e42bb644"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/responses_data/TC_Q1B_AnC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 4324,
+      "zip_crc32": "da027eb7",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/responses_data/TC_Q1B_AnC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 1301,
+      "zip_crc32": "20e344af",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/responses_data/TC_Q1B_AnC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 4459,
+      "zip_crc32": "76b57f0f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/summary_data/TC_Q1B_AnC_PS_summary.csv",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 1359,
+      "zip_crc32": "c5324d75",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/summary_data/TC_Q1B_AnC_PS_summary.pdf",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 61769,
+      "zip_crc32": "76f38eca",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/summary_data/TC_Q1B_AnC_PS_summary.pptx",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 151148,
+      "zip_crc32": "a7fba8cf",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_PS/summary_data/TC_Q1B_AnC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1B_AnC_PS",
+      "bytes": 20052,
+      "zip_crc32": "d956257b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/TC_Q1B_AnC_vS_design.pdf",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 290841,
+      "zip_crc32": "52d93e80",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AnC_vS/TC_Q1B_AnC_vS_design.pdf",
+      "sha256": "a6a2938616d78c9e82bc7596db4accfc771c238270138493b0ec3535bec773d1"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/individual_responses/TC_Q1B_AnC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 171719,
+      "zip_crc32": "f1152795",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AnC_vS/individual_responses/TC_Q1B_AnC_vS_individual-responses.pdf",
+      "sha256": "f5cdfa710b1997ab6f565040faae66bad3417c2147076d866cfd3e892ff827e2"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/responses_data/TC_Q1B_AnC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 6695,
+      "zip_crc32": "72fb0b8c",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_AnC_vS/responses_data/TC_Q1B_AnC_vS_responses_condensed.csv",
+      "sha256": "465d1090cbe3912399621ebc668d40253d08f8bf546c8d026b2943e2dc3a3c1f"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/responses_data/TC_Q1B_AnC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 6912,
+      "zip_crc32": "8df26b19",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/responses_data/TC_Q1B_AnC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 8045,
+      "zip_crc32": "15a135d2",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/responses_data/TC_Q1B_AnC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 7128,
+      "zip_crc32": "c64acf21",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/summary_data/TC_Q1B_AnC_vS_summary.csv",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 1582,
+      "zip_crc32": "5afe28d4",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/summary_data/TC_Q1B_AnC_vS_summary.pdf",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 63622,
+      "zip_crc32": "972f3c79",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/summary_data/TC_Q1B_AnC_vS_summary.pptx",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 206375,
+      "zip_crc32": "1bebe38c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_AnC_vS/summary_data/TC_Q1B_AnC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1B_AnC_vS",
+      "bytes": 20334,
+      "zip_crc32": "133446f0",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/TC_Q1B_RC_PS_design.pdf",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 711125,
+      "zip_crc32": "786b6229",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RC_PS/TC_Q1B_RC_PS_design.pdf",
+      "sha256": "c35e0be2b7266e179f6dc08f1b7ae460169107a99f11d249cde9283c4b3c2724"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/individual_responses/TC_Q1B_RC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 49046,
+      "zip_crc32": "a373aaff",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RC_PS/individual_responses/TC_Q1B_RC_PS_individual-responses.pdf",
+      "sha256": "3092653f575df0c12b2f03add542110135a2fc211c27bc1d7995dc4536ac2ee9"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/responses_data/TC_Q1B_RC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 890,
+      "zip_crc32": "26c6cf4b",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RC_PS/responses_data/TC_Q1B_RC_PS_responses_condensed.csv",
+      "sha256": "02fd20a1503eb29ccab8f596a72405cd3fff6ccc553f7079ba1118900a205430"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/responses_data/TC_Q1B_RC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 4383,
+      "zip_crc32": "6ab09230",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/responses_data/TC_Q1B_RC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 1424,
+      "zip_crc32": "1485a542",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/responses_data/TC_Q1B_RC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 4510,
+      "zip_crc32": "aaac656f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/summary_data/TC_Q1B_RC_PS_summary.csv",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 1358,
+      "zip_crc32": "d7ff4890",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/summary_data/TC_Q1B_RC_PS_summary.pdf",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 61757,
+      "zip_crc32": "6924108b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/summary_data/TC_Q1B_RC_PS_summary.pptx",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 179987,
+      "zip_crc32": "a72d3c48",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_PS/summary_data/TC_Q1B_RC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1B_RC_PS",
+      "bytes": 20054,
+      "zip_crc32": "dce12738",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/TC_Q1B_RC_vS_design.pdf",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 711715,
+      "zip_crc32": "10e3417f",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RC_vS/TC_Q1B_RC_vS_design.pdf",
+      "sha256": "a98acb021ae4d1464b84d6c1c4ba72395fcda0a1dda58454fa1a26a11efc0ad9"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/individual_responses/TC_Q1B_RC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 171395,
+      "zip_crc32": "c2c41e94",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RC_vS/individual_responses/TC_Q1B_RC_vS_individual-responses.pdf",
+      "sha256": "d8efe3276aff1ad3020f2b1a1b970bdda2b3a19c1ddd95a6557dbad19743fb1c"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/responses_data/TC_Q1B_RC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 6866,
+      "zip_crc32": "e97aba73",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RC_vS/responses_data/TC_Q1B_RC_vS_responses_condensed.csv",
+      "sha256": "493a8f76ffae248fbc1541256a9a7eee17265835a0951aecfa0a3291580e69f2"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/responses_data/TC_Q1B_RC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 6897,
+      "zip_crc32": "ae950bb5",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/responses_data/TC_Q1B_RC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 8216,
+      "zip_crc32": "ddfef3c7",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/responses_data/TC_Q1B_RC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 7119,
+      "zip_crc32": "17fcc64f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/summary_data/TC_Q1B_RC_vS_summary.csv",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 1584,
+      "zip_crc32": "218d1742",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/summary_data/TC_Q1B_RC_vS_summary.pdf",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 63611,
+      "zip_crc32": "2e6e7556",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/summary_data/TC_Q1B_RC_vS_summary.pptx",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 205625,
+      "zip_crc32": "96593b31",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RC_vS/summary_data/TC_Q1B_RC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1B_RC_vS",
+      "bytes": 20333,
+      "zip_crc32": "d7952fd4",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/TC_Q1B_RnC_PS_design.pdf",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 710597,
+      "zip_crc32": "c1d90b2f",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RnC_PS/TC_Q1B_RnC_PS_design.pdf",
+      "sha256": "733bcecd5cdd985ab81c333dc9039a451238d78de5d20511011e5d26b54bebc9"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/individual_responses/TC_Q1B_RnC_PS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 48712,
+      "zip_crc32": "b447505e",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RnC_PS/individual_responses/TC_Q1B_RnC_PS_individual-responses.pdf",
+      "sha256": "a393611ea41feb3e0681539128147bce5de407ce9ea306a95607c0d2e03a4ee4"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/responses_data/TC_Q1B_RnC_PS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 955,
+      "zip_crc32": "d70acdc9",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RnC_PS/responses_data/TC_Q1B_RnC_PS_responses_condensed.csv",
+      "sha256": "445c9e0e5d7c025151ce1bec67efaff3e3d2187c69175f9520b7632c3ac3ebd9"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/responses_data/TC_Q1B_RnC_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 4411,
+      "zip_crc32": "88afa52e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/responses_data/TC_Q1B_RnC_PS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 1489,
+      "zip_crc32": "5db0239b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/responses_data/TC_Q1B_RnC_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 4539,
+      "zip_crc32": "a2c1d6a7",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/summary_data/TC_Q1B_RnC_PS_summary.csv",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 1362,
+      "zip_crc32": "9b27e17a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/summary_data/TC_Q1B_RnC_PS_summary.pdf",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 61930,
+      "zip_crc32": "aed9bd35",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/summary_data/TC_Q1B_RnC_PS_summary.pptx",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 181130,
+      "zip_crc32": "b94c9b9e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_PS/summary_data/TC_Q1B_RnC_PS_summary.xlsx",
+      "survey_folder": "TC_Q1B_RnC_PS",
+      "bytes": 20076,
+      "zip_crc32": "cbf85936",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/TC_Q1B_RnC_vS_design.pdf",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 711203,
+      "zip_crc32": "6fb83ece",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RnC_vS/TC_Q1B_RnC_vS_design.pdf",
+      "sha256": "9394b57fa213a1970b05a76e447ca638cc49835613ae65f74887f7c888096d4f"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/individual_responses/TC_Q1B_RnC_vS_individual-responses.pdf",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 171805,
+      "zip_crc32": "a105af0c",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RnC_vS/individual_responses/TC_Q1B_RnC_vS_individual-responses.pdf",
+      "sha256": "827c00fcd13c280231b944014a0b9025140b94d86bb570255b3151a89381d3e5"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/responses_data/TC_Q1B_RnC_vS_responses_condensed.csv",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 6854,
+      "zip_crc32": "8b6fddae",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_Q1B_RnC_vS/responses_data/TC_Q1B_RnC_vS_responses_condensed.csv",
+      "sha256": "3788dc25d89a9d19d44d89a6c7e6abdb4786a1f2e56f75af310efc333a2e1645"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/responses_data/TC_Q1B_RnC_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 6885,
+      "zip_crc32": "3dad1687",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/responses_data/TC_Q1B_RnC_vS_responses_expanded.csv",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 8204,
+      "zip_crc32": "02b319b2",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/responses_data/TC_Q1B_RnC_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 7093,
+      "zip_crc32": "4b8f86f7",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/summary_data/TC_Q1B_RnC_vS_summary.csv",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 1584,
+      "zip_crc32": "bf83e064",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/summary_data/TC_Q1B_RnC_vS_summary.pdf",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 63571,
+      "zip_crc32": "e310d1a7",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/summary_data/TC_Q1B_RnC_vS_summary.pptx",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 205173,
+      "zip_crc32": "6b1df067",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_Q1B_RnC_vS/summary_data/TC_Q1B_RnC_vS_summary.xlsx",
+      "survey_folder": "TC_Q1B_RnC_vS",
+      "bytes": 20318,
+      "zip_crc32": "25bd16db",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/TC_VSM_PS_design.pdf",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 515390,
+      "zip_crc32": "2a05822c",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_VSM_PS/TC_VSM_PS_design.pdf",
+      "sha256": "46e65eaeddd2abc9910215b053c7465d4b157f8e43ab62062a1dbe8f590e8c0e"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/individual_responses/TC_VSM_PS_individual-responses.pdf",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 46775,
+      "zip_crc32": "ce41e62d",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_VSM_PS/individual_responses/TC_VSM_PS_individual-responses.pdf",
+      "sha256": "bda29e4dadbf195f7200923df481fe8ea5f4300dc13028e7153cae41c6b3bb73"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/responses_data/TC_VSM_PS_responses_condensed.csv",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 867,
+      "zip_crc32": "11acefbf",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_VSM_PS/responses_data/TC_VSM_PS_responses_condensed.csv",
+      "sha256": "96d51acc5803ef7a3758ecfedea5b95492cc3008ca2d78851cf6a42cf7827985"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/responses_data/TC_VSM_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 4740,
+      "zip_crc32": "b16aea0b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/responses_data/TC_VSM_PS_responses_expanded.csv",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 2223,
+      "zip_crc32": "22660f1e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/responses_data/TC_VSM_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 5434,
+      "zip_crc32": "5869acec",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/summary_data/TC_VSM_PS_summary.csv",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 1109,
+      "zip_crc32": "5f0afc07",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/summary_data/TC_VSM_PS_summary.pdf",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 64611,
+      "zip_crc32": "d72ec25c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/summary_data/TC_VSM_PS_summary.pptx",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 175549,
+      "zip_crc32": "e61b1cb4",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_VSM_PS/summary_data/TC_VSM_PS_summary.xlsx",
+      "survey_folder": "TC_VSM_PS",
+      "bytes": 13946,
+      "zip_crc32": "367a5b68",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/TC_post_PS_design.pdf",
+      "survey_folder": "TC_post_PS",
+      "bytes": 295657,
+      "zip_crc32": "174b68d7",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_post_PS/TC_post_PS_design.pdf",
+      "sha256": "0664e76914083129c1e260071b22bfc14a91e6af10c215a9e73f2985af3e9ad3"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/individual_responses/TC_post_PS_individual-responses.pdf",
+      "survey_folder": "TC_post_PS",
+      "bytes": 52833,
+      "zip_crc32": "47ed97f6",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_post_PS/individual_responses/TC_post_PS_individual-responses.pdf",
+      "sha256": "525d18a8783035c62e65abaa5547107c9f59b288b9538a0c6e59ae3405323c82"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/responses_data/TC_post_PS_responses_condensed.csv",
+      "survey_folder": "TC_post_PS",
+      "bytes": 2712,
+      "zip_crc32": "e5904588",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_post_PS/responses_data/TC_post_PS_responses_condensed.csv",
+      "sha256": "0592556c2baec787ddbb91db54e094beea8466ba314728ef348341def03badb4"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/responses_data/TC_post_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_post_PS",
+      "bytes": 4965,
+      "zip_crc32": "30c64c01",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/responses_data/TC_post_PS_responses_expanded.csv",
+      "survey_folder": "TC_post_PS",
+      "bytes": 2936,
+      "zip_crc32": "db2f49b5",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/responses_data/TC_post_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_post_PS",
+      "bytes": 5055,
+      "zip_crc32": "c3f94ae2",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/summary_data/TC_post_PS_summary.csv",
+      "survey_folder": "TC_post_PS",
+      "bytes": 1771,
+      "zip_crc32": "a14f4ab5",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/summary_data/TC_post_PS_summary.pdf",
+      "survey_folder": "TC_post_PS",
+      "bytes": 56087,
+      "zip_crc32": "56119b58",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/summary_data/TC_post_PS_summary.pptx",
+      "survey_folder": "TC_post_PS",
+      "bytes": 203487,
+      "zip_crc32": "8b0bb802",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_PS/summary_data/TC_post_PS_summary.xlsx",
+      "survey_folder": "TC_post_PS",
+      "bytes": 17469,
+      "zip_crc32": "3b712faa",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/TC_post_vS_design.pdf",
+      "survey_folder": "TC_post_vS",
+      "bytes": 295827,
+      "zip_crc32": "69cc0692",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_post_vS/TC_post_vS_design.pdf",
+      "sha256": "453cfda077cf9f17f4c3f5641973e05ea76a9ba6f422fa200188ad03b9e27bc0"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/individual_responses/TC_post_vS_individual-responses.pdf",
+      "survey_folder": "TC_post_vS",
+      "bytes": 156144,
+      "zip_crc32": "4fd08d7d",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_post_vS/individual_responses/TC_post_vS_individual-responses.pdf",
+      "sha256": "2303b90136d6c4cc57681e90562e045f8cc19eee84feec5ea483470115488979"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/responses_data/TC_post_vS_responses_condensed.csv",
+      "survey_folder": "TC_post_vS",
+      "bytes": 16965,
+      "zip_crc32": "ec510de0",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_post_vS/responses_data/TC_post_vS_responses_condensed.csv",
+      "sha256": "6864166b888e98a6aadac2fb1bd1c4227e2f14ec3f7983c54ad146e6aa8aeae9"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/responses_data/TC_post_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_post_vS",
+      "bytes": 7827,
+      "zip_crc32": "63c3671d",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/responses_data/TC_post_vS_responses_expanded.csv",
+      "survey_folder": "TC_post_vS",
+      "bytes": 17648,
+      "zip_crc32": "ca52b981",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/responses_data/TC_post_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_post_vS",
+      "bytes": 7965,
+      "zip_crc32": "6b20eead",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/summary_data/TC_post_vS_summary.csv",
+      "survey_folder": "TC_post_vS",
+      "bytes": 1681,
+      "zip_crc32": "b7e210f8",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/summary_data/TC_post_vS_summary.pdf",
+      "survey_folder": "TC_post_vS",
+      "bytes": 56373,
+      "zip_crc32": "4e31ad1a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/summary_data/TC_post_vS_summary.pptx",
+      "survey_folder": "TC_post_vS",
+      "bytes": 201743,
+      "zip_crc32": "1f649834",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_post_vS/summary_data/TC_post_vS_summary.xlsx",
+      "survey_folder": "TC_post_vS",
+      "bytes": 17461,
+      "zip_crc32": "dddda31e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/TC_pre_PS_design.pdf",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 412752,
+      "zip_crc32": "e53a5802",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_pre_PS/TC_pre_PS_design.pdf",
+      "sha256": "7db9c8ce17ab02ae078f7bb984761a591bc1de483a2b3f8ca96be36a5468dd28"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/individual_responses/TC_pre_PS_individual-responses.pdf",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 59555,
+      "zip_crc32": "88dd863a",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_pre_PS/individual_responses/TC_pre_PS_individual-responses.pdf",
+      "sha256": "37124af4d114e074285bdae6c6956f920847841f1bbfc1044adbb6d50a4ea45e"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/responses_data/TC_pre_PS_responses_condensed.csv",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 3922,
+      "zip_crc32": "450d72da",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_pre_PS/responses_data/TC_pre_PS_responses_condensed.csv",
+      "sha256": "ba27f5aaf9acde5410c819e5e06feb4b62ecce89d5aa8c4c1925e96c290b990a"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/responses_data/TC_pre_PS_responses_condensed.xlsx",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 5893,
+      "zip_crc32": "04c6880d",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/responses_data/TC_pre_PS_responses_expanded.csv",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 5982,
+      "zip_crc32": "b97364eb",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/responses_data/TC_pre_PS_responses_expanded.xlsx",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 6421,
+      "zip_crc32": "09458e22",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/summary_data/TC_pre_PS_summary.csv",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 3952,
+      "zip_crc32": "38ef13fd",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/summary_data/TC_pre_PS_summary.pdf",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 91751,
+      "zip_crc32": "06787991",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/summary_data/TC_pre_PS_summary.pptx",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 381132,
+      "zip_crc32": "74cf512c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_PS/summary_data/TC_pre_PS_summary.xlsx",
+      "survey_folder": "TC_pre_PS",
+      "bytes": 35796,
+      "zip_crc32": "e0d278d6",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/TC_pre_vS_design.pdf",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 412920,
+      "zip_crc32": "1ce8c3bc",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_pre_vS/TC_pre_vS_design.pdf",
+      "sha256": "f82f5725315982130da7abf09263f0cd0337c38da29db7929d6e1808683aff82"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/individual_responses/TC_pre_vS_individual-responses.pdf",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 248911,
+      "zip_crc32": "f62aa973",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_pre_vS/individual_responses/TC_pre_vS_individual-responses.pdf",
+      "sha256": "298eadfd182e096e6555e368445c3647f097f5bcb9c4c33cf80851b9776d0833"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/responses_data/TC_pre_vS_responses_condensed.csv",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 25010,
+      "zip_crc32": "183818fb",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Tobias/survey_data/raw/archive_2021_v1/TC_pre_vS/responses_data/TC_pre_vS_responses_condensed.csv",
+      "sha256": "60e011677ab5e004373bfebc04ffa8a4f6e8bccf59ba2a07840ee28cd06ac023"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/responses_data/TC_pre_vS_responses_condensed.xlsx",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 11926,
+      "zip_crc32": "f8e44b5b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/responses_data/TC_pre_vS_responses_expanded.csv",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 27038,
+      "zip_crc32": "9884e98b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/responses_data/TC_pre_vS_responses_expanded.xlsx",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 12429,
+      "zip_crc32": "80f6e052",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/summary_data/TC_pre_vS_summary.csv",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 4019,
+      "zip_crc32": "7c0915ea",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/summary_data/TC_pre_vS_summary.pdf",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 92545,
+      "zip_crc32": "14c41660",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/summary_data/TC_pre_vS_summary.pptx",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 403299,
+      "zip_crc32": "6d79de99",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/TC_pre_vS/summary_data/TC_pre_vS_summary.xlsx",
+      "survey_folder": "TC_pre_vS",
+      "bytes": 36001,
+      "zip_crc32": "f6f6a348",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    }
+  ]
+}

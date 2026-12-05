@@ -1,0 +1,247 @@
+{
+  "configs/studies/ismini_rq2.json": {
+    "size": 2353,
+    "mtime_ns": 1795167996707676200,
+    "sha256": "66611643b18a3278b1d75702195ce9466b1cbf4edab391e8a00e211a410e7523"
+  },
+  "docs/analysis/ismini_rq2_feasibility_and_reuse.md": {
+    "size": 20173,
+    "mtime_ns": 1795101887624770600,
+    "sha256": "ab8b9b0a174083eb7d5fd4325cae730b9bb07faf72a14756c0d6a964f6b9d8aa"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/Strict/participants_all.parquet": {
+    "size": 17058,
+    "mtime_ns": 1794742428763012500,
+    "sha256": "8b71f8200223ed4ee5099334684973b7267df089cfaca3a48d064ac8fb4c7dbd"
+  },
+  "requirements-stats.lock": {
+    "size": 99,
+    "mtime_ns": 1794849903087771000,
+    "sha256": "4de2a5f85ebc115479f3c4b7083d18c2b52b9bdabd1641db1610fde2011fb77d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/run.json": {
+    "size": 35034,
+    "mtime_ns": 1794850340968397000,
+    "sha256": "1ef1a07ec69698f2ac0e2c7c879f900899c55000517a16afe6437e9e32bf9ad4"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/protocol.json": {
+    "size": 3205,
+    "mtime_ns": 1794850323478439300,
+    "sha256": "3c154374824cec535e2e5036badc7febfc5c7a07bbfbb47d9b3cb06d788a0e14"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/score_scaling.json": {
+    "size": 410,
+    "mtime_ns": 1794850323477439300,
+    "sha256": "e1e9805a232057466ff0b975903561a1a56567c9ded5c5331c5c11950b6d2ea6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/episode_registry.parquet": {
+    "size": 121924,
+    "mtime_ns": 1794850323582952300,
+    "sha256": "81bcb4d0dbf74889c0f30a9c73baa2ada2e1b826a47918c6023708f2f4b66c83"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/model_membership.parquet": {
+    "size": 15466,
+    "mtime_ns": 1794850324726569700,
+    "sha256": "38cc39dde03402945b45c593c3d8dac660ba1b1c1f166e72edcf84ed1c38b098"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/coefficients.parquet": {
+    "size": 8024,
+    "mtime_ns": 1794850324550248500,
+    "sha256": "6d1333e9eabd3265ab1ff3924095231486712678a6343d469a1cf3cee7548908"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/contrasts.parquet": {
+    "size": 4369,
+    "mtime_ns": 1794850324560247600,
+    "sha256": "3588fce93ec8fc1abba7460ac68638439432b4f655b679d458ecedd7bab08d03"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/model_diagnostics.parquet": {
+    "size": 8350,
+    "mtime_ns": 1794850324568249300,
+    "sha256": "80a23b5c3f493550a7893acd3884dca1e79c40c24cc4f9afb77bce79a628e550"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/primary_cluster_OLS.parquet": {
+    "size": 3233,
+    "mtime_ns": 1794850324688480400,
+    "sha256": "03592b282c0571debe134ee18980fbf90ff9103437ba554670c53a0a8c6732aa"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/episode_registry.parquet": {
+    "size": 134048,
+    "mtime_ns": 1794850324782535100,
+    "sha256": "6c4f6ff599bc4e56a11ec33b6dade708d07f1a737c60493b4e0089caa38bc3a5"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/model_membership.parquet": {
+    "size": 22386,
+    "mtime_ns": 1794850326270531800,
+    "sha256": "36fc065f2be66783b4d6ddd33f96d9bda0255693f09a687ff5ce10347fe0abff"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/coefficients.parquet": {
+    "size": 8682,
+    "mtime_ns": 1794850326046432900,
+    "sha256": "6bc428d9310b03bbd30003cdd45c7e8bd8405e68140096201955cae013ac8537"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/contrasts.parquet": {
+    "size": 4497,
+    "mtime_ns": 1794850326056218500,
+    "sha256": "c8441923e6a8b9c1dac98e824e63150f356183ffbd46712576b280477e55e5e2"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/model_diagnostics.parquet": {
+    "size": 8483,
+    "mtime_ns": 1794850326070218000,
+    "sha256": "4e11f556d7f310e3f2ff79c5077ab708b2a042a0b7c941b8ee17cc44d0d84f99"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/primary_cluster_OLS.parquet": {
+    "size": 3233,
+    "mtime_ns": 1794850326226375300,
+    "sha256": "ec7c608d4f8e86bbfdbfa1ce0479fe486a40f17e9cd0ed5d5bfc9f49cb2a1b17"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/run.json": {
+    "size": 24174,
+    "mtime_ns": 1795018901403134600,
+    "sha256": "658260b83b72abfa0e9c6770858372f8e01cb18bb5ec0cbc6a197d6e6f8348c8"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/applied_protocol.json": {
+    "size": 3401,
+    "mtime_ns": 1795018881285521500,
+    "sha256": "6bc1f2aa0d6368b6dd94efe5d617ae0022860808ae4d8b562fe52969a7cd298c"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/score_scaling.json": {
+    "size": 410,
+    "mtime_ns": 1795018811298388700,
+    "sha256": "e1e9805a232057466ff0b975903561a1a56567c9ded5c5331c5c11950b6d2ea6"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Strict/episode_registry.parquet": {
+    "size": 151572,
+    "mtime_ns": 1795018881328522700,
+    "sha256": "54ebcd2143c0ea218d32fb737b4099b326dea58cfc34c4fff959c25a29b66786"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Strict/model_membership.parquet": {
+    "size": 18808,
+    "mtime_ns": 1795018882420667900,
+    "sha256": "c43e04de2a01090c066155a1b8e5a129ff1370622aa80de4bce09d47bda80c79"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Strict/coefficients.parquet": {
+    "size": 6234,
+    "mtime_ns": 1795018882288648600,
+    "sha256": "3f7667d1201e696dc7c40b4ad71510c52078c1ce395c63f3a1331f0292ba09d5"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Strict/contrasts.parquet": {
+    "size": 3814,
+    "mtime_ns": 1795018882297645800,
+    "sha256": "acc7495a93645b38282f5a9c1b158f1e97335ecd3452f63425d615a155ffdf71"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Strict/model_diagnostics.parquet": {
+    "size": 8038,
+    "mtime_ns": 1795018882306645400,
+    "sha256": "49fe92ae06d36e08be3654141c3ae9d69c93253a7f57107af32750639ee0e1bb"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Strict/primary_cluster_OLS.parquet": {
+    "size": 2834,
+    "mtime_ns": 1795018882383668500,
+    "sha256": "b9186e89c7c3e7917b5aaa58f5464d8fd5da392fdb1756ded2afc6c803492068"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Flexible/episode_registry.parquet": {
+    "size": 163835,
+    "mtime_ns": 1795018882478667500,
+    "sha256": "bf6d587af62a14973acddfc41b0b9ac7702ee2f58260a2d83dcf2ef1af013385"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Flexible/model_membership.parquet": {
+    "size": 26788,
+    "mtime_ns": 1795018883839294000,
+    "sha256": "cd5173654096c14c0f2f8a94bb0538523aa2085596bccef90de2df6d7ae39b3f"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Flexible/coefficients.parquet": {
+    "size": 6554,
+    "mtime_ns": 1795018883678105100,
+    "sha256": "412f98169623bfc138499a94de83b01ff3e607014c0e78dd92470d6b98029d7a"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Flexible/contrasts.parquet": {
+    "size": 3878,
+    "mtime_ns": 1795018883688105100,
+    "sha256": "ffde904a42a835f69804cb55384203d304f619c6f6e7c1209d8910b772a79725"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Flexible/model_diagnostics.parquet": {
+    "size": 8107,
+    "mtime_ns": 1795018883696105300,
+    "sha256": "f12399986809ee04c9059de9ae99b60805fb2ac7d77fb02bb230557578c72548"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Flexible/primary_cluster_OLS.parquet": {
+    "size": 2834,
+    "mtime_ns": 1795018883792230800,
+    "sha256": "9c5302e72df0c452e0c701348bc671f0e6e68afd1735d01d0b74e4ff95e94389"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/run.json": {
+    "size": 236906,
+    "mtime_ns": 1795084070150593000,
+    "sha256": "748a6e65acecfbdb9d58418e9c1fba631e68a03c13907f1d5f0b12b0e61ad69e"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/applied_protocol.json": {
+    "size": 3915,
+    "mtime_ns": 1795084028058720200,
+    "sha256": "4d04f8ebb071a7f842e35842a08f46a71742138a34c2390722f64d2d2b87f3d2"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/score_scaling.json": {
+    "size": 410,
+    "mtime_ns": 1795083905085793100,
+    "sha256": "e1e9805a232057466ff0b975903561a1a56567c9ded5c5331c5c11950b6d2ea6"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Strict/episode_registry.parquet": {
+    "size": 160438,
+    "mtime_ns": 1795084028133351100,
+    "sha256": "34872c2abaa6d48d883fffc0eb026814ce1f5dad0ab54c07064d0712772024de"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Strict/model_membership.parquet": {
+    "size": 23654,
+    "mtime_ns": 1795084029145615600,
+    "sha256": "cbf1ca5825ac895566999c6ee06463868ebfebba239d9012f4e7ffa142f011b3"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Strict/coefficients.parquet": {
+    "size": 6257,
+    "mtime_ns": 1795084028937570500,
+    "sha256": "85ccb77594016272cacfa060a1be13cce49e5e82a06657bfae33462a261ec93a"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Strict/contrasts.parquet": {
+    "size": 3837,
+    "mtime_ns": 1795084028949087000,
+    "sha256": "bad7a240074ed3a0c014c3f28078f19b22024bba25962de4c9fa2f86df27b9e1"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Strict/model_diagnostics.parquet": {
+    "size": 8036,
+    "mtime_ns": 1795084028966652600,
+    "sha256": "1dcc0718e3c7468e04ea54d3368a807c0a6922febcb867f1f85093136cd11b89"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Strict/primary_cluster_OLS.parquet": {
+    "size": 2864,
+    "mtime_ns": 1795084029101173000,
+    "sha256": "1603eaa6a9586c6f63758086019156a8c60cc42cd3f45e47db0c81ba9cb0b828"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Flexible/episode_registry.parquet": {
+    "size": 172665,
+    "mtime_ns": 1795084029213886700,
+    "sha256": "633065bf26041ac888f73f550264e06e823f9ee09156678134a9648b52c1cbb4"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Flexible/model_membership.parquet": {
+    "size": 32930,
+    "mtime_ns": 1795084030393383600,
+    "sha256": "ab31f791ffdf58430fa471123fe93f6f7a4dc3936c816a6575d981f43b9bba72"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Flexible/coefficients.parquet": {
+    "size": 6577,
+    "mtime_ns": 1795084030198279700,
+    "sha256": "046510bcd5f51a030ff8ff07be5c6f8df008e89b1fd6ee37ffa51653390ab063"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Flexible/contrasts.parquet": {
+    "size": 3901,
+    "mtime_ns": 1795084030208840200,
+    "sha256": "f714c2767a0374b0f0cd3798ef03acbd6f0ec062031c60d7051dbccf2df953f7"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Flexible/model_diagnostics.parquet": {
+    "size": 8114,
+    "mtime_ns": 1795084030219350600,
+    "sha256": "aaefdf6e6ccfb6167172f497bb57d6e591c3d3b4e0fd1aeb01a914b0b4e877c5"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Flexible/primary_cluster_OLS.parquet": {
+    "size": 2864,
+    "mtime_ns": 1795084030342274700,
+    "sha256": "a481f7014a9594c85779e9e95163e4f15e595e1bc100091996c16ee0d8002409"
+  }
+}

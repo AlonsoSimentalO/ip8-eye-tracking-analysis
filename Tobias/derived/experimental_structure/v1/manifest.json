@@ -1,0 +1,62 @@
+{
+  "version": "experimental-structure-v1",
+  "phase": "E",
+  "protocol_sha256": "d094aef4aec1b3707682756a9998e37a0a397d903576727345299b548f3bd4ee",
+  "core_manifest_sha256": "699cc30808031cb74f1ea91654327c7f904b090e7b0aa825585366e5291e959f",
+  "outputs": {
+    "activity_coverage.csv": {
+      "sha256": "6e76a26270521de988285fdd23491ed95e27cf9cdc90a187dd9b626df1553835",
+      "bytes": 73911
+    },
+    "activity_intervals.parquet": {
+      "sha256": "7a7a45666cdd226204025a4ce3bba31ac24177f56dc2e346470da9cbc27966ab",
+      "bytes": 234750
+    },
+    "candidate_code_coverage.csv": {
+      "sha256": "449f162177bed3b651dbf7c6660a9c41423a114361576603a3fa3d378ca85eb2",
+      "bytes": 7667
+    },
+    "configured_activities.csv": {
+      "sha256": "40e759cb471b1c2cce81a309ca9f1cc5888880a42ed0bc00248a70d3cf82c6a8",
+      "bytes": 5338
+    },
+    "media_segments.csv": {
+      "sha256": "ff43a12e77e59e729bce6e1488a7ef13ef4e9ee840ceb7cac2c3792945040db8",
+      "bytes": 1244481
+    },
+    "participant_coverage.csv": {
+      "sha256": "3218b7680dcafeb0a7496f31d6d6be1a50e39ca4df4e773e101cfee87898b7a0",
+      "bytes": 17668
+    },
+    "presentation_sequences.csv": {
+      "sha256": "8eb6958f42e982fb5a4884f0da2496d7a2b495eb45a529dbc18d28d9d1b87a7c",
+      "bytes": 20191
+    },
+    "protocol.json": {
+      "sha256": "d094aef4aec1b3707682756a9998e37a0a397d903576727345299b548f3bd4ee",
+      "bytes": 8968
+    },
+    "recording_coverage.csv": {
+      "sha256": "a98f432c9d438d58ff1c42133f397d4f1849515cb697ea6a0a8075e0d4559518",
+      "bytes": 14112
+    },
+    "webpage_visits.csv": {
+      "sha256": "fe46fb214b7873464cea4532f356c58de1a28ec13bb662a0db29fa8da3aaee3b",
+      "bytes": 1010176
+    }
+  },
+  "unresolved": [
+    "final inclusion log",
+    "PS analytical role",
+    "unknown/gap activities",
+    "camera viewpoint and repeated route passes",
+    "per-question identity and scored outcomes",
+    "external study-visit identity; no delayed-session assumption"
+  ],
+  "guards": {
+    "hashes_unchanged": true,
+    "core_dataset_unchanged": true,
+    "original_tree_unchanged": true,
+    "ismini_unchanged": true
+  }
+}

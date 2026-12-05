@@ -1,0 +1,32 @@
+{
+  "MRT40": {
+    "meaning": "Supplied mental-rotation total",
+    "range": [
+      0,
+      40
+    ],
+    "unit": "historical test points"
+  },
+  "VSM24": {
+    "meaning": "Supplied visuospatial-memory total",
+    "range": [
+      -24,
+      24
+    ],
+    "unit": "historical penalized test points; exact EN/DE penalty unresolved"
+  },
+  "age_group": {
+    "meaning": "Younger/Older from documented Y/O source-code meaning",
+    "exact_ages_imputed": false
+  },
+  "quality": {
+    "primary": "At least one eye with native validity 0 and finite XY; denominator all native rows in the named learning interval",
+    "on_display": "Adds existing continuous screen bounds",
+    "time_weighted": false,
+    "calibration_accuracy_verified": false
+  },
+  "notes": [
+    "No median splits, imputation, score standardization, raw-submission choice or new task-performance composite.",
+    "Other original source fields are retained in separate source views, not promoted to validated RQ1 covariates."
+  ]
+}

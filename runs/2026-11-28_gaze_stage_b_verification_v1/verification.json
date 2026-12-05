@@ -1,0 +1,7 @@
+{
+  "source_files_verified": 20,
+  "output_hashes_verified": 72,
+  "prediction_comparisons_reconciled": 28,
+  "training_only_K_scales_reproduced": 200,
+  "held_out_K_predictions_reproduced": 7840
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "historical_preservation": {
+    "passed": true,
+    "preexisting_files": 20398,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "consumed_inputs_unchanged": true,
+  "phase4_all_output_hashes_unchanged": true,
+  "phase4_outputs_checked": 145,
+  "both_registries_483": true,
+  "no_new_gaze_features_or_raw_reading": true,
+  "matched_deliverables": true,
+  "fitted_coefficients_independently_crosschecked_by_GLS": true,
+  "further_phase_started": false
+}

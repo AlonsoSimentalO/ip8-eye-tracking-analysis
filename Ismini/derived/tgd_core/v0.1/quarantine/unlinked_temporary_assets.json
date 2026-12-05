@@ -1,0 +1,10 @@
+[
+  {
+    "source": "data\\ismini_original_data\\GazeData\\081c433b-dac1-40c0-b693-7088b5ce4c7b.temp",
+    "bytes": 18028,
+    "candidate_header_count": 246,
+    "companion_tmp_exists": true,
+    "status": "unlinked_temporary_asset_not_converted",
+    "reason": "No database Recording row or TGD file; identity/session linkage unresolved; original retained"
+  }
+]

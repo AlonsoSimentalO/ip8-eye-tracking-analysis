@@ -1,0 +1,10 @@
+{
+  "pairs_by_tolerance": {
+    "1": 9,
+    "2": 12,
+    "3": 16
+  },
+  "contrast_rows": 216,
+  "pair_rows": 2664,
+  "common_primary_cells": 208
+}

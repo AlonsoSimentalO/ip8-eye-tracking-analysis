@@ -1,0 +1,25 @@
+{
+  "rows": 190285,
+  "exact_matched_gaze_rows": 190270,
+  "recordings": 7,
+  "people": 7,
+  "column_names": [
+    "AOI[B1]Hit",
+    "AOI[Build1]Hit",
+    "AOI[T1]Hit",
+    "AOI[Build2]Hit",
+    "AOI[Build3]Hit",
+    "AOI[Route]Hit",
+    "AOI[B2]Hit",
+    "AOI[Build4]Hit",
+    "AOI[B3]Hit",
+    "AOI[B4]Hit",
+    "AOI[T2]Hit",
+    "AOI[B5]Hit",
+    "AOI[B6]Hit",
+    "AOI[T3]Hit",
+    "AOI[T4]Hit",
+    "AOI[B7]Hit",
+    "AOI[T5]Hit"
+  ]
+}

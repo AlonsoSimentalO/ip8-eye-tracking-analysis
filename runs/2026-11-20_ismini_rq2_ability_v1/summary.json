@@ -1,0 +1,110 @@
+{
+  "stage": "Ismini RQ2 ability-conditioned A-D complete",
+  "new_model_specifications": 0,
+  "covariance_recovery_reproductions": 16,
+  "formal_equivalence_tests": 0,
+  "support": [
+    {
+      "family": "global",
+      "version": "Strict",
+      "context": "primary",
+      "radius_points": 2,
+      "eligible_episodes": 226,
+      "eligible_people": 67,
+      "Younger_people": 33,
+      "Older_people": 34,
+      "supported_observed_profiles": 3,
+      "people_near_any_supported_profile": 17,
+      "screen_role": "descriptive minimal redundancy; not a power or equivalence guarantee"
+    },
+    {
+      "family": "global",
+      "version": "Flexible",
+      "context": "primary",
+      "radius_points": 2,
+      "eligible_episodes": 313,
+      "eligible_people": 79,
+      "Younger_people": 40,
+      "Older_people": 39,
+      "supported_observed_profiles": 4,
+      "people_near_any_supported_profile": 21,
+      "screen_role": "descriptive minimal redundancy; not a power or equivalence guarantee"
+    },
+    {
+      "family": "temporal",
+      "version": "Strict",
+      "context": "primary",
+      "radius_points": 2,
+      "eligible_episodes": 161,
+      "eligible_people": 50,
+      "Younger_people": 24,
+      "Older_people": 26,
+      "supported_observed_profiles": 1,
+      "people_near_any_supported_profile": 6,
+      "screen_role": "descriptive minimal redundancy; not a power or equivalence guarantee"
+    },
+    {
+      "family": "temporal",
+      "version": "Flexible",
+      "context": "primary",
+      "radius_points": 2,
+      "eligible_episodes": 272,
+      "eligible_people": 73,
+      "Younger_people": 39,
+      "Older_people": 34,
+      "supported_observed_profiles": 3,
+      "people_near_any_supported_profile": 17,
+      "screen_role": "descriptive minimal redundancy; not a power or equivalence guarantee"
+    },
+    {
+      "family": "fixation",
+      "version": "Strict",
+      "context": "primary",
+      "radius_points": 2,
+      "eligible_episodes": 226,
+      "eligible_people": 67,
+      "Younger_people": 33,
+      "Older_people": 34,
+      "supported_observed_profiles": 3,
+      "people_near_any_supported_profile": 17,
+      "screen_role": "descriptive minimal redundancy; not a power or equivalence guarantee"
+    },
+    {
+      "family": "fixation",
+      "version": "Flexible",
+      "context": "primary",
+      "radius_points": 2,
+      "eligible_episodes": 313,
+      "eligible_people": 79,
+      "Younger_people": 40,
+      "Older_people": 39,
+      "supported_observed_profiles": 4,
+      "people_near_any_supported_profile": 21,
+      "screen_role": "descriptive minimal redundancy; not a power or equivalence guarantee"
+    }
+  ],
+  "anchors": [
+    {
+      "family": "global",
+      "status": "supported_anchor",
+      "MRT40": 14.0,
+      "VSM24": 13.0
+    },
+    {
+      "family": "temporal",
+      "status": "supported_anchor",
+      "MRT40": 16.0,
+      "VSM24": 18.0
+    },
+    {
+      "family": "fixation",
+      "status": "supported_anchor",
+      "MRT40": 14.0,
+      "VSM24": 13.0
+    }
+  ],
+  "supported_contrast_evaluations": 48,
+  "anchor_age_contrasts_95_exclude_zero": 0,
+  "similarity_status": "unresolved; no independently justified practical equivalence margin",
+  "scope": "MRT40/VSM24 ability branch only; route-performance branch not started"
+}

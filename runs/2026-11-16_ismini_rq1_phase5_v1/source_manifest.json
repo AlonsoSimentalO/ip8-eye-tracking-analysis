@@ -1,0 +1,57 @@
+{
+  "configs/studies/ismini_rq1_phase5.json": {
+    "size": 3081,
+    "mtime_ns": 1794849902719057800,
+    "sha256": "da4179e99f902c24ed14d868837ea0ef95d8ac73c961740a54abd22d40e3e5ed"
+  },
+  "requirements-stats.lock": {
+    "size": 99,
+    "mtime_ns": 1794849903087771000,
+    "sha256": "4de2a5f85ebc115479f3c4b7083d18c2b52b9bdabd1641db1610fde2011fb77d"
+  },
+  "pyproject.toml": {
+    "size": 685,
+    "mtime_ns": 1794849903460578000,
+    "sha256": "c062ff999fc8a8d5b0c909268da7a8703579569b0150cc938c19ddc713a97974"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/run.json": {
+    "size": 29458,
+    "mtime_ns": 1794742442885622100,
+    "sha256": "9347f787500288972b32a334700cd31dd4653ec4200d7a3ffe3f976a91013e65"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/validation.json": {
+    "size": 653,
+    "mtime_ns": 1794742442143732600,
+    "sha256": "dacf0d424b8e365dc1ccab36c5827efac3ac09f5f99a33ef8dbf922a21c45f20"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/validity_evidence.json": {
+    "size": 1008,
+    "mtime_ns": 1794742428638390600,
+    "sha256": "1a7eed1a551390432d51b0afcea9be15b89479055f9cdd948a81ac0c7280ec3f"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/protocol.json": {
+    "size": 2194,
+    "mtime_ns": 1794742428637390800,
+    "sha256": "b2b30d834d6ef9b48446cfcfdfc87088351d32f0f48365d78167b98b9de19cda"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/Strict/episodes_all.parquet": {
+    "size": 120816,
+    "mtime_ns": 1794742428667502600,
+    "sha256": "fe3a4a14ba7ef58c45cf81db76a7c026fb95549c75f1f37e7ecffd0a9b73bb09"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/Strict/participants_all.parquet": {
+    "size": 17058,
+    "mtime_ns": 1794742428763012500,
+    "sha256": "8b71f8200223ed4ee5099334684973b7267df089cfaca3a48d064ac8fb4c7dbd"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/Flexible/episodes_all.parquet": {
+    "size": 132935,
+    "mtime_ns": 1794742428866535800,
+    "sha256": "2b85c06cf64b8921f627f94b7a53e625362d54db7b20bd4f803f75408ae5c439"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/Flexible/participants_all.parquet": {
+    "size": 17066,
+    "mtime_ns": 1794742428955314600,
+    "sha256": "d23f64ba5c7c10b3041929667eb26040d7de968d3bb56688d0a060f0b9f57186"
+  }
+}

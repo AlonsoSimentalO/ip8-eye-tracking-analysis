@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-20",
+  "assessment": "docs/analysis/ismini_rq2_navigation_performance_feasibility.md",
+  "global_source": "runs/2026-11-16_ismini_rq1_phase5_v1",
+  "source_views": "runs/2026-11-14_ismini_rq1_phases1_2_v1/phase1/source_views",
+  "handover": "Ismini/survey_data/raw/handover_2026-11-13",
+  "source_manifest": "runs/2026-11-14_ismini_handover_source_integration_v1/source_manifest.csv",
+  "survey_fields": "runs/2026-11-11_survey-integrate_v3/ismini/processed/fields.csv",
+  "frozen_runs": [
+    "runs/2026-11-16_ismini_rq1_phase5_v1",
+    "runs/2026-11-18_ismini_rq1_phase5_temporal_v2",
+    "runs/2026-11-19_ismini_rq1_phase5_v3_models",
+    "runs/2026-11-20_ismini_rq2_ability_v1"
+  ],
+  "versions": [
+    "Strict",
+    "Flexible"
+  ],
+  "stimuli": [
+    "P1A",
+    "P2A",
+    "P1M",
+    "P2M",
+    "P1R",
+    "P2R"
+  ],
+  "features": [
+    "rms_spatial_dispersion",
+    "normalized_grid_entropy"
+  ],
+  "models": [
+    "N_design",
+    "N_quality",
+    "S_common",
+    "S_no_realistic",
+    "S_abilities",
+    "S_abstract"
+  ],
+  "primary_model": "N_quality",
+  "score_center": 4,
+  "minimum_people_per_age_per_stimulus_score": 3,
+  "optimizers": [
+    "lbfgs",
+    "bfgs",
+    "powell"
+  ],
+  "maximum_iterations": 1500,
+  "boundary_icc": 1e-06,
+  "quality_reference_percent": 90,
+  "quality_unit_percentage_points": 10,
+  "decisions": [
+    "Freeze support before new gaze associations. Scores are supplied historical integer points 0-7, not independently rescored or assumed binomial trials.",
+    "No new feature generation, scoring, matching, trimming, low/high bins, equivalence margins or significance-based specification selection.",
+    "Primary gaze-response model: age + centered recall + age-by-recall + six-level stimulus fixed effects + initial-session block + observed within-block movie position + between/within tracking support; participant random intercept.",
+    "Six stimulus fixed effects preserve route-by-rendering contexts. Age-by-recall is pooled across stimuli; cell support does not create separately estimated cell effects.",
+    "Observed within-block movie positions 1-3 are computed on all captured intervals before quality selection. O08 missing block remains missing. Block/position adjustment cannot fully identify route-learning carryover.",
+    "The score coefficient mixes between-person and within-person association. It is not a causal gaze effect, individual prediction or a separated within-person learning effect.",
+    "Minimum three unique people in each age at an exact score/stimulus is a minimal-redundancy display screen only, not power, precision, matching or equivalence. Model fitting uses all declared quality-eligible episodes.",
+    "Sensitivities are design-only without quality, identical Strict episode membership across masks, no Realistic, additional fixed full81 MRT/VSM adjustment, and Abstract-only. All are attempted for both endpoints and policies.",
+    "Reuse frozen Strict code0 80/50 and Flexible code0+1 50/30 policies. Common membership separates processing differences from added episode composition; no other metric families.",
+    "Reuse REML optimizer/identifiability rules and declared same-design participant CR1 OLS fallback. Always show CR1 OLS comparison for the primary specification.",
+    "Pointwise 95% uncertainty is exploratory, without multiplicity correction. No practical-similarity claim without an independently justified gaze margin.",
+    "Outcome measured after learning: conditioning may induce selection/collider associations. Comparable observed recall does not mean identical latent ability or healthy-aging compensation."
+  ]
+}

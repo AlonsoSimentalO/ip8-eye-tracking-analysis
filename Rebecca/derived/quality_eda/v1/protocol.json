@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-06",
+  "script_sha256": "0bbba6b01d12f8441cb7bec721cf1750c49e5377858286cbd731ad03795e1faa",
+  "reused_functions_sha256": "31df6dd2c91fbd07e83b090c63ee5742fd36599739cdfb2edc9f625e1570e6f9",
+  "primary": "any eye validity0 and finite XY; binocular and eye-specific separately",
+  "sensitivities": "validity0/1; validity<4 finite XY",
+  "on_display": "continuous x=X/mm_width, y=1-Y/mm_height, inclusive0..1; screen, not content/AOI",
+  "pupil": "eye code0, finite, >0; no luminance/baseline/age correction; raw values preserved",
+  "gaps": "both clocks; >25ms, >50ms, >1s diagnostic markers for observed60Hz; no blink classification",
+  "runs": "consecutive no-code0 rows, last-first plus median period; not physiological blinks",
+  "grouping": "between-person sourceA/B; within-person routes1..4 and tasks; sample-weighted pooling and individual distributions separate",
+  "behaviour": "all60 codes retained; recognition verified source keys, timeoutcount explicit; JRD circular angle error; sequence/VSM scores unresolved",
+  "boundary_precision": "EVE scene envelopes corroborated with independent native keys; not exact stimulus frames or fixation/AOI segmentation",
+  "memory": "one selected-column recording at a time; no global sample concatenation",
+  "exclusions": "none; no inference or training"
+}

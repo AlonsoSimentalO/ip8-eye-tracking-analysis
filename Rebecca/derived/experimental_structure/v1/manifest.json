@@ -1,0 +1,159 @@
+{
+  "format": "rebecca-experimental-structure-v1",
+  "summary": {
+    "phase": "E",
+    "study_codes": 60,
+    "eve_session_rows": 62,
+    "event_bearing_sessions": 60,
+    "empty_duplicate_sessions": 2,
+    "gaze_linked_people": 59,
+    "missing_gaze": [
+      "RE-S043"
+    ],
+    "conditions_behaviour": {
+      "A": 30,
+      "B": 30
+    },
+    "conditions_gaze": {
+      "A": 30,
+      "B": 29
+    },
+    "scene_intervals": 3120,
+    "sample_partition_segments": 4602,
+    "partition_samples": 7058052,
+    "all_recording_orders_match": true,
+    "keyboard_corroborated_recordings": 59,
+    "minimum_matched_keys": 8,
+    "tasks": {
+      "Recall": 3840,
+      "Order": 480,
+      "JRD": 1920,
+      "TaskDifficulty": 180
+    },
+    "age_mean": 25.25,
+    "age_sd_sample": 3.111623915229877,
+    "sex_counts": {
+      "Male": 24,
+      "Female": 36
+    },
+    "sbsod_high_ability_median": 4.733333333333333,
+    "questionnaire_groups_with_versions": 5,
+    "questionnaire_version_policy": "all retained; last inserted ID selected for descriptive scores; temporal order inferred from auto increment",
+    "survey_responses": 61,
+    "survey_distinct_study_codes": 60,
+    "survey_codes_with_duplicate_versions": 1,
+    "scoring_unresolved": [
+      "sequence correct-order key",
+      "VSM24 correct-answer key"
+    ],
+    "height_code_semantics": "A/B preserved; Figure4.2 uses A standard/B increased, but EVE assignment mapping not independently explicit",
+    "boundary_accuracy": "native sample clocks exact; host export bridge millisecond-level; keyboard residuals quantify application/logging delay, not video-frame accuracy",
+    "issues": [],
+    "source_hashes": {
+      "MySQL workbench data\\Dump20170929-endofexperiment.sql": "03be57191fb1ee84f540b9de3f3223d0e3dda435a07ac7d07def7218dccb7ac2",
+      "MySQL workbench data\\final_tests_with_V5.sql": "785ff43d58a278643cfec4d66adc90056c5b424362081f01373ab90d60cf2c72",
+      "original_data\\database.db3": "af2b894b825b5916e465d9256b73cba6ee2a2f1affb78255377e022830afd913",
+      "reports\\phase_e\\export_clock_anchors.csv": "1e8632e435ed157d1c9d98126a8f71f3ddb32ff50960d36e7c818054080a4f06"
+    }
+  },
+  "outputs": {
+    "activity_intervals.parquet": {
+      "bytes": 142697,
+      "mtime_ns": 1793991349027953700,
+      "sha256": "36cdd6af9e5da067bbcfa5cecc63de8f1cc902dca34f51fa42bce0e43846b16a"
+    },
+    "behavioural_trials.parquet": {
+      "bytes": 129986,
+      "mtime_ns": 1793991349079394100,
+      "sha256": "e11c2c885b5e57e115c48d383ab4ce104993422389a1a7e5f1afde4068085e52"
+    },
+    "behaviour_gaze_linkage.parquet": {
+      "bytes": 90811,
+      "mtime_ns": 1793992346828534700,
+      "sha256": "29c0c89fff5e55b82f8c36a9762d305e55a15dee84ebd87d932d40753918da87"
+    },
+    "eve_sessions.csv": {
+      "bytes": 3672,
+      "mtime_ns": 1793991348985953700,
+      "sha256": "664d1aa256639b88823f6640c69d5d671c3cebc056825ae5f2fa3268ebcad88d"
+    },
+    "executed_route_linkage.csv": {
+      "bytes": 36074,
+      "mtime_ns": 1793991348987953800,
+      "sha256": "ba5e2438efc21d062cc7a476a0c125989a421cefe4f1ba1daacb90559f59fc46"
+    },
+    "media_linkage.csv": {
+      "bytes": 29231,
+      "mtime_ns": 1793992339520865600,
+      "sha256": "a520497c72782bb698518ab614585bf3ee792f8768289ebe57b158e3332c63ba"
+    },
+    "native_participant_registrations.csv": {
+      "bytes": 9148,
+      "mtime_ns": 1793992339522864600,
+      "sha256": "6bb96e931def04999f23f384683fe9ea44003c5c47193ae3074af11121a11ce4"
+    },
+    "native_recording_statistics.csv": {
+      "bytes": 1621,
+      "mtime_ns": 1793992339522864600,
+      "sha256": "6f31cbd9aefe67eb3bb9e0f5c2ddbea91d49bba4155883cd06f363aad59cc3be"
+    },
+    "participants.csv": {
+      "bytes": 9560,
+      "mtime_ns": 1793991348984953300,
+      "sha256": "3af814f1a296b723357fdbd1d9c2ac2d76d035931fafa9f3c1f563b7f1ee74b4"
+    },
+    "questionnaire_versions.csv": {
+      "bytes": 184908,
+      "mtime_ns": 1793991348993952400,
+      "sha256": "f8f1b893820205862eb901958e2370dcac4ecf2eeed2bcc1e6197d12c8d70301"
+    },
+    "recording_coverage.csv": {
+      "bytes": 17923,
+      "mtime_ns": 1793991348986953500,
+      "sha256": "94b504785df83e1df2e82b16eb5c600fbb53bd5e9fe8b0c9f2bd08cc4641b71f"
+    },
+    "sbsod_items.csv": {
+      "bytes": 22590,
+      "mtime_ns": 1793991348989979300,
+      "sha256": "3528cd083f98deabfa74488426bc46bbda5e6129ae5ce28a19c5ad2171e0cd4a"
+    },
+    "scene_intervals.parquet": {
+      "bytes": 127598,
+      "mtime_ns": 1793991349011967600,
+      "sha256": "ad1299f7ddcaceb88b74b2d2e9f6ee9667fab8127de601a50176ae397f15cfa4"
+    },
+    "vsm_responses.csv": {
+      "bytes": 8834,
+      "mtime_ns": 1793991348994954100,
+      "sha256": "d3dd196f9edc600e5aa8f438b966a7ef12301bb39fd1dc8c197d109f910c4bf3"
+    }
+  },
+  "script_sha256": "13accd64250a1b531e47aae51a65c8dabde17cc2ab5a4cf029d2225b76187399",
+  "metadata_audit": {
+    "native_origin_verified_recordings": 59,
+    "max_abs_origin_discrepancy_us": 1011,
+    "native_registrations": 99,
+    "main_code_registrations": 83,
+    "unclassified_registrations": 16,
+    "empty_native_registrations": 40,
+    "main_codes_with_multiple_native_registrations": 18,
+    "audio_files_probed": 54,
+    "audio_probe_pass": true,
+    "audio_video_streams": 0,
+    "media_total": 170,
+    "media_present_by_type": {
+      "3": 52
+    },
+    "media_unavailable_by_type": {
+      "7": 59,
+      "6": 59
+    },
+    "behaviour_log_markers": 6420,
+    "markers_in_gaze_recording": 6313,
+    "markers_with_unique_expected_scene": 6420,
+    "scene_route_disagreements": 0,
+    "csv_full_groups": 20,
+    "csv_partial_groups": 1,
+    "all_csv_clock_prefixes_match": true
+  }
+}

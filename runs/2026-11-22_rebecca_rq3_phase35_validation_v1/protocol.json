@@ -1,0 +1,18 @@
+{
+  "prepared": "runs/2026-11-22_rebecca_rq3_phases1_2_v1",
+  "prior_models": "runs/2026-11-22_rebecca_rq3_phase3_v1",
+  "minimum_people": 20,
+  "temporal_edge_support": {
+    "Strict": 0.8,
+    "Flexible": 0.5
+  },
+  "temporal_min_resolution_correlation": 0.8,
+  "fixation_max_duration_error_ms": 2,
+  "fixation_min_reference_agreement": 0.95,
+  "fixation_min_event_support": 0.8,
+  "fixation_min_events": 20,
+  "feature_steps": {
+    "temporal_rms_change": 0.02,
+    "mean_fixation_duration_ms": 25
+  }
+}

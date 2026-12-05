@@ -1,0 +1,156 @@
+{
+  "N_design/rms_spatial_dispersion": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.5850154631665105,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "N_design/normalized_grid_entropy": [
+    {
+      "optimizer": "lbfgs",
+      "error": "LinAlgError: Singular matrix",
+      "usable": false,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    },
+    {
+      "optimizer": "bfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.49314009902121964,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "N_quality/rms_spatial_dispersion": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.5843339186699602,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "N_quality/normalized_grid_entropy": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.49666323165559806,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": [
+        "Random effects covariance is singular"
+      ]
+    }
+  ],
+  "S_common/rms_spatial_dispersion": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.6723184202159165,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_common/normalized_grid_entropy": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.5745423789525933,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_no_realistic/rms_spatial_dispersion": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.6948449480121929,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_no_realistic/normalized_grid_entropy": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.5594144805709129,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_abilities/rms_spatial_dispersion": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.5915425879410761,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_abilities/normalized_grid_entropy": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.5028582670294287,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_abstract/rms_spatial_dispersion": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.7516686948680037,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ],
+  "S_abstract/normalized_grid_entropy": [
+    {
+      "optimizer": "lbfgs",
+      "converged": true,
+      "valid_covariance": true,
+      "icc": 0.6923088334573315,
+      "negative_hessian_positive_definite": true,
+      "hessian_singular": false,
+      "usable": true,
+      "warnings": []
+    }
+  ]
+}

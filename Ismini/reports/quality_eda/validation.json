@@ -1,0 +1,68 @@
+{
+  "step": 12,
+  "date": "2026-10-30",
+  "passed": true,
+  "valid_recordings": 249,
+  "invalid_recordings": 15,
+  "valid_samples": 114750095,
+  "invalid_samples": 2090,
+  "candidate_codes": 81,
+  "unclassified_identities": 3,
+  "movie_intervals": 487,
+  "metadata_hashes_and_all_sample_file_stats_unchanged": true,
+  "aggregate_level_reconciliations": true,
+  "all_time_bin_count_reconciliations": true,
+  "independent_real_example_checks": [
+    {
+      "example": "low",
+      "samples": 26933,
+      "code0_any": 1307,
+      "on_screen_any": 1303,
+      "episode_chunk_invariance": [
+        17,
+        4096,
+        26933
+      ]
+    },
+    {
+      "example": "middle",
+      "samples": 26717,
+      "code0_any": 18095,
+      "on_screen_any": 18088,
+      "episode_chunk_invariance": [
+        17,
+        4096,
+        26717
+      ]
+    },
+    {
+      "example": "high",
+      "samples": 26872,
+      "code0_any": 26624,
+      "on_screen_any": 26624,
+      "episode_chunk_invariance": [
+        17,
+        4096,
+        26872
+      ]
+    }
+  ],
+  "figures": {
+    "svg": 7,
+    "pdf": 7,
+    "png": 7
+  },
+  "local_document_links_resolve": true,
+  "full_sample_rescan_performed": false,
+  "bounded_example_arrays_checked": true,
+  "producer_sha256": "550f30a857b8eed43a2d173c3ea1d5d5a838f2c67396350df81ac665baf54e30",
+  "scripts": {
+    "scripts\\quality\\assess_quality.py": "550f30a857b8eed43a2d173c3ea1d5d5a838f2c67396350df81ac665baf54e30",
+    "scripts\\quality\\audit_extreme_coordinates.py": "1b501043d6b81cd9c6c7ce34286f119e3174de841702e649cab173598f79e1ac",
+    "scripts\\quality\\extract_examples.py": "8f194f4057f89151c5cd5afe6022e4343410b58431ef261684aea99129fa6980",
+    "scripts\\quality\\plot_quality.py": "87cd7543cf4507966ec1e5d0b9857bce333704dbeecab1429014c56ad45fdaf2",
+    "scripts\\quality\\summarize_quality.py": "4bda3d4d09e6e13b5d0def8457c32144e8b043f52d227e4f7f64abe50a1f564d",
+    "scripts\\quality\\validate_quality.py": "9926d7c8150a8786db97b5b9da4a45bcaedcd102b5db15f63e82be2ae770713d",
+    "scripts\\quality\\write_report.py": "e7fb28d21d57dfc15e38c34d95e847df05ccc5b971eeed9face104b97d9cfd68"
+  }
+}

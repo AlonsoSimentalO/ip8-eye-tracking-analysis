@@ -1,0 +1,16 @@
+{
+  "version": "ismini-spatial-validation-v1",
+  "preparation_run": "runs/2026-11-14_ismini_rq1_phases1_2_v1",
+  "benchmark_review": "runs/2026-11-14_ismini_rq1_review_v1/README.md",
+  "scope": "Phase 3 candidate-feature validation on every one of the 483 linked learning episodes; no random subsampling, Phase 4 release or models",
+  "features": [
+    "rms_spatial_dispersion",
+    "normalized_grid_entropy"
+  ],
+  "primary_grid": 4,
+  "gap_limit_us": 5000,
+  "time_bins": 10,
+  "policy": "Validity 0 and finite XY; normalize per recording; average eligible eyes when both contribute, otherwise retain sole eligible eye. Preserve off-display values in diagnostics; features conditional on fused on-display gaze. No clipping, interpolation, resampling or smoothing.",
+  "time_policy": "Forward source-row support ends at next native timestamp or interval stop. If next delta exceeds gap limit, support only one median-positive native period; leave remaining gap unsupported. Final row supports at most one median period, clipped at interval stop. Leading missing span remains unsupported.",
+  "threshold_policy": "50/80 percent and 10 temporal bins are descriptive diagnostics, not scientific inclusion thresholds. Retain all people and episodes. No feature-eligible cohort frozen."
+}

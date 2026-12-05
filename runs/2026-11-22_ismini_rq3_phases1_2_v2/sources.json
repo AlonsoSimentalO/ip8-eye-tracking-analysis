@@ -1,0 +1,10 @@
+{
+  "runs/2026-11-20_ismini_rq2_performance_v1/A_sources/score_linkage.parquet": "90ab0620071a26c42af5e476798ac63c2b74ca7f23d65ef23cddd38b256d7059",
+  "runs/2026-11-21_ismini_aoi_phase6_v1/episode_support.parquet": "9589cc66a3b28890c5863b7bb4c24730404fe0bc06886710bf1f8eb7c7d1d68c",
+  "runs/2026-11-20_ismini_rq2_performance_v1/Strict/episode_registry.parquet": "87a6fdfae7e5137395bc02ff931dc28c95417acc62ee22b1bf527e8824307b40",
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Strict/episode_registry.parquet": "54ebcd2143c0ea218d32fb737b4099b326dea58cfc34c4fff959c25a29b66786",
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Strict/episode_registry.parquet": "34872c2abaa6d48d883fffc0eb026814ce1f5dad0ab54c07064d0712772024de",
+  "runs/2026-11-20_ismini_rq2_performance_v1/Flexible/episode_registry.parquet": "9870114ebb4d73256ed77e05041d15fccea7f9028337ec1594b407bc350794e7",
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/Flexible/episode_registry.parquet": "bf6d587af62a14973acddfc41b0b9ac7702ee2f58260a2d83dcf2ef1af013385",
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/Flexible/episode_registry.parquet": "633065bf26041ac888f73f550264e06e823f9ee09156678134a9648b52c1cbb4"
+}

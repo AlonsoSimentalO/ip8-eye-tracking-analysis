@@ -1,0 +1,14 @@
+[
+  {
+    "optimizer": "lbfgs",
+    "converged": true,
+    "valid_covariance": true,
+    "icc": 0.09273036832062999,
+    "negative_hessian_positive_definite": true,
+    "hessian_singular": false,
+    "usable": true,
+    "warnings": [
+      "Random effects covariance is singular"
+    ]
+  }
+]

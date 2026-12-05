@@ -1,0 +1,86 @@
+{
+  "reference_gaze_rows": 377552,
+  "reference_segments": 14,
+  "reference_people": 7,
+  "reference_age_group": "Older only",
+  "reference_rendering": "Mixed only",
+  "geometry_numeric_comparisons": 1964205,
+  "geometry_exact_at_export_precision": 1964205,
+  "geometry_max_raw_error_mm": 0.005000000000109139,
+  "detector_comparisons": 196,
+  "heldout_default": [
+    {
+      "version": "Strict",
+      "detector": "IVT_default_conservative",
+      "fixation_sample_F1": 0.9265869379386636,
+      "saccade_sample_F1": 0.7879027432385088,
+      "macro_F1_fixation_saccade": 0.8572448405885863,
+      "fixation_event_precision": 0.8601570548801396,
+      "fixation_event_recall": 0.789935631199088,
+      "saccade_event_precision": 0.6725058470438536,
+      "saccade_event_recall": 0.5716676888009469
+    },
+    {
+      "version": "Flexible",
+      "detector": "IVT_default_conservative",
+      "fixation_sample_F1": 0.9340419564418294,
+      "saccade_sample_F1": 0.7978487422517282,
+      "macro_F1_fixation_saccade": 0.8659453493467788,
+      "fixation_event_precision": 0.8608961853149222,
+      "fixation_event_recall": 0.7991554893551164,
+      "saccade_event_precision": 0.6728409839284648,
+      "saccade_event_recall": 0.5840249925487109
+    }
+  ],
+  "gate2_acceptance": [
+    {
+      "version": "Strict",
+      "macro_F1_fixation_saccade": false,
+      "fixation_event_precision": true,
+      "fixation_event_recall": false,
+      "saccade_event_precision": false,
+      "saccade_event_recall": false,
+      "fixation_median_abs_onset_error_ms_within_target": true,
+      "fixation_median_abs_offset_error_ms_within_target": true,
+      "fixation_median_abs_duration_error_ms_within_target": true,
+      "saccade_median_abs_onset_error_ms_within_target": true,
+      "saccade_median_abs_offset_error_ms_within_target": true,
+      "saccade_median_abs_duration_error_ms_within_target": true,
+      "all_engineering_targets_met": false,
+      "meaning": "pragmatic historical-reproduction criteria, not physiological validity"
+    },
+    {
+      "version": "Flexible",
+      "macro_F1_fixation_saccade": false,
+      "fixation_event_precision": true,
+      "fixation_event_recall": false,
+      "saccade_event_precision": false,
+      "saccade_event_recall": false,
+      "fixation_median_abs_onset_error_ms_within_target": true,
+      "fixation_median_abs_offset_error_ms_within_target": true,
+      "fixation_median_abs_duration_error_ms_within_target": true,
+      "saccade_median_abs_onset_error_ms_within_target": true,
+      "saccade_median_abs_offset_error_ms_within_target": true,
+      "saccade_median_abs_duration_error_ms_within_target": true,
+      "all_engineering_targets_met": false,
+      "meaning": "pragmatic historical-reproduction criteria, not physiological validity"
+    }
+  ],
+  "temporal_coverage": [
+    {
+      "version": "Flexible",
+      "episodes": 272,
+      "participants": 73
+    },
+    {
+      "version": "Strict",
+      "episodes": 161,
+      "participants": 50
+    }
+  ],
+  "reference_temporal_10_vs_20bin_median_abs_change": 0.00859463328201232,
+  "reference_temporal_10_vs_20bin_max_abs_change": 0.03124723226386572,
+  "recommendation": "Temporal RMS technically feasible; event reproduction partial, no full-cohort event endpoint certification; refine or explicitly qualify before Gate3.",
+  "gates3_4_executed": false,
+  "new_statistical_models": false
+}

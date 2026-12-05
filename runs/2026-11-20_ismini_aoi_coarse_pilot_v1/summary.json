@@ -1,0 +1,20 @@
+{
+  "Strict": {
+    "observed_coarse_fractions": 44,
+    "dwell_005_flags": 15,
+    "median_max_dwell_change": 0.038684002014444996,
+    "median_100ms_count": 2.0,
+    "transition_nonzero_baseline_windows": 15,
+    "transition_020_flags": 15,
+    "median_maximum_absolute_count_change": 2.0
+  },
+  "Flexible": {
+    "observed_coarse_fractions": 44,
+    "dwell_005_flags": 15,
+    "median_max_dwell_change": 0.038680329742840414,
+    "median_100ms_count": 2.0,
+    "transition_nonzero_baseline_windows": 15,
+    "transition_020_flags": 15,
+    "median_maximum_absolute_count_change": 2.0
+  }
+}

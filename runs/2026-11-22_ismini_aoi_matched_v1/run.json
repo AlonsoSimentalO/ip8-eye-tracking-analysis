@@ -1,0 +1,47 @@
+{
+  "study": "ismini",
+  "command": "aoi-matched-ability",
+  "status": "complete",
+  "package_sha256": "1c4706cb579a37f178965ee85930ab7b6771408e05bb213a27781c6f712b7c33",
+  "started_utc": "2026-11-22T11:40:13.434934+00:00",
+  "result": {
+    "pairs_by_tolerance": {
+      "1": 9,
+      "2": 12,
+      "3": 16
+    },
+    "contrast_rows": 216,
+    "pair_rows": 2664,
+    "common_primary_cells": 208
+  },
+  "completed_utc": "2026-11-22T11:40:25.153825+00:00",
+  "outputs": {
+    "contrasts.csv": "c68b443eb1c7c1fad605a1fc299537a5acc932b6321b1362469400ba5fe520ea",
+    "contrasts.parquet": "07d9336fabe71f2abf55bb16b41b57cd8391e779118190be0b45909dc2e0578c",
+    "figures/01_score_pairs.pdf": "464ee2e88b77ddf7baa0152c5f5f7eb07a5b2b23924f5ceed04c94f2c2d10138",
+    "figures/01_score_pairs.png": "966fba11d573d683dc6c781187394cb67b59bd78dc4453ee68032b4391f68395",
+    "figures/01_score_pairs.svg": "cfceef3e347abad1b7e704842666facdd00df206132f6957a335de597ee508f2",
+    "figures/02_P1M_pair_differences.pdf": "ff6b7e64850083b462cc08743976fe83eb1450b38f9f9031e126f6a745b80909",
+    "figures/02_P1M_pair_differences.png": "1521ad46516e4657cbd0bae1081002c216137b1c71af806e871a8adf6971b675",
+    "figures/02_P1M_pair_differences.svg": "6d524e40da2310054bd18391746a3761b225f7982047a439f2f9ed8ff2679280",
+    "figures/02_P2M_pair_differences.pdf": "752df77077c9b68a3d227fb3cc74cdd06e946a9d4e203c1451600ed7dcf5bc43",
+    "figures/02_P2M_pair_differences.png": "eab8f75798040bd1832e04646b703e48818b3ee8e937ce248b92e0a8ccdfee44",
+    "figures/02_P2M_pair_differences.svg": "24fd8eced8a588a56f041cc976a87e56ef50ac4cfad0b5d0f658a54db135ea1e",
+    "figures/03_P1M_effects.pdf": "9515e7f48b1ed9ff6819d39903561eaa83c2066efb57e990e2a4459ddcf287f4",
+    "figures/03_P1M_effects.png": "f92ddd637ee2442a34364626877e3806ffdcb196ec9aa394c0b5ba2af15a3e9a",
+    "figures/03_P1M_effects.svg": "a6f4fcd5159e881d04044d20096669c884673db33d702e0a3c5034cf545fc138",
+    "figures/03_P2M_effects.pdf": "576e33e1d3763e082f22f0d82c7b522e66636494012c0a37c59956d4b184c217",
+    "figures/03_P2M_effects.png": "8bfb0372b6738778a395da1ca27a7a1cd2328f86307ea2492be148626720afe1",
+    "figures/03_P2M_effects.svg": "bcc14a5b1fd972e382ddbeffde2ae261f686c6232f83fbbc588d25ad28450730",
+    "matched_pairs.csv": "011c0e85d852c0788deb7e2082d826edea5904f2008c6ea4c41099cfd915bc5a",
+    "matched_pairs.parquet": "c5deda5bf2ff6737153f5347705328673f18af28c8cbeca8cdc3eabef39adf7b",
+    "pair_audit.csv": "d98aef6b898c9b72e9c804c0cb8469e137e7ab19d12f52e3078a00284e7b7127",
+    "pair_audit.parquet": "7699e38434896303041a7925fa4f13a2ea3d538814dc01dd086b1fa327bc54da",
+    "protocol.json": "9555c5e81d93f7340709fbdea12dd588b79df470cab93631e7a1c77536b1c0cf",
+    "README.md": "00b6d3642ca9be8b4d7b9c5c8dbd90acb77ed44d5551b45be523e43d90d4e1d2",
+    "same_pair_policy_comparison.csv": "2d511bd7aa673d046b21e36ecaf62514438ce99d4b25b24b52efb1e0a6e7983e",
+    "same_pair_policy_comparison.parquet": "f08ac87e42d92aa51b15a8464eaa67def91066de8c887d70ec0d9318b211b01a",
+    "source.json": "d3d6742c3c67a2748c01fb2029cb4c123c119999873ab747674aff02d7ffcd6b",
+    "summary.json": "425614056cad7ffc00fb9cc38bc45c286a414b387256cb0cc966ec85ad2794d5"
+  }
+}

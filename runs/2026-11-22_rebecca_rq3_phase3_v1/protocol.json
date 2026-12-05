@@ -1,0 +1,9 @@
+{
+  "prepared": "runs/2026-11-22_rebecca_rq3_phases1_2_v1",
+  "audit": "runs/2026-11-22_rebecca_rq3_policy_audit_v1",
+  "quality_decision": "docs/analysis/rebecca_rq3_quality_decision.md",
+  "feature_steps": {
+    "rms_spatial_dispersion": 0.05,
+    "normalized_grid_entropy": 0.1
+  }
+}

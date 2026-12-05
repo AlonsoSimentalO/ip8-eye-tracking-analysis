@@ -1,0 +1,178 @@
+{
+  "episodes_validated": 483,
+  "participants": 81,
+  "source_learning_rows": 12984282,
+  "recordings_read": 161,
+  "parquet_rows_read_in_intersecting_rowgroups": 40566784,
+  "rowgroups_read": 619,
+  "random_subsampling": false,
+  "resampling": false,
+  "candidate_features": [
+    "rms_spatial_dispersion",
+    "normalized_grid_entropy"
+  ],
+  "variants": 8,
+  "source_count_checks_passed": true,
+  "eye_screen_delta_episodes": 0,
+  "null_primary_feature_episodes": 0,
+  "source_gaps_gt5ms": 0,
+  "support_by_age_style": [
+    {
+      "age_group": "Younger",
+      "condition": "A",
+      "episodes": 84,
+      "median_fused_on_display_time_percent": 89.8723530615031,
+      "median_longest_unsupported_seconds": 0.534939,
+      "episodes_all_bins_at_least_50pct": 62,
+      "episodes_all_bins_at_least_80pct": 40
+    },
+    {
+      "age_group": "Younger",
+      "condition": "M",
+      "episodes": 84,
+      "median_fused_on_display_time_percent": 61.483949797140255,
+      "median_longest_unsupported_seconds": 1.9263495000000002,
+      "episodes_all_bins_at_least_50pct": 27,
+      "episodes_all_bins_at_least_80pct": 15
+    },
+    {
+      "age_group": "Younger",
+      "condition": "R",
+      "episodes": 84,
+      "median_fused_on_display_time_percent": 26.13401496910224,
+      "median_longest_unsupported_seconds": 5.7589815,
+      "episodes_all_bins_at_least_50pct": 14,
+      "episodes_all_bins_at_least_80pct": 6
+    },
+    {
+      "age_group": "Older",
+      "condition": "A",
+      "episodes": 77,
+      "median_fused_on_display_time_percent": 86.16283198520519,
+      "median_longest_unsupported_seconds": 0.986411,
+      "episodes_all_bins_at_least_50pct": 52,
+      "episodes_all_bins_at_least_80pct": 26
+    },
+    {
+      "age_group": "Older",
+      "condition": "M",
+      "episodes": 77,
+      "median_fused_on_display_time_percent": 84.28053353527301,
+      "median_longest_unsupported_seconds": 0.896517,
+      "episodes_all_bins_at_least_50pct": 49,
+      "episodes_all_bins_at_least_80pct": 26
+    },
+    {
+      "age_group": "Older",
+      "condition": "R",
+      "episodes": 77,
+      "median_fused_on_display_time_percent": 83.48452337408531,
+      "median_longest_unsupported_seconds": 0.741405,
+      "episodes_all_bins_at_least_50pct": 48,
+      "episodes_all_bins_at_least_80pct": 30
+    }
+  ],
+  "sensitivity": [
+    {
+      "variant": "strict_rows",
+      "feature": "rms_spatial_dispersion",
+      "paired_episodes": 483,
+      "median_absolute_difference": 1.838988828606336e-06,
+      "maximum_absolute_difference": 9.890960684724726e-05
+    },
+    {
+      "variant": "strict_rows",
+      "feature": "normalized_grid_entropy",
+      "paired_episodes": 483,
+      "median_absolute_difference": 7.35697695686266e-06,
+      "maximum_absolute_difference": 0.00020003916314115244
+    },
+    {
+      "variant": "code01_time",
+      "feature": "rms_spatial_dispersion",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.0002940883936183303,
+      "maximum_absolute_difference": 0.11125208027528638
+    },
+    {
+      "variant": "code01_time",
+      "feature": "normalized_grid_entropy",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.0008305234197837352,
+      "maximum_absolute_difference": 0.36328740290078115
+    },
+    {
+      "variant": "left_time",
+      "feature": "rms_spatial_dispersion",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.003143132272745486,
+      "maximum_absolute_difference": 0.07422992628788896
+    },
+    {
+      "variant": "left_time",
+      "feature": "normalized_grid_entropy",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.013491510227111814,
+      "maximum_absolute_difference": 0.4174957810389256
+    },
+    {
+      "variant": "right_time",
+      "feature": "rms_spatial_dispersion",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.0027303069171110417,
+      "maximum_absolute_difference": 0.07717891477285359
+    },
+    {
+      "variant": "right_time",
+      "feature": "normalized_grid_entropy",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.01285093413680427,
+      "maximum_absolute_difference": 0.17585787852260126
+    },
+    {
+      "variant": "grid2_time",
+      "feature": "rms_spatial_dispersion",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.0,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "variant": "grid2_time",
+      "feature": "normalized_grid_entropy",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.26370460426721154,
+      "maximum_absolute_difference": 0.4552490554301989
+    },
+    {
+      "variant": "grid8_time",
+      "feature": "rms_spatial_dispersion",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.0,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "variant": "grid8_time",
+      "feature": "normalized_grid_entropy",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.026323853824622656,
+      "maximum_absolute_difference": 0.12986640415818024
+    },
+    {
+      "variant": "gap10ms_time",
+      "feature": "rms_spatial_dispersion",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.0,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "variant": "gap10ms_time",
+      "feature": "normalized_grid_entropy",
+      "paired_episodes": 483,
+      "median_absolute_difference": 0.0,
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "phase4_executed": false,
+  "models_or_inferential_tests": false,
+  "quality_exclusions_applied": false
+}

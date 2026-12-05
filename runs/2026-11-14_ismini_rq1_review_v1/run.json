@@ -1,0 +1,24 @@
+{
+  "study": "ismini",
+  "command": "rq1-preparation-review",
+  "status": "complete",
+  "package_sha256": "7576f55e1b1fa43b1be35d3df26cd961491fe060155002839f4e58a3317a7d6b",
+  "started_utc": "2026-11-14T15:02:29.024252+00:00",
+  "result": {
+    "technical_checks_passed": true,
+    "preparation_output_seal_verified": true,
+    "published_benchmark_checks": 4,
+    "published_benchmarks_matching": 2,
+    "published_young_median_label_discrepancy_unresolved": true,
+    "no_column_swap_or_score_repair": true,
+    "review_inputs_unchanged": true
+  },
+  "completed_utc": "2026-11-14T15:02:29.365217+00:00",
+  "outputs": {
+    "published_benchmark_comparison.csv": "1eba47177217d8c109516cd00d9324f59a53fbdacd6e059bdc8c5bc90b52ec77",
+    "README.md": "72abb95f8e5c9a89c33aaab9b4f79276a47c6df51a05bc1bc40b9a53db887ab4",
+    "source_manifest.json": "f2e1266e45c2899c52c8c4a7e00c8b09f2b4eb955770ba974f5bddf2c845fee8",
+    "thesis_benchmark_evidence.json": "42fea49567b987a4409f8e8643bc8568a8d22a415f8ce7e52e43126cf4ee6e39",
+    "validation.json": "d22cf03e5659564d619b46593d7d92e2dd757a186c427f63c2c065dfef5f2f63"
+  }
+}

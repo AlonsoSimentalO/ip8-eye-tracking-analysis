@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "consumed_sources_unchanged": true,
+  "historical_preservation": {
+    "passed": true,
+    "preexisting_files": 20398,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "frozen_release_output_hashes_unchanged": {
+    "phase4": true,
+    "phase5": true
+  },
+  "temporal_masks_equal_original_policy": 28,
+  "all_483_episodes_audited_in_both_policies": true,
+  "reference_geometry_exact_comparisons": 1964205,
+  "media_geometry_constant_per_workbook": true,
+  "execution_package_sha256": "70033f11199e7146fb57e2f98eebe2184bac3f0aaf73010e393a4e060e99e740",
+  "entry_run_package_hash_note": "Initial run hash dates reference-extraction bootstrap; environment.json records detector execution hash; final code/config archive preserves all Gate1/2 components.",
+  "no_new_association_models": true,
+  "no_full_cohort_event_feature_release": true,
+  "gates3_4_executed": false
+}

@@ -1,0 +1,42 @@
+{
+  "runs/2026-11-21_ismini_aoi_phase4_v1/route_stability.parquet": {
+    "size": 7520,
+    "mtime_ns": 1795286885019540500,
+    "sha256": "0aad66bc6f32e22927f410e8cc95b03bccd78bac883d1734668ad750117b9404"
+  },
+  "runs/2026-11-21_ismini_aoi_phase4_v1/route_sensitivity.parquet": {
+    "size": 56097,
+    "mtime_ns": 1795286884933710300,
+    "sha256": "4f9a8c06841372f563516ecfde2ff561f884b73049efd203508f5bda22f8204c"
+  },
+  "runs/2026-11-21_ismini_aoi_phase4_v1/Strict/dwell.parquet": {
+    "size": 113476,
+    "mtime_ns": 1795286885666145000,
+    "sha256": "4689c119ff2663c20cd5098e609e8a323a935111073f90b917f5fdfb7eb6d341"
+  },
+  "runs/2026-11-20_ismini_rq2_performance_v1/Strict/episode_registry.parquet": {
+    "size": 125930,
+    "mtime_ns": 1795174975211509700,
+    "sha256": "87a6fdfae7e5137395bc02ff931dc28c95417acc62ee22b1bf527e8824307b40"
+  },
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/Strict/all_episode_metric_registry.parquet": {
+    "size": 138059,
+    "mtime_ns": 1795098466625887300,
+    "sha256": "90392bf10fcd139af2a3e2ab7d34929406eefaf03a3c72e9b8eb347c6afe366e"
+  },
+  "runs/2026-11-21_ismini_aoi_phase4_v1/Flexible/dwell.parquet": {
+    "size": 114095,
+    "mtime_ns": 1795286885822364200,
+    "sha256": "a94f1338e1da3964636937c77558188a81dc6dc4cc40abab482dd540d5810a35"
+  },
+  "runs/2026-11-20_ismini_rq2_performance_v1/Flexible/episode_registry.parquet": {
+    "size": 138054,
+    "mtime_ns": 1795174975765804300,
+    "sha256": "9870114ebb4d73256ed77e05041d15fccea7f9028337ec1594b407bc350794e7"
+  },
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/Flexible/all_episode_metric_registry.parquet": {
+    "size": 150313,
+    "mtime_ns": 1795098466831475100,
+    "sha256": "93ccd55730474e6770ec6d5407b13409325fbd6c044233206665e08ed4989554"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "phase1": {
+    "complete": true,
+    "scores": "Imported as historical supplied values, not independently rescored",
+    "cohort": "Registry retained; no final feature-eligible cohort selected"
+  },
+  "phase2": {
+    "complete": true,
+    "support": "Joint score/capture/quality coverage audited",
+    "gate_A": "Phases 1-2 completed; proceed to a bounded feature pilot only after review. Quality differences remain substantive; no eligibility threshold frozen."
+  },
+  "phase3_feature_pilot": "Not executed",
+  "phase4_full_features": "Not executed",
+  "phase5_inferential_models": "Not executed"
+}

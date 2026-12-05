@@ -1,0 +1,12 @@
+[
+  {
+    "optimizer": "lbfgs",
+    "converged": true,
+    "valid_covariance": true,
+    "icc": 0.7326366668247142,
+    "negative_hessian_positive_definite": true,
+    "hessian_singular": false,
+    "usable": true,
+    "warnings": []
+  }
+]

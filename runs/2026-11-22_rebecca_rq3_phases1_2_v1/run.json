@@ -1,0 +1,38 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-prepare",
+  "status": "complete",
+  "package_sha256": "ee4940b36a9b3416bd74f3420a83b318ae751fda077d23b4a201163fadc7748c",
+  "started_utc": "2026-11-22T18:14:01.611471+00:00",
+  "result": {
+    "linked_episodes": 236,
+    "participants": 59,
+    "jrd_trials": 1920,
+    "source_only_routes": 4,
+    "eligible_by_policy": {
+      "Flexible": 207,
+      "Strict": 195
+    }
+  },
+  "completed_utc": "2026-11-22T18:14:06.300520+00:00",
+  "outputs": {
+    "coverage.csv": "127d9f1c54e85700ef6597991d8d3a634649a13cbc3495dd7642c72391e3ebaf",
+    "coverage.parquet": "775a6abecc7975da421d8ccb54d1ac87c33d701fa2b906e9ad66fbd6f45ee4a2",
+    "figures/01_jrd_coverage.pdf": "10e898443ef527fd88a75f9b644b412a1601e20b33621fecf07c3aea03fa9594",
+    "figures/01_jrd_coverage.png": "70e1a5ac7bd2f076cd6ab9f09ab35f1a917ac17e83762733a701c1e1c3962b68",
+    "figures/01_jrd_coverage.svg": "f3615888c7c70760d68f5c40002881d33c83cd71497f4d74331c26c6181f3b5f",
+    "figures/02_eligibility_by_route.pdf": "13cdd83f309630001d6f4a9912875cbaab8c0e0b2afe70297bbe9316efab2c74",
+    "figures/02_eligibility_by_route.png": "ebc36127b7a1693631dcc30e3643902089543e59687022bc86639f5f962832ae",
+    "figures/02_eligibility_by_route.svg": "000f6309955678458da76d6ec67abfcec231b6259e5ff5ec75c8a4dceceeb294",
+    "jrd_trial_linkage.csv": "5a9bbd6205266a7f106e0f606395d73986a96149fd64481407b31e8dc413ec8d",
+    "jrd_trial_linkage.parquet": "717ca14438be4ce419795450e271eb8270d2c6b7ebd601abde5d26ce267810fa",
+    "pilot.csv": "c5b00c708d854bce47e5c49d55e4cc641b483f7254df304d5c44cf35d1865b6d",
+    "pilot.parquet": "a499ab6f7c6936177315460d8fd1ea038d7b22f260698308642b705f8b917e13",
+    "protocol.json": "9c45ef0305f1133fb7c9648b78261f0b306392002bfb58f189787c833bc29c39",
+    "route_features.csv": "0635f7817defeffbb0cf9acbc65e253b8c1bdd5e417a61d75900fd93aa103406",
+    "route_features.parquet": "45ccfabde0b8b32337aa6224dffb44c320716a3ff6b324f7463edde6b2396244",
+    "route_outcomes.csv": "71f8ec5ee80bc492af284613ee7fae2d9b55c18765203a63b8dc9cfe0060e1cf",
+    "route_outcomes.parquet": "a3dd44486aa4159404c456f7c19b3768566c45ca072e647453683da06ef1e1cd",
+    "sources.json": "2413511cc2c7d3c34e9af2eddeaf6226c5e436105ca174b851adad501a50fcd9"
+  }
+}

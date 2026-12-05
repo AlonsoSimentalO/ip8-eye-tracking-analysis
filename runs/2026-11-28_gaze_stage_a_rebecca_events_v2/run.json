@@ -1,0 +1,55 @@
+{
+  "study": "ismini+rebecca",
+  "command": "gaze-metrics-stage-a-rebecca-events",
+  "status": "complete",
+  "package_sha256": "ff1be13dfda954e49547326961b2713904cdb1747db5534fdfb7304c99255bf9",
+  "started_utc": "2026-11-28T17:30:47.304604+00:00",
+  "result": {
+    "recordings": 59,
+    "episode_policy_rows": 472,
+    "candidate_pairs_both_policies": 225882,
+    "stable_episode_fraction": {
+      "Flexible": 1.0,
+      "Strict": 1.0
+    },
+    "centroid_gate_passed": true,
+    "candidate_k_pairs": 225882,
+    "K_bin_stability_fraction": {
+      "Flexible": 1.0,
+      "Strict": 1.0
+    },
+    "exploratory_K_shape_gate_passed": true,
+    "physiological_endpoint_amplitude_admitted": false,
+    "amplitude_eligible_episodes": {
+      "Flexible": 207,
+      "Strict": 195
+    },
+    "temporal_eligible_episodes": {
+      "Flexible": 199,
+      "Strict": 195
+    }
+  },
+  "completed_utc": "2026-11-28T17:31:37.860141+00:00",
+  "outputs": {
+    "admission.json": "7551933366e6692804efe33831c7e6b3cfae2bdd4697a132c28bd98dd0eeeaca",
+    "figures/01_rebecca_centroid_sensitivity.pdf": "a653b3e0d3a9af7bb52beb77f22fbea15849cec31d27bde4e6f1ede78d34372a",
+    "figures/01_rebecca_centroid_sensitivity.png": "06883f9d5dd77b381db7467222610aae796314a745f7085ca817aa0403ac951e",
+    "figures/01_rebecca_centroid_sensitivity.svg": "092ddf13848352c1d7f8e2781c96ffb6854770da907c6b1812bf2913e1d44f2c",
+    "protocol.json": "ec01d081351df3ad3ef34937094593bda5fe3bd9e66b23076d644ba42435e7bf",
+    "rebecca_candidate_k_bins.csv": "1be6af5e9cf342df064207c9c7a0ede34d19ffcd7d1601cee20b9dff7eb477d5",
+    "rebecca_candidate_k_bins.parquet": "5ab6a7d24c01ebe255b31c8f6accbd7da6aca4e182310d9f99d082267b460a0d",
+    "rebecca_candidate_k_episodes.csv": "9e60eed31230ec36048c2b8e433ad935816f6d49939ad467bf9089e53597559e",
+    "rebecca_candidate_k_episodes.parquet": "ecf736f56e0b4f86943e62ddf9c8f7e014da42c43f7c3d702bda3d6baf7ef88e",
+    "rebecca_candidate_k_pairs.csv": "ecd023623928ede0ad736b35738e2f7350d8022704c722aba760645627c7bcf8",
+    "rebecca_candidate_k_pairs.parquet": "4e86692442ff51513833fb07184bcdfacaa77e332ac0725edfc032cb70433978",
+    "rebecca_candidate_k_scaling.csv": "84d253d840b8cd10bee1f998791d951e38dee82b39e7a3c69b85faa6c8a51caa",
+    "rebecca_candidate_k_scaling.parquet": "b322cecac869c37bd1379d948a7caa34d3ee850404f2554b5a522f0bdb73b061",
+    "rebecca_centroid_boundary_sensitivity.csv": "fb120d5d2fa1bc9706e208062f370ae55e1def15e3ee4691357e912fa110cc35",
+    "rebecca_centroid_boundary_sensitivity.parquet": "7e8d9953b41f295c9c677ea646c93173a97a3e13fe5e616af116b3c5c0cb506f",
+    "rebecca_event_episodes.csv": "5c4005e4b6aab4481d3b9d19f966587a08686b32ad4ad84bb03917383659dc69",
+    "rebecca_event_episodes.parquet": "abff52af8d0aededbb59b1583718f6a9abb06f38468bb3e498d90acd7332fb5f",
+    "rebecca_recording_event_audit.csv": "2ec1c0e85149522f7e4b4d3552cdff3c46a96ffd57f3c6bc2f1398415c75b490",
+    "rebecca_recording_event_audit.parquet": "97762dd4b8fc17ae963316ef0c5a2be25673a56846de6c641fd7d53e9ee8d010",
+    "sources.json": "52adc246e4fb1209cdce3fe78091f115a47f009618504817aaeefa0f3c6e0e6b"
+  }
+}

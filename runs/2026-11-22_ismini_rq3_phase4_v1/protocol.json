@@ -1,0 +1,16 @@
+{
+  "prepared": "runs/2026-11-22_ismini_rq3_phases1_2_v2",
+  "allocation": "runs/2026-11-22_ismini_rq3_phase35_v1",
+  "fold_count": 5,
+  "seeds": [
+    12,
+    24,
+    48,
+    96,
+    192
+  ],
+  "ridge_penalty": 1,
+  "minimum_people": 20,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 408
+}

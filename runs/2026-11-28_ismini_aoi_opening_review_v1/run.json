@@ -1,0 +1,17 @@
+{
+  "study": "ismini",
+  "command": "aoi-realistic-opening-frame-review",
+  "status": "complete",
+  "package_sha256": "089261075e1fbc731f71e99a30fa9ca4550f1a0754b53b4f99d517a91d3f5e04",
+  "started_utc": "2026-11-28T15:53:04.974971+00:00",
+  "result": {
+    "checked_movies": 4,
+    "illustrated_aoi": "P1:B1"
+  },
+  "completed_utc": "2026-11-28T15:53:06.439346+00:00",
+  "outputs": {
+    "opening_frames.json": "0df6e32963175928593e19f623abb336f6909a3f64a930a56aff51add3b377d3",
+    "P1_B1_after_opening.png": "cabb77c6f295ae19d0aa3722582648a7cd776434bc704b8918b2b4fd4f6e621e",
+    "sources.json": "38b3b58d4a5b1bd55f8d2ac123e86b7cbc3b27fe02f83bcb60a90c87c5083bde"
+  }
+}

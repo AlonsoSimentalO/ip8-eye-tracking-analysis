@@ -1,0 +1,38 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-phase3",
+  "status": "complete",
+  "package_sha256": "d9cbf501f473c74b698d73d73cef3003878d093030b3623de1ab358145098a26",
+  "started_utc": "2026-11-22T18:29:12.572942+00:00",
+  "result": {
+    "effects": 6,
+    "primary_people": 55,
+    "primary_episodes": 195,
+    "fitted_models_including_baselines": 9
+  },
+  "completed_utc": "2026-11-22T18:29:14.469094+00:00",
+  "outputs": {
+    "coefficients.csv": "037cc5ceefec5318b8c7ea95d736ba06e4be70683ca5db8dbf84c834ced80291",
+    "coefficients.parquet": "6be78b3d6b119b7f404a352a2b21e628cc159f9ad8a3479521463bdcacbfe5f5",
+    "effects.csv": "ecfd242f76025f21cf9c7fa6c424db303db46582ba3e942c2fa0d2206f6fb706",
+    "effects.parquet": "0cd597a9db9789c6b897c68435d9ea85ca3d3afb2cc10800f961c6a24b3231e1",
+    "figures/01_association_effects.pdf": "1b693f9739e8c0657ce5d087d35311cfd7366e7c540204ff5d9008b877493c34",
+    "figures/01_association_effects.png": "24a665a2a0b9b02d1a8164aed3c51471135d81038dc832fbc2a23ef08eca6a6a",
+    "figures/01_association_effects.svg": "02c4f045a987c64dbcbe03d3782038b7e6c82e7ca99bde4722f58e5f2d0593e9",
+    "figures/02_primary_residual_diagnostics.pdf": "9005ce3019c83672d9a36447e92133111c99d5a07cf2c97d8aa090618cd01509",
+    "figures/02_primary_residual_diagnostics.png": "650a2bcc19e3efc1fc11a08ffa5d0d7ee61dc34798b261b2287a08e6d79d0b66",
+    "figures/02_primary_residual_diagnostics.svg": "ab655d0714287c7429ede950b594562ccb222ea830e453040cdd9d4a31b3c94e",
+    "fit_diagnostics.csv": "3c272997e9cbbd61b8cfa1fcace6f62b36ca781bd1f2575f48baa9ee8be41a26",
+    "fit_diagnostics.parquet": "3efc716fa9749995e49f6fc8b1b1f8ca346f8099b10e5600e4ffcab99c22dab3",
+    "influence.csv": "e5012b0ecd5b956391eb843aa56afd05b95cb434959a5640e066131e65c1fdd3",
+    "influence.parquet": "3a34703a34841190f70f5bf2a7f9041abe4c78517959b656c00820729da850bd",
+    "outcome_distribution.csv": "90600ae4113b6d96adefe4d36af6e897cfee91cdcbc634f4a1f3a25e486a8432",
+    "outcome_distribution.parquet": "30d6fbe44f680f3b2a11de0871c09ba9f7318ee22af27c0a4fde1a132c44f8a1",
+    "protocol.json": "a20753bc9a0042fc0bcecc6e792e4499511533a56625c33b6fae9149b0c9923c",
+    "residuals.csv": "995521813bd22e7a3d45cf5a864f2880cb84964a9904ca786749620da593d6ad",
+    "residuals.parquet": "3d1f880be5d5973e69d5c05a32dcfbb8fe98c2b06e91ae596a4adb8444b72696",
+    "sources.json": "a94b1fae6fc6332b4e071863bb0ebbdc38dcd34e723494c86d95ce98092e911b",
+    "vif.csv": "fbe46ed8fcaa9daf5d82574f011a1af868cf96213291ac11fdc5cda62670923b",
+    "vif.parquet": "7079579c888c963036cc6f40d0a1c8e67fc352798712a2c61f67a14c91395296"
+  }
+}

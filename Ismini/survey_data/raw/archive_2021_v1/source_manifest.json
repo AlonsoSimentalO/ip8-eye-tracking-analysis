@@ -1,0 +1,2318 @@
+{
+  "version": "surveymonkey-integration-v1",
+  "archive_path": "SurveyMonkey_Fernando_January2021.zip",
+  "archive_sha256": "9bfbe01cef46d1f11d66b56d76a7a3706113544c697f848e41be4abcb3c26df6",
+  "study": "ismini",
+  "members": [
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/Demographic_Pre-questionnaire_1W_DE_design.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 164909,
+      "zip_crc32": "139d38f3",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_1W_DE/Demographic_Pre-questionnaire_1W_DE_design.pdf",
+      "sha256": "de80c363f042c79b00a2ec9be6af0b875ef920d4bdb04dbb82d2455db599dced"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/individual_responses/Demographic_Pre-questionnaire_1W_DE_individual-responses.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 281772,
+      "zip_crc32": "1cc7dd8a",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_1W_DE/individual_responses/Demographic_Pre-questionnaire_1W_DE_individual-responses.pdf",
+      "sha256": "ab94326f56f7633aa64925122372df7f19883fad6320acc0ccffc8b114709ae6"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/responses_data/Demographic_Pre-questionnaire_1W_DE_responses_condensed.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 18831,
+      "zip_crc32": "2a504164",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_1W_DE/responses_data/Demographic_Pre-questionnaire_1W_DE_responses_condensed.csv",
+      "sha256": "68f281d62213c20a98c84d625ba72a1144de9d9162285bd2d266083fa96e4b6d"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/responses_data/Demographic_Pre-questionnaire_1W_DE_responses_condensed.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 12251,
+      "zip_crc32": "946ace88",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/responses_data/Demographic_Pre-questionnaire_1W_DE_responses_expanded.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 20263,
+      "zip_crc32": "839af7db",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/responses_data/Demographic_Pre-questionnaire_1W_DE_responses_expanded.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 12770,
+      "zip_crc32": "14a38686",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/summary_data/Demographic_Pre-questionnaire_1W_DE_summary.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 4530,
+      "zip_crc32": "2f841791",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/summary_data/Demographic_Pre-questionnaire_1W_DE_summary.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 111381,
+      "zip_crc32": "2a1a65a5",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/summary_data/Demographic_Pre-questionnaire_1W_DE_summary.pptx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 456478,
+      "zip_crc32": "f2d20400",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_DE/summary_data/Demographic_Pre-questionnaire_1W_DE_summary_xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_DE",
+      "bytes": 46185,
+      "zip_crc32": "d2cc68e8",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/Demographic_Pre-questionnaire_1W_EN_design.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 162527,
+      "zip_crc32": "6351cc56",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_1W_EN/Demographic_Pre-questionnaire_1W_EN_design.pdf",
+      "sha256": "6fff1e72229999d362079c7f41a5bfcadcf18786307020672f9d5dfa4fcc5a36"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/individual_responses/Demographic_Pre-questionnaire_1W_EN_individual-responses.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 386202,
+      "zip_crc32": "ba0bcb0f",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_1W_EN/individual_responses/Demographic_Pre-questionnaire_1W_EN_individual-responses.pdf",
+      "sha256": "e9df7bc6df05b4d0dfe57403c3b09e0f7a4b68dbb089fcf5376f06af855a3eab"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/responses_data/Demographic_Pre-questionnaire_1W_EN_responses_condensed.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 23816,
+      "zip_crc32": "1e011001",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_1W_EN/responses_data/Demographic_Pre-questionnaire_1W_EN_responses_condensed.csv",
+      "sha256": "39f5d9bdcdd6a22a35331ae6f0f495dfd063e50d9dcbc3bbe056a18a1b26fd37"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/responses_data/Demographic_Pre-questionnaire_1W_EN_responses_condensed.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 14938,
+      "zip_crc32": "439cf847",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/responses_data/Demographic_Pre-questionnaire_1W_EN_responses_expanded.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 26672,
+      "zip_crc32": "da9a4ce1",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/responses_data/Demographic_Pre-questionnaire_1W_EN_responses_expanded.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 15405,
+      "zip_crc32": "5dbd6572",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/summary_data/Demographic_Pre-questionnaire_1W_EN_summary.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 4355,
+      "zip_crc32": "d7b7da7c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/summary_data/Demographic_Pre-questionnaire_1W_EN_summary.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 109836,
+      "zip_crc32": "fa3c0c85",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/summary_data/Demographic_Pre-questionnaire_1W_EN_summary.pptx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 452587,
+      "zip_crc32": "813d392d",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_1W_EN/summary_data/Demographic_Pre-questionnaire_1W_EN_summary.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 46126,
+      "zip_crc32": "500509dd",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/Demographic_Pre-questionnaire_DE_design.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 796273,
+      "zip_crc32": "c2c2ae2d",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_DE/Demographic_Pre-questionnaire_DE_design.pdf",
+      "sha256": "b04aed30d143a592d889d669839e76c726c28adb234b7fc3fb398876db1f0d23"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/individual_responses/Demographic_Pre-questionnaire_DE_individual-responses.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 116963,
+      "zip_crc32": "50a07380",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_DE/individual_responses/Demographic_Pre-questionnaire_DE_individual-responses.pdf",
+      "sha256": "84b32041cf6a199795e9e0c0e1bc811e84143bc36bf31c55ad8ed0f7b421a0aa"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/responses_data/Demographic_Pre-questionnaire_DE_responses_condensed.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 4227,
+      "zip_crc32": "01604e0e",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_DE/responses_data/Demographic_Pre-questionnaire_DE_responses_condensed.csv",
+      "sha256": "e27f3b0eb8e5fcb03073b90530162c4c067fcbcf62dd771ef2b8ccde1c3057ce"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/responses_data/Demographic_Pre-questionnaire_DE_responses_condensed.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 6299,
+      "zip_crc32": "c424216f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/responses_data/Demographic_Pre-questionnaire_DE_responses_expanded.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 4458,
+      "zip_crc32": "e42efad3",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/responses_data/Demographic_Pre-questionnaire_DE_responses_expanded.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 6367,
+      "zip_crc32": "47e94040",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/summary_data/Demographic_Pre-questionnaire_DE_summary.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 662,
+      "zip_crc32": "eb1f33b0",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/summary_data/Demographic_Pre-questionnaire_DE_summary.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 46435,
+      "zip_crc32": "6dc54963",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/summary_data/Demographic_Pre-questionnaire_DE_summary.pptx",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 128808,
+      "zip_crc32": "114bb54e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_DE/summary_data/Demographic_Pre-questionnaire_DE_summary.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_DE",
+      "bytes": 10063,
+      "zip_crc32": "84b12bbc",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/Demographic_Pre-questionnaire_EN_design.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 795654,
+      "zip_crc32": "ff06d6f8",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_EN/Demographic_Pre-questionnaire_EN_design.pdf",
+      "sha256": "7319bf8f8b824dcd7692f281257114b59f74a0aa56bb6c18de3f589392b54b5c"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/individual_responses/Demographic_Pre-questionnaire_EN_individual-responses.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 138756,
+      "zip_crc32": "2d3b71d0",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_EN/individual_responses/Demographic_Pre-questionnaire_EN_individual-responses.pdf",
+      "sha256": "da318b086a209c5249fc60c7bef26f92efea6db36babe7582826a4a30abd6a51"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/responses_data/Demographic_Pre-questionnaire_EN_responses_condensed.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 5212,
+      "zip_crc32": "944038e3",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Demographic_Pre-questionnaire_EN/responses_data/Demographic_Pre-questionnaire_EN_responses_condensed.csv",
+      "sha256": "b014cce679587c167093884400a475753163972ff7238973fb6495fdd016b591"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/responses_data/Demographic_Pre-questionnaire_EN_responses_condensed.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 6816,
+      "zip_crc32": "0923ebbf",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/responses_data/Demographic_Pre-questionnaire_EN_responses_expanded.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 5489,
+      "zip_crc32": "5e976f32",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/responses_data/Demographic_Pre-questionnaire_EN_responses_expanded.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 6885,
+      "zip_crc32": "c164e834",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/summary_data/Demographic_Pre-questionnaire_EN_summary.csv",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 583,
+      "zip_crc32": "9ecd0234",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/summary_data/Demographic_Pre-questionnaire_EN_summary.pdf",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 46490,
+      "zip_crc32": "774d47a0",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/summary_data/Demographic_Pre-questionnaire_EN_summary.pptx",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 125805,
+      "zip_crc32": "a24acd4c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Demographic_Pre-questionnaire_EN/summary_data/Demographic_Pre-questionnaire_EN_summary.xlsx",
+      "survey_folder": "Demographic_Pre-questionnaire_EN",
+      "bytes": 9995,
+      "zip_crc32": "829d33de",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/FRS-English_design.pdf",
+      "survey_folder": "FRS-English",
+      "bytes": 115271,
+      "zip_crc32": "dcee7cf5",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/FRS-English/FRS-English_design.pdf",
+      "sha256": "d84d5c4ff36733cf8ce114b24cef78c2d67095c72fb91c2b868380b8835e2364"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/individual_responses/FRS-English_individual-responses.pdf",
+      "survey_folder": "FRS-English",
+      "bytes": 274884,
+      "zip_crc32": "3f7342f6",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/FRS-English/individual_responses/FRS-English_individual-responses.pdf",
+      "sha256": "197da0c1e45cfc93324f5109f6d469eb1e50d3ab22d49d8439482c58931dcba1"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/responses_data/FRS-English_responses_condensed.csv",
+      "survey_folder": "FRS-English",
+      "bytes": 11842,
+      "zip_crc32": "be47ff5b",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/FRS-English/responses_data/FRS-English_responses_condensed.csv",
+      "sha256": "1a38b0edf634a6a6ffce020bf98cff9a83a3e7ac6599cf3b0d98ea43ddb751c8"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/responses_data/FRS-English_responses_condensed.xlsx",
+      "survey_folder": "FRS-English",
+      "bytes": 10827,
+      "zip_crc32": "5870e500",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/responses_data/FRS-English_responses_expanded.csv",
+      "survey_folder": "FRS-English",
+      "bytes": 28758,
+      "zip_crc32": "769c60a9",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/responses_data/FRS-English_responses_expanded.xlsx",
+      "survey_folder": "FRS-English",
+      "bytes": 12282,
+      "zip_crc32": "59696fa0",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/summary_data/FRS-English_summary.csv",
+      "survey_folder": "FRS-English",
+      "bytes": 2773,
+      "zip_crc32": "6f16494c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/summary_data/FRS-English_summary.pdf",
+      "survey_folder": "FRS-English",
+      "bytes": 73944,
+      "zip_crc32": "c1082c7f",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/summary_data/FRS-English_summary.pptx",
+      "survey_folder": "FRS-English",
+      "bytes": 333802,
+      "zip_crc32": "497cf92e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-English/summary_data/FRS-English_summary.xlsx",
+      "survey_folder": "FRS-English",
+      "bytes": 10326,
+      "zip_crc32": "167bcfc4",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/FRS-German_design.pdf",
+      "survey_folder": "FRS-German",
+      "bytes": 119705,
+      "zip_crc32": "d860429f",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/FRS-German/FRS-German_design.pdf",
+      "sha256": "5a82ea80ac68e08da56ef5691826df518d6e8dbb641aa5a5141e3a069fe7b058"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/individual_responses/FRS-German_individual-responses.pdf",
+      "survey_folder": "FRS-German",
+      "bytes": 243690,
+      "zip_crc32": "b002a30b",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/FRS-German/individual_responses/FRS-German_individual-responses.pdf",
+      "sha256": "ca0115b708edd18093eedd9b1cf562f6582b8182512342bd2e00651a7c09070f"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/responses_data/FRS-German_responses_condensed.csv",
+      "survey_folder": "FRS-German",
+      "bytes": 9313,
+      "zip_crc32": "245affa3",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/FRS-German/responses_data/FRS-German_responses_condensed.csv",
+      "sha256": "eac3ec950586ea50bc6ab778420a58cfa246e30b6a6a2f45c729983f71f080ce"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/responses_data/FRS-German_responses_condensed.xlsx",
+      "survey_folder": "FRS-German",
+      "bytes": 9143,
+      "zip_crc32": "57aa6109",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/responses_data/FRS-German_responses_expanded.csv",
+      "survey_folder": "FRS-German",
+      "bytes": 26365,
+      "zip_crc32": "9bc214b6",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/responses_data/FRS-German_responses_expanded.xlsx",
+      "survey_folder": "FRS-German",
+      "bytes": 10473,
+      "zip_crc32": "85b0cf7a",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/summary_data/FRS-German_summary.csv",
+      "survey_folder": "FRS-German",
+      "bytes": 3098,
+      "zip_crc32": "a1d7b5de",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/summary_data/FRS-German_summary.pdf",
+      "survey_folder": "FRS-German",
+      "bytes": 76398,
+      "zip_crc32": "c6d91542",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/summary_data/FRS-German_summary.pptx",
+      "survey_folder": "FRS-German",
+      "bytes": 331995,
+      "zip_crc32": "b7f291bf",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/FRS-German/summary_data/FRS-German_summary.xlsx",
+      "survey_folder": "FRS-German",
+      "bytes": 10472,
+      "zip_crc32": "caac5f88",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/IL_Mental-Rotation-Test_design.pdf",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 1199274,
+      "zip_crc32": "152b5aba",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/IL_Mental-Rotation-Test/IL_Mental-Rotation-Test_design.pdf",
+      "sha256": "6eb4291563b72e67826561835913c928d9366bf2041e4a501ff9d828cfdf0411"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/individual_responses/IL_Mental-Rotation-Test_individual-responses.pdf",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 374397,
+      "zip_crc32": "6fd5ed9e",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/IL_Mental-Rotation-Test/individual_responses/IL_Mental-Rotation-Test_individual-responses.pdf",
+      "sha256": "d84a05b83a6a917861fd63a2255520bf2797945de630d8b75b061f4126f817f1"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/responses_data/IL_Mental-Rotation-Test_responses_condensed.csv",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 12277,
+      "zip_crc32": "c6ed41de",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/IL_Mental-Rotation-Test/responses_data/IL_Mental-Rotation-Test_responses_condensed.csv",
+      "sha256": "2aeb8cf292c28737ca67171ddc4e9048aab6059803c12e990d6a866b01fe2670"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/responses_data/IL_Mental-Rotation-Test_responses_condensed.xlsx",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 12312,
+      "zip_crc32": "b07ce062",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/responses_data/IL_Mental-Rotation-Test_responses_expanded.csv",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 12277,
+      "zip_crc32": "c6ed41de",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/responses_data/IL_Mental-Rotation-Test_responses_expanded.xlsx",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 12312,
+      "zip_crc32": "9fd97d09",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/summary_data/IL_Mental-Rotation-Test_summary.csv",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 4002,
+      "zip_crc32": "0ffaf236",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/summary_data/IL_Mental-Rotation-Test_summary.pdf",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 88362,
+      "zip_crc32": "b16b495d",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/summary_data/IL_Mental-Rotation-Test_summary.pptx",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 397143,
+      "zip_crc32": "8ab55646",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test/summary_data/IL_Mental-Rotation-Test_summary.xlsx",
+      "survey_folder": "IL_Mental-Rotation-Test",
+      "bytes": 52480,
+      "zip_crc32": "0586a5bc",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/IL_Mental-Rotation-Test_DE_design.pdf",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 1198420,
+      "zip_crc32": "0d04b14c",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/IL_Mental-Rotation-Test_DE/IL_Mental-Rotation-Test_DE_design.pdf",
+      "sha256": "acf4ae30a3f88eb10b4fe49a5f98e4a4f9047043d2ab4ba854a1a1737eacbe9c"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/individual_responses/IL_Mental-Rotation-Test_DE_individual-responses.pdf",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 264821,
+      "zip_crc32": "5526b944",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/IL_Mental-Rotation-Test_DE/individual_responses/IL_Mental-Rotation-Test_DE_individual-responses.pdf",
+      "sha256": "8f027936b61a00636461efb8bf22ef9ebc79b772cbc4cd0de1e58dc65b3f8490"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/responses_data/IL_Mental-Rotation-Test_DE_responses_condensed.csv",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 8587,
+      "zip_crc32": "d03913c5",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/IL_Mental-Rotation-Test_DE/responses_data/IL_Mental-Rotation-Test_DE_responses_condensed.csv",
+      "sha256": "189598387d0279e93ab399a33345591fb2d3cc6c1e1a607964e0a896a91d5586"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/responses_data/IL_Mental-Rotation-Test_DE_responses_condensed.xlsx",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 9212,
+      "zip_crc32": "fc1ce807",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/responses_data/IL_Mental-Rotation-Test_DE_responses_expanded.csv",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 8587,
+      "zip_crc32": "d03913c5",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/responses_data/IL_Mental-Rotation-Test_DE_responses_expanded.xlsx",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 9212,
+      "zip_crc32": "1a57e4cb",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/summary_data/IL_Mental-Rotation-Test_DE_summary.csv",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 4044,
+      "zip_crc32": "c21f2bc9",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/summary_data/IL_Mental-Rotation-Test_DE_summary.pdf",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 89526,
+      "zip_crc32": "21e0f982",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/summary_data/IL_Mental-Rotation-Test_DE_summary.pptx",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 388199,
+      "zip_crc32": "ccbb2171",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/IL_Mental-Rotation-Test_DE/summary_data/IL_Mental-Rotation-Test_DE_summary.xlsx",
+      "survey_folder": "IL_Mental-Rotation-Test_DE",
+      "bytes": 52602,
+      "zip_crc32": "4b080b6f",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/Overall_Final-Questions_design.pdf",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 10539418,
+      "zip_crc32": "1bd67787",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Overall_Final-Questions/Overall_Final-Questions_design.pdf",
+      "sha256": "8aea82cb05c6de3857aac7f418b5224bdfb2f41f8d0f2dc875a5be75195c354c"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/individual_responses/Overall_Final-Questions_individual-responses.pdf",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 252125,
+      "zip_crc32": "f74c449d",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Overall_Final-Questions/individual_responses/Overall_Final-Questions_individual-responses.pdf",
+      "sha256": "56db5f99a6a5960fc9900a3fa5d9d52f8b78b891ad3d8b2a7cf364bd98422a0c"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/responses_data/Overall_Final-Questions_responses_condensed.csv",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 13351,
+      "zip_crc32": "dbf4c7ac",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Overall_Final-Questions/responses_data/Overall_Final-Questions_responses_condensed.csv",
+      "sha256": "0e70da154e1a0caffc5729ac1e311f6bd39b524cdbf711bcae055bf1c2b6b3b0"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/responses_data/Overall_Final-Questions_responses_condensed.xlsx",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 9483,
+      "zip_crc32": "86f68ac3",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/responses_data/Overall_Final-Questions_responses_expanded.csv",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 17395,
+      "zip_crc32": "32f5d450",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/responses_data/Overall_Final-Questions_responses_expanded.xlsx",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 10122,
+      "zip_crc32": "dda8bea1",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/summary_data/Overall Final-Questions.xlsx",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 5238,
+      "zip_crc32": "86ff3957",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/summary_data/Overall_Final-Questions_summary.csv",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 3101,
+      "zip_crc32": "6b3d5d12",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/summary_data/Overall_Final-Questions_summary.pdf",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 91371,
+      "zip_crc32": "a1153abc",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/summary_data/Overall_Final-Questions_summary.pptx",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 363597,
+      "zip_crc32": "9a0039eb",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions/summary_data/Overall_Final-Questions_summary.xlsx",
+      "survey_folder": "Overall_Final-Questions",
+      "bytes": 37416,
+      "zip_crc32": "38894afe",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/Overall_Final-Questions-1W_design.pdf",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 49895709,
+      "zip_crc32": "3b9269e0",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Overall_Final-Questions-1W/Overall_Final-Questions-1W_design.pdf",
+      "sha256": "5fea7f6b560571f3f2f1ab566334a2f643684c35bca99eca2c6724915f169dd0"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/responses_data/Overall_Final-Questions-1W_responses_condensed.csv",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 57275,
+      "zip_crc32": "4eb3b4cb",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Overall_Final-Questions-1W/responses_data/Overall_Final-Questions-1W_responses_condensed.csv",
+      "sha256": "41fed95177426376edf13c61d40c88b269b0bc98b1e7621c1b9882c64f797720"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/responses_data/Overall_Final-Questions-1W_responses_condensed.xlsx",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 26113,
+      "zip_crc32": "b4dd8dbc",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/responses_data/Overall_Final-Questions-1W_responses_expanded.csv",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 79079,
+      "zip_crc32": "b5aa82a0",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/responses_data/Overall_Final-Questions-1W_responses_expanded.xlsx",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 30252,
+      "zip_crc32": "186cc486",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/summary_data/Overall_Final-Questions-1W_summary.csv",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 18034,
+      "zip_crc32": "898f66e1",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/summary_data/Overall_Final-Questions-1W_summary.pdf",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 299950,
+      "zip_crc32": "872435b8",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/summary_data/Overall_Final-Questions-1W_summary.pptx",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 1606446,
+      "zip_crc32": "4481cc87",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W/summary_data/Overall_Final-Questions-1W_summary.xlsx",
+      "survey_folder": "Overall_Final-Questions-1W",
+      "bytes": 211028,
+      "zip_crc32": "ea979cf7",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/Overall_Final-Questions-1W_DE_design.pdf",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 49899142,
+      "zip_crc32": "914abdb7",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Overall_Final-Questions-1W_DE/Overall_Final-Questions-1W_DE_design.pdf",
+      "sha256": "b7fdb386f9f9216fadfeac1bbc8b1660f68352aa53db8014808ab80053cbd29a"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/responses_data/Overall_Final-Questions-1W_DE_responses_condensed.csv",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 43164,
+      "zip_crc32": "357d6e5f",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Overall_Final-Questions-1W_DE/responses_data/Overall_Final-Questions-1W_DE_responses_condensed.csv",
+      "sha256": "81ef177114d13d7f2ea7b2e4280bd0473d943910fa793b1453c13488b9f287fa"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/responses_data/Overall_Final-Questions-1W_DE_responses_condensed.xlsx",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 19429,
+      "zip_crc32": "418da604",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/responses_data/Overall_Final-Questions-1W_DE_responses_expanded.csv",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 59727,
+      "zip_crc32": "fe1185c4",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/responses_data/Overall_Final-Questions-1W_DE_responses_expanded.xlsx",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 22794,
+      "zip_crc32": "8b07866d",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/summary_data/Overall_Final-Questions-1W_DE_summary.csv",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 18931,
+      "zip_crc32": "3b9e2eab",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/summary_data/Overall_Final-Questions-1W_DE_summary.pdf",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 305266,
+      "zip_crc32": "66ac21bc",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/summary_data/Overall_Final-Questions-1W_DE_summary.pptx",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 1594931,
+      "zip_crc32": "6ad54bc2",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Overall_Final-Questions-1W_DE/summary_data/Overall_Final-Questions-1W_DE_summary.xlsx",
+      "survey_folder": "Overall_Final-Questions-1W_DE",
+      "bytes": 210658,
+      "zip_crc32": "d6075705",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/P1A_design.pdf",
+      "survey_folder": "P1A",
+      "bytes": 1819919,
+      "zip_crc32": "d723cb58",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1A/P1A_design.pdf",
+      "sha256": "50b6b5334f227eb3d7cd03b0baa3df748da41458f352d11554e00023d6801d7b"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/individual_responses/P1A_individual-responses.pdf",
+      "survey_folder": "P1A",
+      "bytes": 384068,
+      "zip_crc32": "a3b94df5",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1A/individual_responses/P1A_individual-responses.pdf",
+      "sha256": "e39511bed089f383b6e2afa68c98c4dbc0e52cf7bd04b19855d7686847e46031"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/responses_data/P1A_responses_condensed.csv",
+      "survey_folder": "P1A",
+      "bytes": 23578,
+      "zip_crc32": "678681e3",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1A/responses_data/P1A_responses_condensed.csv",
+      "sha256": "7f8590f4fe0bcd6012fee639048d9a0aaf4b7d22583da28b4db840a5774ef90d"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/responses_data/P1A_responses_condensed.xlsx",
+      "survey_folder": "P1A",
+      "bytes": 14256,
+      "zip_crc32": "e8bc8f88",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/responses_data/P1A_responses_expanded.csv",
+      "survey_folder": "P1A",
+      "bytes": 31564,
+      "zip_crc32": "91be4776",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/responses_data/P1A_responses_expanded.xlsx",
+      "survey_folder": "P1A",
+      "bytes": 15563,
+      "zip_crc32": "b31870c3",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/summary_data/P1A_summary.csv",
+      "survey_folder": "P1A",
+      "bytes": 6849,
+      "zip_crc32": "f8e1022e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/summary_data/P1A_summary.pdf",
+      "survey_folder": "P1A",
+      "bytes": 143181,
+      "zip_crc32": "a00f652c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/summary_data/P1A_summary.pptx",
+      "survey_folder": "P1A",
+      "bytes": 724368,
+      "zip_crc32": "55f2e9fe",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A/summary_data/P1A_summary.xlsx",
+      "survey_folder": "P1A",
+      "bytes": 81203,
+      "zip_crc32": "91e6b409",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/P1A_DE_design.pdf",
+      "survey_folder": "P1A_DE",
+      "bytes": 1821488,
+      "zip_crc32": "8fbe4150",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1A_DE/P1A_DE_design.pdf",
+      "sha256": "e2f201a19486f1c614b4ca33a628f9aa15fbc27a08bb37c32a97a64012e4455a"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/individual_responses/P1A_DE_individual-responses.pdf",
+      "survey_folder": "P1A_DE",
+      "bytes": 289115,
+      "zip_crc32": "d6730f28",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1A_DE/individual_responses/P1A_DE_individual-responses.pdf",
+      "sha256": "bf9e618a2df58db8ba1fdbd18ba9fac54225db10f75a1b45bb773a0e26d6eeb0"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/responses_data/P1A_DE_responses_condensed.csv",
+      "survey_folder": "P1A_DE",
+      "bytes": 17683,
+      "zip_crc32": "e9e962c2",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1A_DE/responses_data/P1A_DE_responses_condensed.csv",
+      "sha256": "1906bed24d3b67d2d5206071dd34450a089194bed5c8948cfd66b3ab09d0c57e"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/responses_data/P1A_DE_responses_condensed.xlsx",
+      "survey_folder": "P1A_DE",
+      "bytes": 11528,
+      "zip_crc32": "44b5c726",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/responses_data/P1A_DE_responses_expanded.csv",
+      "survey_folder": "P1A_DE",
+      "bytes": 24035,
+      "zip_crc32": "29b59d5b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/responses_data/P1A_DE_responses_expanded.xlsx",
+      "survey_folder": "P1A_DE",
+      "bytes": 12657,
+      "zip_crc32": "2f5c1aea",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/summary_data/P1A_DE_summary.csv",
+      "survey_folder": "P1A_DE",
+      "bytes": 7245,
+      "zip_crc32": "9c764659",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/summary_data/P1A_DE_summary.pdf",
+      "survey_folder": "P1A_DE",
+      "bytes": 143965,
+      "zip_crc32": "b77807a4",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/summary_data/P1A_DE_summary.pptx",
+      "survey_folder": "P1A_DE",
+      "bytes": 733969,
+      "zip_crc32": "a08d9fcc",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1A_DE/summary_data/P1A_DE_summary.xlsx",
+      "survey_folder": "P1A_DE",
+      "bytes": 81452,
+      "zip_crc32": "c332dd59",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/P1M_design.pdf",
+      "survey_folder": "P1M",
+      "bytes": 11542071,
+      "zip_crc32": "0a084898",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1M/P1M_design.pdf",
+      "sha256": "acae59650d829963ee446afa393d3cce467624647fed3a3ca1a1d24e40a17dbc"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/individual_responses/P1M_individual-respondes.pdf",
+      "survey_folder": "P1M",
+      "bytes": 382587,
+      "zip_crc32": "1a9edd00",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1M/individual_responses/P1M_individual-respondes.pdf",
+      "sha256": "90dc15ac0670e0f8049359e7774800fc2594abca0b07ab4dad6bb294dc53ebb5"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/responses_data/P1M_responses_condensed.csv",
+      "survey_folder": "P1M",
+      "bytes": 23433,
+      "zip_crc32": "65656062",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1M/responses_data/P1M_responses_condensed.csv",
+      "sha256": "eb7463c39bd5ed7909e1e1a57d4615571e3093da284b0192b16f89f7337dfc7e"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/responses_data/P1M_responses_condensed.xlsx",
+      "survey_folder": "P1M",
+      "bytes": 14113,
+      "zip_crc32": "5a2cab6f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/responses_data/P1M_responses_expanded.csv",
+      "survey_folder": "P1M",
+      "bytes": 31441,
+      "zip_crc32": "c4021cea",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/responses_data/P1M_responses_expanded.xlsx",
+      "survey_folder": "P1M",
+      "bytes": 15433,
+      "zip_crc32": "a57a6379",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/summary_data/P1M_summary.csv",
+      "survey_folder": "P1M",
+      "bytes": 6865,
+      "zip_crc32": "ae420847",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/summary_data/P1M_summary.pdf",
+      "survey_folder": "P1M",
+      "bytes": 142127,
+      "zip_crc32": "fb74bc19",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/summary_data/P1M_summary.pptx",
+      "survey_folder": "P1M",
+      "bytes": 716107,
+      "zip_crc32": "7f6b2da1",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M/summary_data/P1M_summary.xlsx",
+      "survey_folder": "P1M",
+      "bytes": 81203,
+      "zip_crc32": "56bc801b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/P1M_DE_design.pdf",
+      "survey_folder": "P1M_DE",
+      "bytes": 11543531,
+      "zip_crc32": "1d1e414d",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1M_DE/P1M_DE_design.pdf",
+      "sha256": "a5a177acef17888a93605fef8208d516fdb6d2aa178cecb100661861e4d35871"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/individual_responses/P1M_DE_individual-responses.pdf",
+      "survey_folder": "P1M_DE",
+      "bytes": 288180,
+      "zip_crc32": "901558ff",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1M_DE/individual_responses/P1M_DE_individual-responses.pdf",
+      "sha256": "68cf7762a3fd68616363845337d54ab3220bd9b3043fc81cea4b15df6acdad2d"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/responses_data/P1M_DE_responses_condensed.csv",
+      "survey_folder": "P1M_DE",
+      "bytes": 17930,
+      "zip_crc32": "99637ed8",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1M_DE/responses_data/P1M_DE_responses_condensed.csv",
+      "sha256": "143093c4ecd4e9f80956dd94e19a26cac1cc44343c2135bf1347b23584d43dd3"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/responses_data/P1M_DE_responses_condensed.xlsx",
+      "survey_folder": "P1M_DE",
+      "bytes": 11491,
+      "zip_crc32": "97cb3fae",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/responses_data/P1M_DE_responses_expanded.csv",
+      "survey_folder": "P1M_DE",
+      "bytes": 24282,
+      "zip_crc32": "1b4f950a",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/responses_data/P1M_DE_responses_expanded.xlsx",
+      "survey_folder": "P1M_DE",
+      "bytes": 12599,
+      "zip_crc32": "d3a01a36",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/summary_data/P1M_DE_summary.csv",
+      "survey_folder": "P1M_DE",
+      "bytes": 7247,
+      "zip_crc32": "cc489dfe",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/summary_data/P1M_DE_summary.pdf",
+      "survey_folder": "P1M_DE",
+      "bytes": 143462,
+      "zip_crc32": "7f323579",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/summary_data/P1M_DE_summary.pptx",
+      "survey_folder": "P1M_DE",
+      "bytes": 731153,
+      "zip_crc32": "1209d0da",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1M_DE/summary_data/P1M_DE_summary.xlsx",
+      "survey_folder": "P1M_DE",
+      "bytes": 81464,
+      "zip_crc32": "3beb706b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/P1R_design.pdf",
+      "survey_folder": "P1R",
+      "bytes": 43601673,
+      "zip_crc32": "d03452ee",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1R/P1R_design.pdf",
+      "sha256": "7131bc4d94b7754f3c7e128133b227baad3f9f641aabc4eeaae2ae412d958462"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/individual_responses/P1R_individual-responses.pdf",
+      "survey_folder": "P1R",
+      "bytes": 384097,
+      "zip_crc32": "09225ce4",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1R/individual_responses/P1R_individual-responses.pdf",
+      "sha256": "589aab4210e76f74178fc83334864f44da9df0a5f01306c3029e9f6a45894cc5"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/responses_data/P1R_respondes_condensed.csv",
+      "survey_folder": "P1R",
+      "bytes": 23472,
+      "zip_crc32": "382feba1",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1R/responses_data/P1R_respondes_condensed.csv",
+      "sha256": "bd9cdb08372815410e63b90f4204f1625c5bf784ae673c43480734ffa844ff92"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/responses_data/P1R_respondes_expanded.csv",
+      "survey_folder": "P1R",
+      "bytes": 31480,
+      "zip_crc32": "ea9ed467",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/responses_data/P1R_respondes_expanded.xlsx",
+      "survey_folder": "P1R",
+      "bytes": 15535,
+      "zip_crc32": "9ca08556",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/responses_data/P1R_responses_condensed.xlsx",
+      "survey_folder": "P1R",
+      "bytes": 14219,
+      "zip_crc32": "9d072fd2",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/summary_data/P1R_summary.csv",
+      "survey_folder": "P1R",
+      "bytes": 6877,
+      "zip_crc32": "29518fe5",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/summary_data/P1R_summary.pdf",
+      "survey_folder": "P1R",
+      "bytes": 143185,
+      "zip_crc32": "49b1884c",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/summary_data/P1R_summary.pptx",
+      "survey_folder": "P1R",
+      "bytes": 719945,
+      "zip_crc32": "a6d282bb",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R/summary_data/P1R_summary.xlsx",
+      "survey_folder": "P1R",
+      "bytes": 81161,
+      "zip_crc32": "aebe828d",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/P1R_DE_design.pdf",
+      "survey_folder": "P1R_DE",
+      "bytes": 43603053,
+      "zip_crc32": "e5d93e65",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1R_DE/P1R_DE_design.pdf",
+      "sha256": "8d2e5ac9a756bd3cb2b8ad91c99cd9506481286860171b0d2c2f5adef34f36d4"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/individual_responses/P1R_DE_individual-responses.pdf",
+      "survey_folder": "P1R_DE",
+      "bytes": 289072,
+      "zip_crc32": "68b82c36",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1R_DE/individual_responses/P1R_DE_individual-responses.pdf",
+      "sha256": "58776c7758da32b01edab31c04d918ed2e09490b9909c63d4841d3e4281f6027"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/responses_data/P1R_DE_responses_condensed.csv",
+      "survey_folder": "P1R_DE",
+      "bytes": 17929,
+      "zip_crc32": "912399da",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P1R_DE/responses_data/P1R_DE_responses_condensed.csv",
+      "sha256": "bbcebb07fe479155c5881201fc4048230fa181b4d2070d182afdae5cb95e6a99"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/responses_data/P1R_DE_responses_condensed.xlsx",
+      "survey_folder": "P1R_DE",
+      "bytes": 11528,
+      "zip_crc32": "b76675d7",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/responses_data/P1R_DE_responses_expanded.csv",
+      "survey_folder": "P1R_DE",
+      "bytes": 24281,
+      "zip_crc32": "e53a6508",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/responses_data/P1R_DE_responses_expanded.xlsx",
+      "survey_folder": "P1R_DE",
+      "bytes": 12650,
+      "zip_crc32": "2b014e84",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/summary_data/P1R_DE_summary.csv",
+      "survey_folder": "P1R_DE",
+      "bytes": 7251,
+      "zip_crc32": "4148ec5f",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/summary_data/P1R_DE_summary.pdf",
+      "survey_folder": "P1R_DE",
+      "bytes": 144036,
+      "zip_crc32": "84054fcb",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/summary_data/P1R_DE_summary.pptx",
+      "survey_folder": "P1R_DE",
+      "bytes": 732773,
+      "zip_crc32": "9dc7dc1f",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P1R_DE/summary_data/P1R_DE_summary.xlsx",
+      "survey_folder": "P1R_DE",
+      "bytes": 81446,
+      "zip_crc32": "eda37fa3",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/P2A_design.pdf",
+      "survey_folder": "P2A",
+      "bytes": 1739649,
+      "zip_crc32": "e8c803ef",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2A/P2A_design.pdf",
+      "sha256": "355120fb66da7aa5041166c1725377cb45a0bbd1ec35a641ca83725e407a382b"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/individual_responses/P2A_individual-responses.pdf",
+      "survey_folder": "P2A",
+      "bytes": 382362,
+      "zip_crc32": "ad94e5bb",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2A/individual_responses/P2A_individual-responses.pdf",
+      "sha256": "81f6e420820375524c332fba7d57516bd82dcbac49ea6138254e5c58790e1fc0"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/responses_data/P2A_responses_condensed.csv",
+      "survey_folder": "P2A",
+      "bytes": 23597,
+      "zip_crc32": "16a727b1",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2A/responses_data/P2A_responses_condensed.csv",
+      "sha256": "91db963b2776ef17d9f35c19a46a00608dac2e70deef9860f489a65a7e26a9a9"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/responses_data/P2A_responses_condensed.xlsx",
+      "survey_folder": "P2A",
+      "bytes": 14261,
+      "zip_crc32": "ddbdccbf",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/responses_data/P2A_responses_expanded.csv",
+      "survey_folder": "P2A",
+      "bytes": 31520,
+      "zip_crc32": "5fc3c327",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/responses_data/P2A_responses_expanded.xlsx",
+      "survey_folder": "P2A",
+      "bytes": 15507,
+      "zip_crc32": "d12bea53",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/summary_data/P2A_summary.csv",
+      "survey_folder": "P2A",
+      "bytes": 6865,
+      "zip_crc32": "e5a74088",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/summary_data/P2A_summary.pdf",
+      "survey_folder": "P2A",
+      "bytes": 143065,
+      "zip_crc32": "6750ccdc",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/summary_data/P2A_summary.pptx",
+      "survey_folder": "P2A",
+      "bytes": 722484,
+      "zip_crc32": "cdaa6e6b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A/summary_data/P2A_summary.xlsx",
+      "survey_folder": "P2A",
+      "bytes": 81137,
+      "zip_crc32": "dd1482cb",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/P2A_DE_design.pdf",
+      "survey_folder": "P2A_DE",
+      "bytes": 1741441,
+      "zip_crc32": "95e573de",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2A_DE/P2A_DE_design.pdf",
+      "sha256": "aed8b81a90ca046c67b179916e94ed36151662a04f430eaf753646d418988ec0"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/individual_responses/P2A_DE_individual-responses.pdf",
+      "survey_folder": "P2A_DE",
+      "bytes": 289990,
+      "zip_crc32": "a646cee2",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2A_DE/individual_responses/P2A_DE_individual-responses.pdf",
+      "sha256": "761b89fb3739d6534256a37fe2ac03eaafdfecf53824ac943289a0b909acb939"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/responses_data/P2A_DE_responses_condensed.csv",
+      "survey_folder": "P2A_DE",
+      "bytes": 18721,
+      "zip_crc32": "76130edc",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2A_DE/responses_data/P2A_DE_responses_condensed.csv",
+      "sha256": "30d078ed1078de62cb047f3245756ae63b0a2eff6468a728f9a906c9a8313bba"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/responses_data/P2A_DE_responses_condensed.xlsx",
+      "survey_folder": "P2A_DE",
+      "bytes": 11553,
+      "zip_crc32": "39866345",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/responses_data/P2A_DE_responses_expanded.csv",
+      "survey_folder": "P2A_DE",
+      "bytes": 25024,
+      "zip_crc32": "cca07d66",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/responses_data/P2A_DE_responses_expanded.xlsx",
+      "survey_folder": "P2A_DE",
+      "bytes": 12677,
+      "zip_crc32": "a1b0a893",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/summary_data/P2A_DE_summary.csv",
+      "survey_folder": "P2A_DE",
+      "bytes": 7247,
+      "zip_crc32": "71fd5fbf",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/summary_data/P2A_DE_summary.pdf",
+      "survey_folder": "P2A_DE",
+      "bytes": 143965,
+      "zip_crc32": "44f7bae6",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/summary_data/P2A_DE_summary.pptx",
+      "survey_folder": "P2A_DE",
+      "bytes": 734475,
+      "zip_crc32": "564af38f",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2A_DE/summary_data/P2A_DE_summary.xlsx",
+      "survey_folder": "P2A_DE",
+      "bytes": 81470,
+      "zip_crc32": "bdaf386b",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/P2M_design.pdf",
+      "survey_folder": "P2M",
+      "bytes": 11104043,
+      "zip_crc32": "247558b6",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2M/P2M_design.pdf",
+      "sha256": "f9fcbd7082ceae2e6516637fecadc68a69e0175a72f4baf8b2e5b4bd74b14211"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/individual_responses/P2M_individual-responses.pdf",
+      "survey_folder": "P2M",
+      "bytes": 381191,
+      "zip_crc32": "be8618be",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2M/individual_responses/P2M_individual-responses.pdf",
+      "sha256": "75f7042dcdeaff3585f51ee7b24a65c8b4c37b0ff47078ece3ca4e284a8a1eaf"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/responses_data/P2M_responses_condensed.csv",
+      "survey_folder": "P2M",
+      "bytes": 23257,
+      "zip_crc32": "3289cad8",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2M/responses_data/P2M_responses_condensed.csv",
+      "sha256": "f515fa9c2b2a646a8109270d567c62ddcd2e3c9706ae912fb40be60b56a807db"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/responses_data/P2M_responses_condensed.xlsx",
+      "survey_folder": "P2M",
+      "bytes": 14174,
+      "zip_crc32": "cb06d9fb",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/responses_data/P2M_responses_expanded.csv",
+      "survey_folder": "P2M",
+      "bytes": 31202,
+      "zip_crc32": "171f0a7e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/responses_data/P2M_responses_expanded.xlsx",
+      "survey_folder": "P2M",
+      "bytes": 15393,
+      "zip_crc32": "05913b49",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/summary_data/P2M_summary.csv",
+      "survey_folder": "P2M",
+      "bytes": 6854,
+      "zip_crc32": "4bfe6558",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/summary_data/P2M_summary.pdf",
+      "survey_folder": "P2M",
+      "bytes": 142662,
+      "zip_crc32": "2c477b78",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/summary_data/P2M_summary.pptx",
+      "survey_folder": "P2M",
+      "bytes": 720223,
+      "zip_crc32": "e52c4939",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M/summary_data/P2M_summary.xlsx",
+      "survey_folder": "P2M",
+      "bytes": 81130,
+      "zip_crc32": "5ba536f6",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/P2M_DE_design.pdf",
+      "survey_folder": "P2M_DE",
+      "bytes": 11106266,
+      "zip_crc32": "c16d6c81",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2M_DE/P2M_DE_design.pdf",
+      "sha256": "4d0d4aaf2a15ddfc3a35889e0791b87dd32dcd36986556a0623be90ddc5d7140"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/individual_responses/P2M_DE_individual-responses.pdf",
+      "survey_folder": "P2M_DE",
+      "bytes": 288695,
+      "zip_crc32": "6e843856",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2M_DE/individual_responses/P2M_DE_individual-responses.pdf",
+      "sha256": "b36af8b5a93c5f104404dba3d0ebf0e408089767c2b18cc62d532b99bcee5bfb"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/responses_data/P2M_DE_responses_condensed.csv",
+      "survey_folder": "P2M_DE",
+      "bytes": 17786,
+      "zip_crc32": "87249cac",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2M_DE/responses_data/P2M_DE_responses_condensed.csv",
+      "sha256": "ed0852222202498847925d1f25c3f15e8750a47d04594ecff52fb2aca82ea571"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/responses_data/P2M_DE_responses_condensed.xlsx",
+      "survey_folder": "P2M_DE",
+      "bytes": 11506,
+      "zip_crc32": "5d63c81e",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/responses_data/P2M_DE_responses_expanded.csv",
+      "survey_folder": "P2M_DE",
+      "bytes": 24138,
+      "zip_crc32": "60d687a3",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/responses_data/P2M_DE_responses_expanded.xlsx",
+      "survey_folder": "P2M_DE",
+      "bytes": 12619,
+      "zip_crc32": "4fb677cb",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/summary_data/P2M_DE_summary.csv",
+      "survey_folder": "P2M_DE",
+      "bytes": 7248,
+      "zip_crc32": "e621e14f",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/summary_data/P2M_DE_summary.pdf",
+      "survey_folder": "P2M_DE",
+      "bytes": 143792,
+      "zip_crc32": "329b3b40",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/summary_data/P2M_DE_summary.pptx",
+      "survey_folder": "P2M_DE",
+      "bytes": 732933,
+      "zip_crc32": "45153938",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2M_DE/summary_data/P2M_DE_summary.xlsx",
+      "survey_folder": "P2M_DE",
+      "bytes": 81481,
+      "zip_crc32": "49e50511",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/P2R_design.pdf",
+      "survey_folder": "P2R",
+      "bytes": 36862423,
+      "zip_crc32": "b4e26641",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2R/P2R_design.pdf",
+      "sha256": "9bb9fba22179c06d1e1e2ca7881bee78ca4fe4045d10d3e326a7236e0d2f3827"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/individual_responses/P2R_individual-responses.pdf",
+      "survey_folder": "P2R",
+      "bytes": 381831,
+      "zip_crc32": "467da208",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2R/individual_responses/P2R_individual-responses.pdf",
+      "sha256": "908765dff518bedb67c3843621bc35dabe3a60fa1b1f8f9920c9966c05430176"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/responses_data/P2R_responses_condensed.csv",
+      "survey_folder": "P2R",
+      "bytes": 23808,
+      "zip_crc32": "b94f8c4d",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2R/responses_data/P2R_responses_condensed.csv",
+      "sha256": "1187ef601ce1e73560935414cb6c22547f14c0cd4185f6cdaffb03e8f69b3d51"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/responses_data/P2R_responses_condensed.xlsx",
+      "survey_folder": "P2R",
+      "bytes": 14204,
+      "zip_crc32": "09cc96a0",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/responses_data/P2R_responses_expanded.csv",
+      "survey_folder": "P2R",
+      "bytes": 31754,
+      "zip_crc32": "2176615b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/responses_data/P2R_responses_expanded.xlsx",
+      "survey_folder": "P2R",
+      "bytes": 15467,
+      "zip_crc32": "5de9f15a",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/summary_data/P2R_summary.csv",
+      "survey_folder": "P2R",
+      "bytes": 6865,
+      "zip_crc32": "4d0db795",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/summary_data/P2R_summary.pdf",
+      "survey_folder": "P2R",
+      "bytes": 143027,
+      "zip_crc32": "4fdb99ce",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/summary_data/P2R_summary.pptx",
+      "survey_folder": "P2R",
+      "bytes": 719792,
+      "zip_crc32": "73a74fda",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R/summary_data/P2R_summary.xlsx",
+      "survey_folder": "P2R",
+      "bytes": 81188,
+      "zip_crc32": "bf0be0e3",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/P2R_DE_design.pdf",
+      "survey_folder": "P2R_DE",
+      "bytes": 36864782,
+      "zip_crc32": "63a3a65f",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2R_DE/P2R_DE_design.pdf",
+      "sha256": "22f9706ea3050b1bb9b8b512045cbbf0ffff50667f8a2ade618371eff64bee9c"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/individual_responses/P2R_DE_individual-responses.pdf",
+      "survey_folder": "P2R_DE",
+      "bytes": 289549,
+      "zip_crc32": "cee9f4c0",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2R_DE/individual_responses/P2R_DE_individual-responses.pdf",
+      "sha256": "8bb40369808f9368a2517185a85d16b8180d2f00fe540181bc2f244f7dbcd67d"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/responses_data/P2R_DE_responses_condensed.csv",
+      "survey_folder": "P2R_DE",
+      "bytes": 18527,
+      "zip_crc32": "0b51f890",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/P2R_DE/responses_data/P2R_DE_responses_condensed.csv",
+      "sha256": "e7f4f243c3b9779f1e19e69ea0eb285f52a64427f40cff0b21dc0e3ce80f57d5"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/responses_data/P2R_DE_responses_condensed.xlsx",
+      "survey_folder": "P2R_DE",
+      "bytes": 11523,
+      "zip_crc32": "2c1a7ad9",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/responses_data/P2R_DE_responses_expanded.csv",
+      "survey_folder": "P2R_DE",
+      "bytes": 24879,
+      "zip_crc32": "15600ecd",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/responses_data/P2R_DE_responses_expanded.xlsx",
+      "survey_folder": "P2R_DE",
+      "bytes": 12668,
+      "zip_crc32": "c25490b6",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/summary_data/P2R_DE_summary.csv",
+      "survey_folder": "P2R_DE",
+      "bytes": 7250,
+      "zip_crc32": "bb596d50",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/summary_data/P2R_DE_summary.pdf",
+      "survey_folder": "P2R_DE",
+      "bytes": 144204,
+      "zip_crc32": "c21ffcfb",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/summary_data/P2R_DE_summary.pptx",
+      "survey_folder": "P2R_DE",
+      "bytes": 735743,
+      "zip_crc32": "cc8e3630",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/P2R_DE/summary_data/P2R_DE_summary.xlsx",
+      "survey_folder": "P2R_DE",
+      "bytes": 81484,
+      "zip_crc32": "f58e4da8",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/Preference_post-questionnaire_design.pdf",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 1475056,
+      "zip_crc32": "d33c027b",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Preference_post-questionnaire/Preference_post-questionnaire_design.pdf",
+      "sha256": "1905162f7003e746b5c54422ac58078351bda1d710094fe287a746cc6e4b6fc0"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/individual_responses/Preference_post-questionnaire_individual-responses.pdf",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 426925,
+      "zip_crc32": "996db2ea",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Preference_post-questionnaire/individual_responses/Preference_post-questionnaire_individual-responses.pdf",
+      "sha256": "37c0ab97194849d9fbbb723ebc9814cacdaa71d15c878300bdd4527522c8d84f"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/responses_data/Preference_post-questionnaire_responses_condensed.csv",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 22062,
+      "zip_crc32": "7897639c",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Preference_post-questionnaire/responses_data/Preference_post-questionnaire_responses_condensed.csv",
+      "sha256": "1c5e3004f41de12c2a1c36352c53d69b42d1de16820455a2c63f0ee4565967f7"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/responses_data/Preference_post-questionnaire_responses_condensed.xlsx",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 14072,
+      "zip_crc32": "67a52a64",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/responses_data/Preference_post-questionnaire_responses_expanded.csv",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 26157,
+      "zip_crc32": "155ae50d",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/responses_data/Preference_post-questionnaire_responses_expanded.xlsx",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 14659,
+      "zip_crc32": "b7ef678b",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/summary_data/Preference_post-questionnaire_summary.csv",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 2958,
+      "zip_crc32": "db20560e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/summary_data/Preference_post-questionnaire_summary.pdf",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 67501,
+      "zip_crc32": "5b114814",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/summary_data/Preference_post-questionnaire_summary.pptx",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 288513,
+      "zip_crc32": "98aa2c01",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire/summary_data/Preference_post-questionnaire_summary.xlsx",
+      "survey_folder": "Preference_post-questionnaire",
+      "bytes": 27237,
+      "zip_crc32": "01f1d57a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/Preference_post-questionnaire_DE_design.pdf",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 1477858,
+      "zip_crc32": "c30cb11b",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Preference_post-questionnaire_DE/Preference_post-questionnaire_DE_design.pdf",
+      "sha256": "e58565763128dc4e3723bd314a7f4b8e03d9545498be28eddacbbe2f1ae737fc"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/individual_responses/Preference_post-questionnaire_DE_individual-responses.pdf",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 311925,
+      "zip_crc32": "beed4ef0",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Preference_post-questionnaire_DE/individual_responses/Preference_post-questionnaire_DE_individual-responses.pdf",
+      "sha256": "4e21a33b146a7b053e4b8fe6a0fdefcc400ee13cf2a1e4d4123f7dac080a8417"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/responses_data/Preference_post-questionnaire_DE_responses_condensed.csv",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 14830,
+      "zip_crc32": "2b1b2a60",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Preference_post-questionnaire_DE/responses_data/Preference_post-questionnaire_DE_responses_condensed.csv",
+      "sha256": "6e77345aedda8381b7ee7d8b78f83fbb43bb7ad1e7df858a62ac41c60bbbc387"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/responses_data/Preference_post-questionnaire_DE_responses_condensed.xlsx",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 10335,
+      "zip_crc32": "50e6685d",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/responses_data/Preference_post-questionnaire_DE_responses_expanded.csv",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 17794,
+      "zip_crc32": "21ef8e12",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/responses_data/Preference_post-questionnaire_DE_responses_expanded.xlsx",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 10781,
+      "zip_crc32": "0738d92c",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/summary_data/Preference_post-questionnaire_DE_summary.csv",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 3247,
+      "zip_crc32": "e2a41f72",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/summary_data/Preference_post-questionnaire_DE_summary.pdf",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 69474,
+      "zip_crc32": "e83b7c98",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/summary_data/Preference_post-questionnaire_DE_summary.pptx",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 289397,
+      "zip_crc32": "4021c0f8",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Preference_post-questionnaire_DE/summary_data/Preference_post-questionnaire_DE_summary.xlsx",
+      "survey_folder": "Preference_post-questionnaire_DE",
+      "bytes": 27426,
+      "zip_crc32": "dca812a6",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/Visuospatial_Memory_DE_design.pdf",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 515913,
+      "zip_crc32": "25965a58",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Visuospatial_Memory_DE/Visuospatial_Memory_DE_design.pdf",
+      "sha256": "720de92be81ed0eb5f269bcea069342dfb6cf8cd1be30903af883ec1b3dfa6ed"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/individual_responses/Visuospatial_Memory_DE_individual-responses.pdf",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 153761,
+      "zip_crc32": "461e89bf",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Visuospatial_Memory_DE/individual_responses/Visuospatial_Memory_DE_individual-responses.pdf",
+      "sha256": "b5dc937442c2459a0284a2f17b6b5ea51a1b74279927c3c939e88f4def4591c5"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/responses_data/Visuospatial_Memory_DE_responses_condensed.csv",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 5417,
+      "zip_crc32": "4335edbc",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Visuospatial_Memory_DE/responses_data/Visuospatial_Memory_DE_responses_condensed.csv",
+      "sha256": "3437f98f05528af8ecb6ee399c2b1d4fc76a6531269d0742c8fce7b9043519fd"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/responses_data/Visuospatial_Memory_DE_responses_condensed.xlsx",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 8982,
+      "zip_crc32": "c48db495",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/responses_data/Visuospatial_Memory_DE_responses_expanded.csv",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 10229,
+      "zip_crc32": "1974ca85",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/responses_data/Visuospatial_Memory_DE_responses_expanded.xlsx",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 9960,
+      "zip_crc32": "cd0eac9f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/summary_data/Visuospatial_Memory_DE_summary.csv",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 1168,
+      "zip_crc32": "e9cfe34e",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/summary_data/Visuospatial_Memory_DE_summary.pdf",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 66647,
+      "zip_crc32": "3691d328",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/summary_data/Visuospatial_Memory_DE_summary.pptx",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 203176,
+      "zip_crc32": "ba42dad8",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_DE/summary_data/Visuospatial_Memory_DE_summary.xlsx",
+      "survey_folder": "Visuospatial_Memory_DE",
+      "bytes": 14345,
+      "zip_crc32": "1456476a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/Visuospatial_Memory_EN_design.pdf",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 513395,
+      "zip_crc32": "90cf5b96",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Visuospatial_Memory_EN/Visuospatial_Memory_EN_design.pdf",
+      "sha256": "a74531ed8793cd3da50e9cf53076748e78638f8d6c06b291fd4865019d0d8208"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/individual_responses/Visuospatial_Memory_EN_individual-responses.pdf",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 208412,
+      "zip_crc32": "b36071ce",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Visuospatial_Memory_EN/individual_responses/Visuospatial_Memory_EN_individual-responses.pdf",
+      "sha256": "e750f6c025586d1a45344863587b901e418a66d2f92ede34bc7c5725c332f283"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/responses_data/Visuospatial_Memory_EN_responses_condensed.csv",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 7789,
+      "zip_crc32": "bb8ab110",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Ismini/survey_data/raw/archive_2021_v1/Visuospatial_Memory_EN/responses_data/Visuospatial_Memory_EN_responses_condensed.csv",
+      "sha256": "5825f3ab6dcbbaad5313525b21c56e1050f0d4381fd4f3af20d49ba4f3a94958"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/responses_data/Visuospatial_Memory_EN_responses_condensed.xlsx",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 11303,
+      "zip_crc32": "6491ce8f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/responses_data/Visuospatial_Memory_EN_responses_expanded.csv",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 14329,
+      "zip_crc32": "158e9f4f",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/responses_data/Visuospatial_Memory_EN_responses_expanded.xlsx",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 12303,
+      "zip_crc32": "8541c4cd",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/summary_data/Visuospatial_Memory_EN_summary.csv",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 1202,
+      "zip_crc32": "9f080e36",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/summary_data/Visuospatial_Memory_EN_summary.pdf",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 66099,
+      "zip_crc32": "3955f5b9",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/summary_data/Visuospatial_Memory_EN_summary.pptx",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 205131,
+      "zip_crc32": "6c05154a",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/ismini-lokka/Visuospatial_Memory_EN/summary_data/Visuospatial_Memory_EN_summary.xlsx",
+      "survey_folder": "Visuospatial_Memory_EN",
+      "bytes": 14366,
+      "zip_crc32": "4d9e3e68",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    }
+  ]
+}

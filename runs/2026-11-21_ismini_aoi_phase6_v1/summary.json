@@ -1,0 +1,14 @@
+{
+  "Flexible": {
+    "estimated": 139,
+    "planned": 180,
+    "BH_below_005": 3,
+    "BY_below_005": 1
+  },
+  "Strict": {
+    "estimated": 139,
+    "planned": 180,
+    "BH_below_005": 3,
+    "BY_below_005": 1
+  }
+}

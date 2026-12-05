@@ -1,0 +1,66 @@
+{
+  "version": "Strict",
+  "role": "primary",
+  "registered_episodes": 483,
+  "registered_people": 81,
+  "eligible_episodes": 226,
+  "eligible_people": 67,
+  "people_with_no_eligible_episode": 14,
+  "coverage_by_age_style": [
+    {
+      "age_group": "Younger",
+      "condition": "A",
+      "available_episodes": 84,
+      "eligible_episodes": 59,
+      "eligible_participants": 33,
+      "eligible_two_routes": 26,
+      "eligible_percent": 70.23809523809524
+    },
+    {
+      "age_group": "Younger",
+      "condition": "M",
+      "available_episodes": 84,
+      "eligible_episodes": 24,
+      "eligible_participants": 16,
+      "eligible_two_routes": 8,
+      "eligible_percent": 28.571428571428573
+    },
+    {
+      "age_group": "Younger",
+      "condition": "R",
+      "available_episodes": 84,
+      "eligible_episodes": 12,
+      "eligible_participants": 9,
+      "eligible_two_routes": 3,
+      "eligible_percent": 14.285714285714286
+    },
+    {
+      "age_group": "Older",
+      "condition": "A",
+      "available_episodes": 77,
+      "eligible_episodes": 46,
+      "eligible_participants": 28,
+      "eligible_two_routes": 18,
+      "eligible_percent": 59.74025974025974
+    },
+    {
+      "age_group": "Older",
+      "condition": "M",
+      "available_episodes": 77,
+      "eligible_episodes": 42,
+      "eligible_participants": 24,
+      "eligible_two_routes": 18,
+      "eligible_percent": 54.54545454545455
+    },
+    {
+      "age_group": "Older",
+      "condition": "R",
+      "available_episodes": 77,
+      "eligible_episodes": 43,
+      "eligible_participants": 26,
+      "eligible_two_routes": 17,
+      "eligible_percent": 55.84415584415584
+    }
+  ],
+  "mean_code1_share_of_supported_time_eligible": 0.0
+}

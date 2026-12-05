@@ -1,0 +1,30 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-phase4",
+  "status": "complete",
+  "package_sha256": "24dc9b3525dade6c81ba17af8621e2f8f92af822eedc804b1978f4e782eaa258",
+  "started_utc": "2026-11-22T19:39:11.496345+00:00",
+  "result": {
+    "features": 4,
+    "policy_comparisons": 8,
+    "participants": 59,
+    "repeats": 5,
+    "prediction_rows": 7925
+  },
+  "completed_utc": "2026-11-22T19:39:12.802042+00:00",
+  "outputs": {
+    "figures/01_held_out_mae_gain.pdf": "c0b3bff4e603a290960a1a800e6680e9b40c21a47df58bf0fae3637dd0c264ed",
+    "figures/01_held_out_mae_gain.png": "fe04d9fe6297917a6732910d668ba9cdeb0ecf063b62c52dbe7346671e5a7fa7",
+    "figures/01_held_out_mae_gain.svg": "89a7fb1ac433de66f553318575ed2f227a4afed895aa06e4b8a9cf64f8410cc6",
+    "fold_assignments.csv": "4f52044c830506808761066a2cd1a52c7f5033cc40f22a918a88507d1698a66c",
+    "fold_assignments.parquet": "ed084343e6cbb01633f0f653f1dfe610d11540c52656ac6ed1cd31cd2e9c3fb7",
+    "held_out_predictions.csv": "800a9a23d51fb211dd108eadc2ace79f62d8c23f49e86e191c965fdd8c164382",
+    "held_out_predictions.parquet": "78a941f2f97415d2da1e7b35154857b16163284249536b0e63f0229c73152195",
+    "prediction_summary.csv": "ff6c1ab6f7af3d994cb945ee9b39e01b86617836bfca7bc7d8026be0d14eea41",
+    "prediction_summary.parquet": "3d8fda2dae22f29fe3bd1f7ec0d4a5821085cb59e5293d5a624201662e4bb99e",
+    "protocol.json": "aa470b5576def33599e7b88462e284c9b4fb9e947191fc51473de558834967ad",
+    "repeat_results.csv": "b24d1dd12660c91b6be036c04f4c028b7ce7ab23c093abac974bdb2c32961b1e",
+    "repeat_results.parquet": "f3525684aba42a3e58f8e9b624bfe081ebc9f8d6b839ccb377efeee77ed15297",
+    "sources.json": "3181758b7fe0b781c6f84700c02a7aaa6acfaf02a38d405f9da1a1190fbf4e4d"
+  }
+}

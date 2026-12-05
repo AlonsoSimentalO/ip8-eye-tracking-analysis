@@ -1,0 +1,35 @@
+{
+  "P1M": {
+    "opening_black_interval_seconds": [
+      [
+        0.0,
+        0.333667
+      ]
+    ],
+    "nominal_geometric_visibility_during_opening_black_us": {
+      "B1": 667,
+      "Build1": 667,
+      "T1": 667,
+      "Build2": 667,
+      "Build3": 667,
+      "Route": 667
+    }
+  },
+  "P1R": {
+    "opening_black_interval_seconds": [],
+    "nominal_geometric_visibility_during_opening_black_us": {}
+  },
+  "P2M": {
+    "opening_black_interval_seconds": [
+      [
+        0.0,
+        0.375375
+      ]
+    ],
+    "nominal_geometric_visibility_during_opening_black_us": {}
+  },
+  "P2R": {
+    "opening_black_interval_seconds": [],
+    "nominal_geometric_visibility_during_opening_black_us": {}
+  }
+}

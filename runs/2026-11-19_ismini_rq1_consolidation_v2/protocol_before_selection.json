@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-19",
+  "phase4": "runs/2026-11-15_ismini_rq1_phase4_v2",
+  "global_models": "runs/2026-11-16_ismini_rq1_phase5_v1",
+  "temporal_models": "runs/2026-11-18_ismini_rq1_phase5_temporal_v2",
+  "fixation_models": "runs/2026-11-19_ismini_rq1_phase5_v3_models",
+  "fixation_audit": "runs/2026-11-19_ismini_rq1_phase5_v3",
+  "original_project": "Ismini/data/ismini_original_data",
+  "versions": [
+    "Strict",
+    "Flexible"
+  ],
+  "features": [
+    "rms_spatial_dispersion",
+    "normalized_grid_entropy",
+    "temporal_rms_change",
+    "mean_fixation_duration_ms"
+  ],
+  "example_route": "P1",
+  "selection": "Require all three renderings on route P1 for the same person, eligible for all four metrics under Strict. Within each age/rendering/P1 pool, compute absolute distance of each metric midrank percentile (rank-0.5)/N from 0.5. Rank complete person triplets by the mean of their 12 distances; tie-break by higher mean support then pseudonymous alias. Select one person per age; reuse the exact six episodes for Flexible. No cognitive scores, associations, p-values or visually preferred gaze patterns enter selection.",
+  "imagery_policy": "Audit exact interval->MediaSeq->MovieSeq->Media->File joins and metadata-implied crop against original movie dimensions. Extract the middle source frame as context only. Do not overlay whole-episode gaze on a moving-video frame. Per-frame display synchronization and physical calibration are not independently verified; retain screen-coordinate metric maps and separately labeled source imagery rather than imply reliable content alignment.",
+  "density_grid": 32,
+  "entropy_grid": 4,
+  "temporal_bins": 10,
+  "scope": "Consolidate existing estimates and generate source-linked descriptive examples; zero new statistical model fits and no RQ2 execution. No additional cohort exclusion, raw reconversion or detector retuning."
+}

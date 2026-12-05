@@ -1,0 +1,57 @@
+{
+  "Research&Management/Sources/IP8_literature_review_eye_tracking_metrics_RQ1.md": {
+    "size": 35206,
+    "mtime_ns": 1794852308206906700,
+    "sha256": "f5dc055e2630133dcd2cd2d391adab2cd517d48f595a25f32bc856e17083353b"
+  },
+  "code/ip8/features/spatial.py": {
+    "size": 3387,
+    "mtime_ns": 1794738360200578300,
+    "sha256": "5316983ac2a45cf03fd416ba02a7324ae80a93dccab9dc63c991e769e812075e"
+  },
+  "code/ip8/schemas/core.py": {
+    "size": 1532,
+    "mtime_ns": 1794000262590036700,
+    "sha256": "749b1570c502229dd38117b55124694d36f3c405741521ee870ef7535188da97"
+  },
+  "code/ip8/decoders/tgd.py": {
+    "size": 2828,
+    "mtime_ns": 1794000166752323900,
+    "sha256": "ffb5508f5217fbb830b4a5bf331b5e44b6bfd2d2819de8225e7366f2b58a555d"
+  },
+  "code/ip8/models/statistical/association.py": {
+    "size": 8432,
+    "mtime_ns": 1794850011080034300,
+    "sha256": "41014a02766c9964c152670e10f50eb2246428871afed0bfd0cd2a2f8652a721"
+  },
+  "configs/studies/ismini_rq1_phase5.json": {
+    "size": 3081,
+    "mtime_ns": 1794849902719057800,
+    "sha256": "da4179e99f902c24ed14d868837ea0ef95d8ac73c961740a54abd22d40e3e5ed"
+  },
+  "docs/analysis/ismini_rq1_phase3.md": {
+    "size": 7141,
+    "mtime_ns": 1794738692844486200,
+    "sha256": "ecd4f11bc9ec1bd97885d30886ccfcdd1b15c22c8593b085d13c978a4724a2c5"
+  },
+  "docs/analysis/ismini_rq1_phase5.md": {
+    "size": 11408,
+    "mtime_ns": 1794850549075297500,
+    "sha256": "39fad3f0ebc6cd52700da10bccb12b998b73d8c54e4feff87b343efd0615321a"
+  },
+  "Ismini/reports/xlsx_sample_inspection/columns.md": {
+    "size": 5537,
+    "mtime_ns": 1793279816019682600,
+    "sha256": "31e893a7c9350039d6cb985b51d9fc6843f5819fe316dcff7b2d9f77aa1b73e8"
+  },
+  "Ismini/reports/experimental_structure.md": {
+    "size": 5088,
+    "mtime_ns": 1793356524402696600,
+    "sha256": "9aaa76ec202a745d468f6ca8018287dabd4bee0019bb90be0d2c1683c417201e"
+  },
+  "Ismini/derived/tgd_core/v0.1/README.md": {
+    "size": 2793,
+    "mtime_ns": 1793295718088712800,
+    "sha256": "f5897f259a89316c799b8193964e14414e942782d0784a994ed4639085f68ef2"
+  }
+}

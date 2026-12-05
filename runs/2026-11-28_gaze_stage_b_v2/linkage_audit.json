@@ -1,0 +1,51 @@
+{
+  "behavior_trials": 3840,
+  "matched_routes": 240,
+  "timeouts": 7,
+  "behavior_people": 60,
+  "gaze_linked_trials": 3776,
+  "sequence_valid_permutations": 480,
+  "sequence_scored": 0,
+  "difficulty_raw_code_counts_by_condition": [
+    {
+      "condition_code": "A",
+      "answer_raw": "1",
+      "count": 50
+    },
+    {
+      "condition_code": "A",
+      "answer_raw": "2",
+      "count": 30
+    },
+    {
+      "condition_code": "A",
+      "answer_raw": "3",
+      "count": 7
+    },
+    {
+      "condition_code": "A",
+      "answer_raw": "4",
+      "count": 3
+    },
+    {
+      "condition_code": "B",
+      "answer_raw": "1",
+      "count": 53
+    },
+    {
+      "condition_code": "B",
+      "answer_raw": "2",
+      "count": 25
+    },
+    {
+      "condition_code": "B",
+      "answer_raw": "3",
+      "count": 9
+    },
+    {
+      "condition_code": "B",
+      "answer_raw": "4",
+      "count": 3
+    }
+  ]
+}

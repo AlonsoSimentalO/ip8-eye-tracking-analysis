@@ -1,0 +1,14 @@
+{
+  "runs/2026-11-28_rebecca_rq3_age_v1/protocol.json": "5c7f18bbee7e14e5d39c05384a4732baaa06775eec997007b94ccd2aa1618f27",
+  "runs/2026-11-22_rebecca_rq3_phases1_2_v1/route_features.parquet": "45ccfabde0b8b32337aa6224dffb44c320716a3ff6b324f7463edde6b2396244",
+  "runs/2026-11-22_rebecca_rq3_phase35_validation_v1/extension_features.parquet": "1f38bb7bf67ee964f5d03147c04d7c896c295a9e62c99cdfe8e62e81643b3822",
+  "runs/2026-11-22_rebecca_rq3_phase35_validation_v1/admission.json": "607cfb8a8d8617ca1d3e850ea05f4bc2c9394b7531a2d058e96a6821feda6719",
+  "runs/2026-11-22_rebecca_rq3_phases1_2_v1/route_outcomes.parquet": "a3dd44486aa4159404c456f7c19b3768566c45ca072e647453683da06ef1e1cd",
+  "runs/2026-11-22_rebecca_rq3_phase35_models_v1/consolidated_effects.parquet": "0ecee15182c89a6e4ac5909b127b0cecb8e4c50b6e8f6c3633727b21ff4f02ca",
+  "Rebecca/derived/experimental_structure/v1/manifest.json": "e69c32941241469f63a7f14a8918508e623ce607824e63219e9426bff0efd3d8",
+  "Rebecca/derived/experimental_structure/v1/behavioural_trials.parquet": "e11c2c885b5e57e115c48d383ab4ce104993422389a1a7e5f1afde4068085e52",
+  "Rebecca/derived/experimental_structure/v1/behaviour_gaze_linkage.parquet": "29c0c89fff5e55b82f8c36a9762d305e55a15dee84ebd87d932d40753918da87",
+  "Rebecca/derived/experimental_structure/v1/scene_intervals.parquet": "ad1299f7ddcaceb88b74b2d2e9f6ee9667fab8127de601a50176ae397f15cfa4",
+  "Rebecca/derived/quality_eda/v1/manifest.json": "2ca974479384b6de17e802a3e87ee4420cba2025cfbb4bdd3a33f5cb115f6697",
+  "Rebecca/derived/quality_eda/v1/behaviour_person_route.csv": "11cc26bb01fdccba606e82b642d405dccda0add26936d560ee09401372d1230a"
+}

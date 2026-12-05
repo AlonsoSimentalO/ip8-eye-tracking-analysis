@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "preexisting_files": 20398,
+  "changed": [],
+  "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file.",
+  "consumed_files_SHA256_unchanged": 15,
+  "prior_frozen_output_seals_unchanged": 2131
+}

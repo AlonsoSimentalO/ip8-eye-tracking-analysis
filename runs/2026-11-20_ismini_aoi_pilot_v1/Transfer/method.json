@@ -1,0 +1,55 @@
+{
+  "video_files": {
+    "P1M": "6d63eda6-9034-4ae9-987a-0f486135670f.avi",
+    "P1A": "a1b2159a-a1e8-49d8-a956-8838f239c18f.avi",
+    "P1R": "a1722470-c9d2-4073-b558-6158973a20d8.avi",
+    "P2M": "3e6db312-06e1-456c-9805-7c581e384a9a.avi",
+    "P2A": "48f6acf7-39de-4032-a387-fdf2ed2492a1.avi",
+    "P2R": "cbc253bd-3a6e-4334-8499-5d58198a3fd9.avi"
+  },
+  "fps_diagnostic_only": 4,
+  "analysis_size": [
+    320,
+    180
+  ],
+  "fit_inputs": "movie frames only, no gaze/age/ability/recall data",
+  "anchor_screen": {
+    "sky_IoU_min": 0.9,
+    "one_second_alternative_margin_min": 0.01,
+    "search_s": [
+      -2,
+      2
+    ]
+  },
+  "candidates": {
+    "P1M_P1A": {
+      "slope": 1.0,
+      "intercept": 0.0,
+      "dx_small_px": 0.0,
+      "dy_small_px": 0.0,
+      "fitted": false
+    },
+    "P1M_P1R": {
+      "slope": 1.0,
+      "intercept": 0.0,
+      "dx_small_px": 0.0,
+      "dy_small_px": 0.0,
+      "fitted": false
+    },
+    "P2M_P2A": {
+      "slope": 1.0,
+      "intercept": 0.0,
+      "dx_small_px": 0.0,
+      "dy_small_px": 0.0,
+      "fitted": false
+    },
+    "P2M_P2R": {
+      "slope": 1.0,
+      "intercept": 0.0,
+      "dx_small_px": 0.0,
+      "dy_small_px": 0.0,
+      "fitted": false
+    }
+  },
+  "limitations": "Sky segmentation can be ambiguous or absent and ignores facade internal geometry. No global homography/nonrigid warp validated; failed simple mappings not forced."
+}

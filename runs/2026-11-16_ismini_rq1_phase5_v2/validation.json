@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "scope": "Stage A/B audit and proposal only",
+  "phase5_v1_outputs_hash_verified": 152,
+  "consumed_sources_unchanged": true,
+  "historical_preservation": {
+    "passed": false,
+    "preexisting_files": 20398,
+    "changed": [
+      {
+        "path": "Ismini/reports/README.md",
+        "issue": "changed"
+      }
+    ],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "new_metrics_implemented": false,
+  "new_features_computed": false,
+  "statistical_models_run": false,
+  "implementation_status": "awaiting approval",
+  "literature_access_limitations": "See source-by-source audit; not all cited full texts independently accessed"
+}

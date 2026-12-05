@@ -1,0 +1,36 @@
+{
+  "study": "ismini+rebecca",
+  "command": "gaze-metrics-stage-a-ismini-dynamic-events",
+  "status": "complete",
+  "package_sha256": "be091abb6baaa386d5ef048c343cc41a0186bbf9c602341a15d9eba5da3935f9",
+  "started_utc": "2026-11-28T17:57:06.354788+00:00",
+  "result": {
+    "segments": 14,
+    "heldout_people": 5,
+    "dynamic_labels_reproduced": 28,
+    "remodnav_version": "1.1.2",
+    "warnings": {
+      "numpy_deprecation": 1467,
+      "other": 0
+    },
+    "advance_native_Ismini_amplitude_and_K": false,
+    "outcome_models_run": false
+  },
+  "completed_utc": "2026-11-28T17:57:17.578639+00:00",
+  "outputs": {
+    "admission.json": "a17daf3c700991d4979e487e65d7969cb386a7e9d6037a188272127377e90390",
+    "figures/01_event_pair_and_K_gates.pdf": "61cef47d9b59a6dc2d329a895e152727846bad7a76c6791a750927897f35a665",
+    "figures/01_event_pair_and_K_gates.png": "7fc4cdb4d786ea72059d099334b9a047408a0eee0960a19dc1504e7efc3bc80c",
+    "figures/01_event_pair_and_K_gates.svg": "917f0efe48f916bf53a44a0f50ab97b6364e6539e20d3cc3796210baefee6e78",
+    "heldout_summary.csv": "8687be16cba8f201e4e2748ef165d6aef2f4b4514c3851d85be45a53c0564b34",
+    "heldout_summary.parquet": "96c30cab96f1ebc9a192f97a17e7a02524417334b63373232445d4d3669389b0",
+    "matched_event_pairs.csv": "325a11a77565b9d0341c280d430b1d2e6b75697419387ad57a1c7bf42e36bdb0",
+    "matched_event_pairs.parquet": "b943c4b257b2184e6ab83628ead33b091d20faf7b591eb0dd93c9faf8b7d0483",
+    "protocol.json": "f4e41c96495be8a0dce036451cd1e981d908f2b6882ef495332a01f78da4ea8a",
+    "segment_pair_counts.csv": "902f3164efe89b36606a2b7781058544f86056f2e09360de59c417ae29481ee5",
+    "segment_pair_counts.parquet": "900998018127c33de60f64720848ba81e97065c19c6da73322825e98689668f4",
+    "sources.json": "b6a31e8ed8c09786c66312c3aef560154645aa0dbebcfd697604360f154cd642",
+    "temporal_K_agreement.csv": "5505a1fe89e77b048b24b35d3b82d4525731d065f844bed79699c9fcea05912a",
+    "temporal_K_agreement.parquet": "42f26931103ed1e72fd29db822c243b06a39cb1874d7b04d774efaa287f4bd09"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "database": {
+    "PDFilter_rows": 0
+  },
+  "export_settings": {
+    "Part1": {
+      "filters": {
+        "I-VT filter": 190284,
+        "": 1
+      },
+      "total_rows": 190285,
+      "non_gaze_rows": 15
+    },
+    "Part2": {
+      "filters": {
+        "I-VT filter": 187296,
+        "": 1
+      },
+      "total_rows": 187297,
+      "non_gaze_rows": 15
+    }
+  },
+  "historical_parameter_values_confirmed": false,
+  "default_parameters_not_asserted_as_historical": true
+}

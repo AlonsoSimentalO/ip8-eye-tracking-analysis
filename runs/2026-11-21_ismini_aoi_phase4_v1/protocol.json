@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-21",
+  "movie_clock": "Native clock minus interval onset plus recorded movie start, at nominal 1x.",
+  "domain": "Intersection of captured episode and actual source-movie duration. Tail rows retained and flagged.",
+  "visibility": "1ms midpoint cells split at keyframes, with 0.5ms convergence check. Shared integral for exposure and support.",
+  "membership": "Linear polygon at native sample time, activity stepped from left keyframe. Clip support to movie domain.",
+  "local_coverage_flags": [
+    0.5,
+    0.8
+  ],
+  "brief_visibility_seconds": 1,
+  "scope": "All Mixed episodes, both masks. Coverage flags are descriptive. No inferred object equivalence across routes.",
+  "uncertainty": "Reuse pilot offsets one factor at a time for Route on both routes. Fixed native support and exposure window."
+}

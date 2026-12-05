@@ -1,0 +1,1577 @@
+{
+  "configs/studies/ismini_rq1_fixation.json": {
+    "size": 2577,
+    "mtime_ns": 1795083398460525500,
+    "sha256": "5c25a278ae25cab99c84edcd4dd8c3929d79079d264375cd4ee317d031a9bb07"
+  },
+  "configs/studies/ismini_rq1_events.json": {
+    "size": 3509,
+    "mtime_ns": 1794856688929838800,
+    "sha256": "46e0e698ad0193b62b38b7d5323f47a0b4a37c8d6f045b6e575553aad423e3ed"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/run.json": {
+    "size": 70617,
+    "mtime_ns": 1794857658852181500,
+    "sha256": "8a4e098213033dda883cc1a933fd73f7b140dca60a56db0e6f7846476fc85abc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/run.json": {
+    "size": 33138,
+    "mtime_ns": 1794859855439706100,
+    "sha256": "abda1d8a682317315e1612148ec746e1635c68f54686ac15ad23ad4c2eb50dc1"
+  },
+  "runs/2026-11-15_ismini_rq1_phase4_v2/run.json": {
+    "size": 29458,
+    "mtime_ns": 1794742442885622100,
+    "sha256": "9347f787500288972b32a334700cd31dd4653ec4200d7a3ffe3f976a91013e65"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/reference_manifest.json": {
+    "size": 9859,
+    "mtime_ns": 1794856637427766400,
+    "sha256": "d973311a1f9bcb793130d328ef23a87ea53e9c9435c7a264c41c0e2020f5f99b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R233.npz": {
+    "size": 1188178,
+    "mtime_ns": 1794856590014904600,
+    "sha256": "975e91c84d601fb0a6765651900596c3bddefcd5e0b57ac2a805011a7414e71a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Strict_IVT_default_conservative.npz": {
+    "size": 107292,
+    "mtime_ns": 1794856841385013500,
+    "sha256": "f7ce488f20074bf7e7bc8baf73a067f776360c4e4e69ea3a39d5fb8d8f2dd911"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Strict_IVT_no_merge.npz": {
+    "size": 107448,
+    "mtime_ns": 1794856841701527800,
+    "sha256": "94c2956764cd8fb9d271e929c697dc5f45de494c7cafe4715f39bf511cda1ab5"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Strict_IVT_threshold20.npz": {
+    "size": 107526,
+    "mtime_ns": 1794856842029015600,
+    "sha256": "30a96f9fba675c7ac6a555c3548742ab91f5c7ddddf8324c0df02fcc6c85572a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Strict_IVT_threshold40.npz": {
+    "size": 107161,
+    "mtime_ns": 1794856842224716600,
+    "sha256": "3880a23af1ebf0e11bf0b40264e393cfdf5bad4910747aa2133318b51853ad29"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Strict_IVT_min100.npz": {
+    "size": 107282,
+    "mtime_ns": 1794856842460393100,
+    "sha256": "302408ffda2c5999b4c0e912207d5677c5d35525415ad0b0cfd9b34456f533b7"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Strict_IDT_one_degree.npz": {
+    "size": 1340,
+    "mtime_ns": 1794856842583928900,
+    "sha256": "53c76f1f18a9117b44b051d070eb530ffaaf92fe0e349e5f60adb6f3b937fed9"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1643,
+    "mtime_ns": 1794856843214393200,
+    "sha256": "e5943951a5ae3a3e9e5b6024e43408b48bb9be4b70b84ed922d6f94892a318df"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Flexible_IVT_default_conservative.npz": {
+    "size": 107901,
+    "mtime_ns": 1794856843489169500,
+    "sha256": "24fa2cc52cb935a8aa79393069257db044315c07152bcea91e57518ad1c1a193"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Flexible_IVT_no_merge.npz": {
+    "size": 108040,
+    "mtime_ns": 1794856843823171800,
+    "sha256": "ef058d8a3107426cda7bcb3696e84cf5f1c269ab25d1d36ca7a144b614e734ea"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Flexible_IVT_threshold20.npz": {
+    "size": 108129,
+    "mtime_ns": 1794856844166075300,
+    "sha256": "75e93a89f32584e8b7e72287a0077cf185eb9f2d0254003126012a234522282d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Flexible_IVT_threshold40.npz": {
+    "size": 107758,
+    "mtime_ns": 1794856844371957300,
+    "sha256": "9d66a2fe8b8935761cef39e1ede5f82219f91d04168f34eecee2d410da9ae2d8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Flexible_IVT_min100.npz": {
+    "size": 107889,
+    "mtime_ns": 1794856844619455900,
+    "sha256": "4e5dae7f5c72ab9b364dafabdc2d62edb5077acb27dbabd6c28e739abdbf9430"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Flexible_IDT_one_degree.npz": {
+    "size": 1340,
+    "mtime_ns": 1794856844746417700,
+    "sha256": "53c76f1f18a9117b44b051d070eb530ffaaf92fe0e349e5f60adb6f3b937fed9"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R233_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1643,
+    "mtime_ns": 1794856845122988900,
+    "sha256": "e5943951a5ae3a3e9e5b6024e43408b48bb9be4b70b84ed922d6f94892a318df"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R233_IVT_default_conservative.npz": {
+    "size": 116052,
+    "mtime_ns": 1794859758340531500,
+    "sha256": "d6a940d9f378de4f8d6137d08ed6967e0b103df3316371109814e04f49f04eae"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R233_IVT_no_merge.npz": {
+    "size": 116219,
+    "mtime_ns": 1794859758734422300,
+    "sha256": "b455bdcf5ba4a5a7a2dcee5c0957d040edffd36d722829429aba39b3bb938a33"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R233_IVT_threshold20.npz": {
+    "size": 116243,
+    "mtime_ns": 1794859759145047600,
+    "sha256": "4288f0ce2c7b0a00cd6cf70dc9d4235ae6c72218325a5fab07f4bb7fcd1b2394"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R233_IVT_threshold40.npz": {
+    "size": 115943,
+    "mtime_ns": 1794859759446368300,
+    "sha256": "895004611199a5fbeb0babed4a64fd2208021020b759939db164a640efdc7a7f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R233_IVT_min100.npz": {
+    "size": 116058,
+    "mtime_ns": 1794859759774240100,
+    "sha256": "3d4844f992f0bdccc8f303a6a25a8203558bc0770decf051116fcb456741636d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R233_IDT_one_degree.npz": {
+    "size": 1414,
+    "mtime_ns": 1794859760145295000,
+    "sha256": "09c80375239d6cc20eba9b99241925ade7ebe317ca8ac0523ab67c915d60c4a8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R233_REMoDNaV_dynamic.npz": {
+    "size": 1586,
+    "mtime_ns": 1794859760916492400,
+    "sha256": "22ad46d69f8a4041c82bb7735f755c7f50c713fd12a8143685fc73af60c610e1"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R250.npz": {
+    "size": 1529341,
+    "mtime_ns": 1794856590305135300,
+    "sha256": "1e9a7946fed095e82fe0b45327789fe6274b62299e975cff03c78ad10de5d77a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Strict_IVT_default_conservative.npz": {
+    "size": 144821,
+    "mtime_ns": 1794856845859870100,
+    "sha256": "50a078f92157010719772ca3b4731d4453c616daa8ee7de486991c1babcc44bd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Strict_IVT_no_merge.npz": {
+    "size": 144945,
+    "mtime_ns": 1794856846430693200,
+    "sha256": "60e476545d040ea4d309c22846fc62497f2930c5c6339fd5259c62eb8a0db22d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Strict_IVT_threshold20.npz": {
+    "size": 145010,
+    "mtime_ns": 1794856847009130000,
+    "sha256": "b00a8659f47940bf0579d11687815bb5e1eff21c127e7b7e8761ebff970d1243"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Strict_IVT_threshold40.npz": {
+    "size": 144721,
+    "mtime_ns": 1794856847443621500,
+    "sha256": "6abf4b7b90754a8019efb2ea9b6b0305993c032f6c52afc09dd272af549c6f9e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Strict_IVT_min100.npz": {
+    "size": 144793,
+    "mtime_ns": 1794856847902251700,
+    "sha256": "7619e2da673497ecc88e28df67973e9e7f43888aa9c1a86685be929e7489cc46"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Strict_IDT_one_degree.npz": {
+    "size": 1440,
+    "mtime_ns": 1794856848098444300,
+    "sha256": "7e549d9f0ad94e08cd08939c3bdb8fb721cd383163eff2ec451c023492f9f514"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1945,
+    "mtime_ns": 1794856848768952700,
+    "sha256": "3f6b6674f63a648332882dfb6b7eef796718e43518e2927e6e04e15322c02a0b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Flexible_IVT_default_conservative.npz": {
+    "size": 145097,
+    "mtime_ns": 1794856849275229200,
+    "sha256": "32297717fb2ca72fe30f74ba7738fa91bebaf05015bf179bc03f6305c1e03d09"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Flexible_IVT_no_merge.npz": {
+    "size": 145219,
+    "mtime_ns": 1794856849851673900,
+    "sha256": "878825f29f2c97d63ba44239c23ecf051b3316969007f73c83d8d8ecede2d108"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Flexible_IVT_threshold20.npz": {
+    "size": 145281,
+    "mtime_ns": 1794856850417704100,
+    "sha256": "f2176580371f418f89aa3cd90d27c940ff2df20cf5a11621943fff5b38e6a6fc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Flexible_IVT_threshold40.npz": {
+    "size": 144995,
+    "mtime_ns": 1794856850859856000,
+    "sha256": "db4eaf2527ff23494bbd6d643b03b2fdd521b3da11a1e3c47701cbee833e70ef"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Flexible_IVT_min100.npz": {
+    "size": 145065,
+    "mtime_ns": 1794856851326337500,
+    "sha256": "05daa88445f5ec163bea921e7d8a6e05920e813e4e2e3f299675420b7b2f0332"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Flexible_IDT_one_degree.npz": {
+    "size": 1440,
+    "mtime_ns": 1794856851524776500,
+    "sha256": "7e549d9f0ad94e08cd08939c3bdb8fb721cd383163eff2ec451c023492f9f514"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R250_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1945,
+    "mtime_ns": 1794856852183438900,
+    "sha256": "3f6b6674f63a648332882dfb6b7eef796718e43518e2927e6e04e15322c02a0b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R250_IVT_default_conservative.npz": {
+    "size": 162603,
+    "mtime_ns": 1794859761843735500,
+    "sha256": "3591a0d7e10bde08251c9d0f6ba196093a97d0cbbb6f0b41eb38b782e9d585d1"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R250_IVT_no_merge.npz": {
+    "size": 162768,
+    "mtime_ns": 1794859762598586700,
+    "sha256": "2c6d411c495a4cd8c64d4f37eee610ba4605f12eb3e11f648d490c2ae50f093d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R250_IVT_threshold20.npz": {
+    "size": 162728,
+    "mtime_ns": 1794859763329201800,
+    "sha256": "89f0c8233d4297e3f2ff95aa42e563865ca1954195f4fb3382299194f035f0be"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R250_IVT_threshold40.npz": {
+    "size": 162530,
+    "mtime_ns": 1794859763984016800,
+    "sha256": "cdebd50191749383a84e633b2bac91d444fb4dfa877420d532ed8687b8f1e82c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R250_IVT_min100.npz": {
+    "size": 162606,
+    "mtime_ns": 1794859764629255600,
+    "sha256": "a4667d86750e51a3457941a92bddade0ad534f289469bd65c0caaa49b935eafd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R250_IDT_one_degree.npz": {
+    "size": 1482,
+    "mtime_ns": 1794859764852749700,
+    "sha256": "c90c0709e4e71a86e2554c8866fb99fe1e0cf5fa0a13a61c9e48f461b11a02c0"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R250_REMoDNaV_dynamic.npz": {
+    "size": 1634,
+    "mtime_ns": 1794859765447979600,
+    "sha256": "d2407afdc80c0f443f15b55e8ecc6ca15fc9c82a8543ea2c354ab51384ced65f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R223.npz": {
+    "size": 1515202,
+    "mtime_ns": 1794856590587642600,
+    "sha256": "bb49846117318880707fcc97a1b7b6503deeba530a269a45b439d949a217fafd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Strict_IVT_default_conservative.npz": {
+    "size": 142358,
+    "mtime_ns": 1794856852879572800,
+    "sha256": "daff44b56e89cc8b77303f497ded6c2af2c2d3b37d761bdf40849d0ce3ad0ed4"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Strict_IVT_no_merge.npz": {
+    "size": 142407,
+    "mtime_ns": 1794856853233567100,
+    "sha256": "5a1cd1c391e6d228a91a9f3c03aaa38c92bd4979c94de5e79a2c974fca28e160"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Strict_IVT_threshold20.npz": {
+    "size": 142488,
+    "mtime_ns": 1794856853556877900,
+    "sha256": "e54ceeb0ca021df4ab3f804a783d53532b2f2c3ec562f8494169a3307bfbecad"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Strict_IVT_threshold40.npz": {
+    "size": 142372,
+    "mtime_ns": 1794856853838314800,
+    "sha256": "82b5800db387095f48799205651623f8269654ed4139216014e8a2e4c5c04ca7"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Strict_IVT_min100.npz": {
+    "size": 142346,
+    "mtime_ns": 1794856854118333200,
+    "sha256": "9a21b5c992eb1cd9ad12694d22b4b8441c6974d78eaace141da78a842c2543ab"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Strict_IDT_one_degree.npz": {
+    "size": 1399,
+    "mtime_ns": 1794856854262958500,
+    "sha256": "2dee3e39f02ac416844cab2030f213dcd101bc7854dde1ff397e943d658a180f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1826,
+    "mtime_ns": 1794856854706041600,
+    "sha256": "fcc3394e0b5f82bbba30f6eb7c9ab2aa568c81f43bff365e06d574112bd2805c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Flexible_IVT_default_conservative.npz": {
+    "size": 142852,
+    "mtime_ns": 1794856855017447500,
+    "sha256": "cbcaed099ecce34bcc21003cb920a6bdfbb0bf3304a7b3540cc2833aec308652"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Flexible_IVT_no_merge.npz": {
+    "size": 142899,
+    "mtime_ns": 1794856855365600000,
+    "sha256": "7a730f0f50083c008d5fa2c271b196280123f36df18c6536142abb3352e61e2f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Flexible_IVT_threshold20.npz": {
+    "size": 142983,
+    "mtime_ns": 1794856855698834900,
+    "sha256": "de6901990cc148b89895aa413bed248c68a9b54211d350e5fecb329cae2f2c6c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Flexible_IVT_threshold40.npz": {
+    "size": 142864,
+    "mtime_ns": 1794856855990248000,
+    "sha256": "4e89c36ae6bd5a505803a61818c6282942b27b6a82d4909f780c5b53698320f1"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Flexible_IVT_min100.npz": {
+    "size": 142841,
+    "mtime_ns": 1794856856284355800,
+    "sha256": "138d00bdc66e551312f848ee31d5932f6e8f2c21172ee1cf7e8075718c2f3f68"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Flexible_IDT_one_degree.npz": {
+    "size": 1399,
+    "mtime_ns": 1794856856434060600,
+    "sha256": "2dee3e39f02ac416844cab2030f213dcd101bc7854dde1ff397e943d658a180f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R223_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1826,
+    "mtime_ns": 1794856856891522900,
+    "sha256": "fcc3394e0b5f82bbba30f6eb7c9ab2aa568c81f43bff365e06d574112bd2805c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R223_IVT_default_conservative.npz": {
+    "size": 152292,
+    "mtime_ns": 1794859766285773800,
+    "sha256": "5657e7d77edcee32edfb3241978afd4b8c283b48c501c45991fd849cc1c2da3d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R223_IVT_no_merge.npz": {
+    "size": 152363,
+    "mtime_ns": 1794859766718632100,
+    "sha256": "af7bc3f366704511fffde0a525430fdd7ee7021259faca003d6839dbf7dbd680"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R223_IVT_threshold20.npz": {
+    "size": 152404,
+    "mtime_ns": 1794859767152361400,
+    "sha256": "c2fb68345b96c91cc87e5fa26d34cc9fc2bc67305a627faaa2a965aa1baaa5e4"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R223_IVT_threshold40.npz": {
+    "size": 152309,
+    "mtime_ns": 1794859767554972900,
+    "sha256": "df82b47cf80fee0c050f3657cf020a6d1c9f6ee08f754e2802a36bb3ed2f2e55"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R223_IVT_min100.npz": {
+    "size": 152303,
+    "mtime_ns": 1794859767958177700,
+    "sha256": "08c8c40cdad83f88ee5eb09bc05a38842c098efdd3073bef02f4227cd8ec6d44"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R223_IDT_one_degree.npz": {
+    "size": 1451,
+    "mtime_ns": 1794859768132073500,
+    "sha256": "1b661d3bf2c06a979b1f1043cc1ea2c50cd30b1da249e0d1fe7f6d5bd52c2827"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R223_REMoDNaV_dynamic.npz": {
+    "size": 1806,
+    "mtime_ns": 1794859768642966400,
+    "sha256": "62a488105010c5441734464cb044d204e01e0b6e6136f34a683acdb4b471904c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R178.npz": {
+    "size": 1481263,
+    "mtime_ns": 1794856590864171200,
+    "sha256": "9eeae5aefecdbf8164ebee804479658e5da05fa9a9941efcbe980aeef9a69b9a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Strict_IVT_default_conservative.npz": {
+    "size": 138348,
+    "mtime_ns": 1794856857663144100,
+    "sha256": "449d9f14a0fa670bb0072a0eb211be52a199a2a03ffc399efad6c45ed600ea40"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Strict_IVT_no_merge.npz": {
+    "size": 138392,
+    "mtime_ns": 1794856857894472700,
+    "sha256": "6b21d411ed72e7fd4c5ec9c1316b22555742216df91edd190408ad7f25e03a97"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Strict_IVT_threshold20.npz": {
+    "size": 138549,
+    "mtime_ns": 1794856858150038600,
+    "sha256": "f8974c790faf1cd3128b57a61b9d16c7549d546c67162960c6b65447b6553a03"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Strict_IVT_threshold40.npz": {
+    "size": 138271,
+    "mtime_ns": 1794856858329411900,
+    "sha256": "f09286ae44b4e2e410ae63d13ce5c36ecdcfa06dd3da511076ee8f9b2c9b36e5"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Strict_IVT_min100.npz": {
+    "size": 138329,
+    "mtime_ns": 1794856858524372500,
+    "sha256": "5ae702b0e53ffdb2cf1188239b6b0beb3a4b125262a54f02a1c5157562e38856"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Strict_IDT_one_degree.npz": {
+    "size": 1335,
+    "mtime_ns": 1794856858669707400,
+    "sha256": "d41769302c656f27d378258135b64309f1bfe3c0b32cf12459ce18b0e9830245"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1740,
+    "mtime_ns": 1794856859067898700,
+    "sha256": "dda354d289fd56e9ef1c42524bab9ca63f218a270c95e32b57f135b03a843366"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Flexible_IVT_default_conservative.npz": {
+    "size": 138482,
+    "mtime_ns": 1794856859289504600,
+    "sha256": "b6c52105f83ae01efcf10b6cf9dac3a619057205ee313c106a585b624556efed"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Flexible_IVT_no_merge.npz": {
+    "size": 138525,
+    "mtime_ns": 1794856859520848100,
+    "sha256": "cbc638efd41f0a7eb0a144e382a5f55cef1e16c72f0ca964570c99ab73ea74fe"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Flexible_IVT_threshold20.npz": {
+    "size": 138683,
+    "mtime_ns": 1794856859771467600,
+    "sha256": "f866e4c60fa25aa53e5c3420c60d72f7e00fe251ba5350dba20c42bf907b8eca"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Flexible_IVT_threshold40.npz": {
+    "size": 138406,
+    "mtime_ns": 1794856859952302700,
+    "sha256": "0a1ab2c64505b94cb8edef1cb6b623f6d02b6a4066225def884c6cbacffd7577"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Flexible_IVT_min100.npz": {
+    "size": 138463,
+    "mtime_ns": 1794856860152416400,
+    "sha256": "e18adb8268943406f89362b63b6c5995e839ee6ad030b411dc0f291e61df5724"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Flexible_IDT_one_degree.npz": {
+    "size": 1335,
+    "mtime_ns": 1794856860298285400,
+    "sha256": "d41769302c656f27d378258135b64309f1bfe3c0b32cf12459ce18b0e9830245"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R178_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1740,
+    "mtime_ns": 1794856860693343200,
+    "sha256": "dda354d289fd56e9ef1c42524bab9ca63f218a270c95e32b57f135b03a843366"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R178_IVT_default_conservative.npz": {
+    "size": 153368,
+    "mtime_ns": 1794859769782739800,
+    "sha256": "98f119c7a514a5f97e434e422c808a14b649b788549e97531c453e8717d3fa83"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R178_IVT_no_merge.npz": {
+    "size": 153460,
+    "mtime_ns": 1794859770157429500,
+    "sha256": "15a0fd69b28318bc17dd4a788e37c451c9fb8a5e6cb2db400522493a8144b24c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R178_IVT_threshold20.npz": {
+    "size": 153567,
+    "mtime_ns": 1794859770555263500,
+    "sha256": "28cde7506854e2e3e9f3215edcd882cfeb03ff92a3e44a79c9ef0346b74e2cef"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R178_IVT_threshold40.npz": {
+    "size": 153348,
+    "mtime_ns": 1794859770901852200,
+    "sha256": "9e56b3be3df5597625246a3dd5c7cd18bd9cc2977e380cbfbb530c63c8f027da"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R178_IVT_min100.npz": {
+    "size": 153396,
+    "mtime_ns": 1794859771262715300,
+    "sha256": "1441b9e558ee7b544e851b44ac1b4e8d31e3a50eda9a74b5f11fbea3cfce159b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R178_IDT_one_degree.npz": {
+    "size": 1385,
+    "mtime_ns": 1794859771434035100,
+    "sha256": "d4fc425e168c8ff35a80fc3d215db72473bfda91555d5e83314b650f037159fc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R178_REMoDNaV_dynamic.npz": {
+    "size": 815,
+    "mtime_ns": 1794859771718172400,
+    "sha256": "af25a5d9594794a993a8988c1d10f690eae042d8c0fc8009219aeab8fc38f25f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R243.npz": {
+    "size": 1498719,
+    "mtime_ns": 1794856591137125600,
+    "sha256": "a4045f0d6c6097efb8854ac4415f160dc4fbb2cf28bdfba8313e047a78331746"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Strict_IVT_default_conservative.npz": {
+    "size": 128184,
+    "mtime_ns": 1794856862460313900,
+    "sha256": "9ec021618ec30a153a7cfa1ebe87bc93944e0afae93439f1c6277617c7ee8599"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Strict_IVT_no_merge.npz": {
+    "size": 128749,
+    "mtime_ns": 1794856864146794000,
+    "sha256": "e221cae3b8d09e4bf428d7f36888021511422544451ed2c905d1018419b5a77c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Strict_IVT_threshold20.npz": {
+    "size": 128321,
+    "mtime_ns": 1794856865380774800,
+    "sha256": "4a22d7dc85b81b2b665dfc9e168ba5d7bc32f7aae9105750759cfddd7808455f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Strict_IVT_threshold40.npz": {
+    "size": 127857,
+    "mtime_ns": 1794856866223037300,
+    "sha256": "c09848dfb258e978f15527829388a3f9edb5aad28498a4dec8fd17da76a65001"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Strict_IVT_min100.npz": {
+    "size": 128143,
+    "mtime_ns": 1794856867283267200,
+    "sha256": "6b5b76928be4e92cc793b5bf21ece740eea1dd5c23c719222c6f33615e0b3b61"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Strict_IDT_one_degree.npz": {
+    "size": 1202,
+    "mtime_ns": 1794856867444931600,
+    "sha256": "41ea864e8cb913014802291262e3aa3492a00a75e65069d1ab619df682c70447"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1814,
+    "mtime_ns": 1794856868031624800,
+    "sha256": "7ef6e599056c6e0955c1b77c74f8bd31c84220f9ebb4796d050702a539b2edd6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Flexible_IVT_default_conservative.npz": {
+    "size": 128184,
+    "mtime_ns": 1794856869168082300,
+    "sha256": "9ec021618ec30a153a7cfa1ebe87bc93944e0afae93439f1c6277617c7ee8599"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Flexible_IVT_no_merge.npz": {
+    "size": 128749,
+    "mtime_ns": 1794856870866164900,
+    "sha256": "e221cae3b8d09e4bf428d7f36888021511422544451ed2c905d1018419b5a77c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Flexible_IVT_threshold20.npz": {
+    "size": 128321,
+    "mtime_ns": 1794856872111758100,
+    "sha256": "4a22d7dc85b81b2b665dfc9e168ba5d7bc32f7aae9105750759cfddd7808455f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Flexible_IVT_threshold40.npz": {
+    "size": 127857,
+    "mtime_ns": 1794856872969408400,
+    "sha256": "c09848dfb258e978f15527829388a3f9edb5aad28498a4dec8fd17da76a65001"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Flexible_IVT_min100.npz": {
+    "size": 128143,
+    "mtime_ns": 1794856874030549700,
+    "sha256": "6b5b76928be4e92cc793b5bf21ece740eea1dd5c23c719222c6f33615e0b3b61"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Flexible_IDT_one_degree.npz": {
+    "size": 1202,
+    "mtime_ns": 1794856874188209100,
+    "sha256": "41ea864e8cb913014802291262e3aa3492a00a75e65069d1ab619df682c70447"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R243_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1814,
+    "mtime_ns": 1794856874767055500,
+    "sha256": "7ef6e599056c6e0955c1b77c74f8bd31c84220f9ebb4796d050702a539b2edd6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R243_IVT_default_conservative.npz": {
+    "size": 156556,
+    "mtime_ns": 1794859774091115800,
+    "sha256": "205d11926912c123d1891a8309c63ae55fdb50cc7d2463d9dc8ef71b9b912ecc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R243_IVT_no_merge.npz": {
+    "size": 157111,
+    "mtime_ns": 1794859776111877200,
+    "sha256": "531408236a603fe335fc267fbd078336c87009651df6dfbc8850a5376f6cff6b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R243_IVT_threshold20.npz": {
+    "size": 156609,
+    "mtime_ns": 1794859777612614700,
+    "sha256": "c35c0d19220cee306af8d4866adf419e71d5d8f92f2d11daa06f9f2e5eed07e8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R243_IVT_threshold40.npz": {
+    "size": 156215,
+    "mtime_ns": 1794859778793087900,
+    "sha256": "99e2fb81bed4108b6d94f91d7c9db70fc77aac561c763c0f497d5fc930b4a860"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R243_IVT_min100.npz": {
+    "size": 156529,
+    "mtime_ns": 1794859780144623700,
+    "sha256": "7e0b7f8841680094292f388e7b5d7b68ea5ebb29e97a1a1ed38fe0cd49fe5369"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R243_IDT_one_degree.npz": {
+    "size": 1351,
+    "mtime_ns": 1794859780358588100,
+    "sha256": "7ce74577de62ec6b9480c0251152199122470dc833791e056ccc11247d3a1ff6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R243_REMoDNaV_dynamic.npz": {
+    "size": 1741,
+    "mtime_ns": 1794859780978797500,
+    "sha256": "178a8d230f0bcfad99587ffa6ab1cf2c4f3ebb92245d14912401a7adc1e82198"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R241.npz": {
+    "size": 1432162,
+    "mtime_ns": 1794856591416960900,
+    "sha256": "ac45daaddc497f3550f53dba1a072f50e64e8545b36b884fe1d4e2ad0985c6ea"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Strict_IVT_default_conservative.npz": {
+    "size": 142021,
+    "mtime_ns": 1794856875895941600,
+    "sha256": "7adc24a78781acaafdad0c7eef85dce1fe791c00278d8ec5b11fada15cdaac76"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Strict_IVT_no_merge.npz": {
+    "size": 142068,
+    "mtime_ns": 1794856876251311700,
+    "sha256": "c48dcefce5635b8e4f0be1c9fe9a6a0fe75a6ef6a0bac0bb540f0ad9dcebeabf"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Strict_IVT_threshold20.npz": {
+    "size": 142196,
+    "mtime_ns": 1794856876627284100,
+    "sha256": "0808f7ee9aa947c4aaf90ab99850cf6ca7af699efda90e08914504e60d911062"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Strict_IVT_threshold40.npz": {
+    "size": 141924,
+    "mtime_ns": 1794856876888191900,
+    "sha256": "0c5cbb4c4c596b7bb58c81e5ceaf87243fb615573c3006d891c316ddee74ec0e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Strict_IVT_min100.npz": {
+    "size": 142028,
+    "mtime_ns": 1794856877183731900,
+    "sha256": "5f1d8fba4a10d98a8ee596e61467e27bc3f64f748bdfd7f7063bad18f3c82387"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Strict_IDT_one_degree.npz": {
+    "size": 1471,
+    "mtime_ns": 1794856877345533000,
+    "sha256": "8ffd2827d0743976b659059ce144d3b18093c2ded183d0d48a91a06764ac9966"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1867,
+    "mtime_ns": 1794856877844740500,
+    "sha256": "9b13dfa72c2d6589af8d0ef3967af257848db8a1a0e28b7a9c3f2a2a9d5836dc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Flexible_IVT_default_conservative.npz": {
+    "size": 142442,
+    "mtime_ns": 1794856878171733400,
+    "sha256": "9659d20429f475a9794c95e0b16dcf2c6aca4a9853afb2ddea8494b9e4ad83fa"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Flexible_IVT_no_merge.npz": {
+    "size": 142491,
+    "mtime_ns": 1794856878534118100,
+    "sha256": "2b1e30237b034a74560d0e495ad4ad9064417cb8bd93c75963de8df514f0ff76"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Flexible_IVT_threshold20.npz": {
+    "size": 142620,
+    "mtime_ns": 1794856878910733500,
+    "sha256": "a391ed017ab0826eeaa477bc85d25911cd3ceff7d9dea14a5917c2192f288faa"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Flexible_IVT_threshold40.npz": {
+    "size": 142351,
+    "mtime_ns": 1794856879181750400,
+    "sha256": "dcb8441f16859eba3dcca80cb09efafd1ad4df10db468b69e2c4c3ea7407ae5d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Flexible_IVT_min100.npz": {
+    "size": 142453,
+    "mtime_ns": 1794856879481506600,
+    "sha256": "548d6b112bd8d12866fe98a02d24f44fb6d1ebe88afb4215b857ab874b197d18"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Flexible_IDT_one_degree.npz": {
+    "size": 1471,
+    "mtime_ns": 1794856879644247900,
+    "sha256": "8ffd2827d0743976b659059ce144d3b18093c2ded183d0d48a91a06764ac9966"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R241_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1867,
+    "mtime_ns": 1794856880146750800,
+    "sha256": "9b13dfa72c2d6589af8d0ef3967af257848db8a1a0e28b7a9c3f2a2a9d5836dc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R241_IVT_default_conservative.npz": {
+    "size": 151020,
+    "mtime_ns": 1794859782326755500,
+    "sha256": "4ed25774b15a610db207652e3a627ec804bf69d4e68e4c3aaa10a99820946ae4"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R241_IVT_no_merge.npz": {
+    "size": 151085,
+    "mtime_ns": 1794859782727004100,
+    "sha256": "1e81cc0853361e8f7c197b12855f9fead8064ceeadf19c648100bcfdebeebb8c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R241_IVT_threshold20.npz": {
+    "size": 151177,
+    "mtime_ns": 1794859783161449000,
+    "sha256": "53451a7c324fe52715df238f612837bdd62bb0fd11538fb1e86a5aa85d3da47b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R241_IVT_threshold40.npz": {
+    "size": 150915,
+    "mtime_ns": 1794859783510603600,
+    "sha256": "14721a74fdf74a5e61fe8ebcb1332924902825ea6e7b74f00e43903dfce3ab10"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R241_IVT_min100.npz": {
+    "size": 151030,
+    "mtime_ns": 1794859783890355000,
+    "sha256": "211e784f49ada3de47d047b5c68b7d7d82f317e5ed6ded9e78665449b4afb102"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R241_IDT_one_degree.npz": {
+    "size": 1538,
+    "mtime_ns": 1794859784094455000,
+    "sha256": "35c185a88e8bb5e9b0813ea3ea11822558286182c6306d74bfdeb8117b0e3859"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R241_REMoDNaV_dynamic.npz": {
+    "size": 1356,
+    "mtime_ns": 1794859784534010800,
+    "sha256": "8cf35d44027531b98694ae44907b8d6fc79a09598a2274aeb3570a4881519b54"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part1_IS-R108.npz": {
+    "size": 1513523,
+    "mtime_ns": 1794856591732122200,
+    "sha256": "f7a09346956e8f1d7161694510bfe70f85b8b5fdcc9d055ffa21ac700132a339"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Strict_IVT_default_conservative.npz": {
+    "size": 154003,
+    "mtime_ns": 1794856881428756100,
+    "sha256": "383566e9890465f18176893fe41a06a9d9c0d42c82554d6814fd3f0452a61886"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Strict_IVT_no_merge.npz": {
+    "size": 154088,
+    "mtime_ns": 1794856881757137400,
+    "sha256": "680e2f5eeecd966098a590b6d5bc9c390b2ff9006096eee72260af8059d2dcef"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Strict_IVT_threshold20.npz": {
+    "size": 154133,
+    "mtime_ns": 1794856882063306600,
+    "sha256": "34595ed3be6bc20297133e94c10ae65606a340ecc41749bf1c6c4d3654d55bb7"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Strict_IVT_threshold40.npz": {
+    "size": 153946,
+    "mtime_ns": 1794856882313751500,
+    "sha256": "a4688bf7eb8be4c123e287bf34b8bd9eec465c522a504afec16dab90386bb4db"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Strict_IVT_min100.npz": {
+    "size": 153992,
+    "mtime_ns": 1794856882568741600,
+    "sha256": "0b2d8d3f8775dce44330684b31d0754fbb59502c3a8eb5e5239c3f5a0eef1766"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Strict_IDT_one_degree.npz": {
+    "size": 1368,
+    "mtime_ns": 1794856882731313800,
+    "sha256": "583507ea16c5fbfea0e8020361f705c03e2df486df4032fa079698ce235d0358"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1911,
+    "mtime_ns": 1794856883250139400,
+    "sha256": "9bbbb197ac1241bedefa5a545f12157f81625e8b680e56b0dffa67b0a8ef727d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Flexible_IVT_default_conservative.npz": {
+    "size": 154003,
+    "mtime_ns": 1794856883532089700,
+    "sha256": "383566e9890465f18176893fe41a06a9d9c0d42c82554d6814fd3f0452a61886"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Flexible_IVT_no_merge.npz": {
+    "size": 154088,
+    "mtime_ns": 1794856883850538800,
+    "sha256": "680e2f5eeecd966098a590b6d5bc9c390b2ff9006096eee72260af8059d2dcef"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Flexible_IVT_threshold20.npz": {
+    "size": 154133,
+    "mtime_ns": 1794856884160636000,
+    "sha256": "34595ed3be6bc20297133e94c10ae65606a340ecc41749bf1c6c4d3654d55bb7"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Flexible_IVT_threshold40.npz": {
+    "size": 153946,
+    "mtime_ns": 1794856884405708300,
+    "sha256": "a4688bf7eb8be4c123e287bf34b8bd9eec465c522a504afec16dab90386bb4db"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Flexible_IVT_min100.npz": {
+    "size": 153992,
+    "mtime_ns": 1794856884658174200,
+    "sha256": "0b2d8d3f8775dce44330684b31d0754fbb59502c3a8eb5e5239c3f5a0eef1766"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Flexible_IDT_one_degree.npz": {
+    "size": 1368,
+    "mtime_ns": 1794856884822679400,
+    "sha256": "583507ea16c5fbfea0e8020361f705c03e2df486df4032fa079698ce235d0358"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part1_IS-R108_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1911,
+    "mtime_ns": 1794856885336387700,
+    "sha256": "9bbbb197ac1241bedefa5a545f12157f81625e8b680e56b0dffa67b0a8ef727d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R108_IVT_default_conservative.npz": {
+    "size": 158947,
+    "mtime_ns": 1794859785969797000,
+    "sha256": "0f7085f23e3f4299561f206a86a167ccab75e72666f5950ffdced99407d2b675"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R108_IVT_no_merge.npz": {
+    "size": 159030,
+    "mtime_ns": 1794859786312671000,
+    "sha256": "700177583ef1a82fd1d27d8e1518dce55fa62356ab049d5b0e5dce06d305b20a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R108_IVT_threshold20.npz": {
+    "size": 159082,
+    "mtime_ns": 1794859786660159700,
+    "sha256": "ac10582daf74b47091842db9b25b37eff329f53b1c9f9ef58fe3132ac63cb27c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R108_IVT_threshold40.npz": {
+    "size": 158891,
+    "mtime_ns": 1794859786959683800,
+    "sha256": "85745395d97851357084f8a1be310f9905f94d47aaa44e800c5e0ad195de9ec8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R108_IVT_min100.npz": {
+    "size": 158967,
+    "mtime_ns": 1794859787259139900,
+    "sha256": "eaf057b0f60cff5711b2943d0f21ca816b71230c6f2f5b0a05c8be770c47c875"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R108_IDT_one_degree.npz": {
+    "size": 1395,
+    "mtime_ns": 1794859787441380200,
+    "sha256": "08a627f6f87e9030b520983cc72cfe0fe83eb0c6b5e387e6850104a34e20b793"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part1_IS-R108_REMoDNaV_dynamic.npz": {
+    "size": 1915,
+    "mtime_ns": 1794859788021989100,
+    "sha256": "4bf62ca0e9dd8cb9011e08b545fb48603949df4a1a14e994fc51ace28928c980"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R080.npz": {
+    "size": 1392503,
+    "mtime_ns": 1794856635807231700,
+    "sha256": "95e9686db5ed0c65d01d177112b83f9025cb77ec853c26fa69a5ddd57b0a6d25"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Strict_IVT_default_conservative.npz": {
+    "size": 126901,
+    "mtime_ns": 1794856886859791100,
+    "sha256": "8a9e42eb155f1379ad80da02cf19805b4e3c9a4180d93da826fce90988309696"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Strict_IVT_no_merge.npz": {
+    "size": 127102,
+    "mtime_ns": 1794856887365154000,
+    "sha256": "98ff9705618473420a4981701dcb0903889c104c19f678516744198b59f09283"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Strict_IVT_threshold20.npz": {
+    "size": 127055,
+    "mtime_ns": 1794856887845072100,
+    "sha256": "c976f307e14bd61fb06cc1e63d1bbad74397935ea9d9461b33f4abc765c6d088"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Strict_IVT_threshold40.npz": {
+    "size": 126786,
+    "mtime_ns": 1794856888190516200,
+    "sha256": "a66272997b5d95169fbe400bdbe103d1135e9e6f2bd4f9658f447233b9143f24"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Strict_IVT_min100.npz": {
+    "size": 126887,
+    "mtime_ns": 1794856888562400600,
+    "sha256": "4437aed898ed4a18d6d1297d571736ee0c341b31bbecd3a8f0344e68bbc50232"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Strict_IDT_one_degree.npz": {
+    "size": 1387,
+    "mtime_ns": 1794856888708746100,
+    "sha256": "138794cd618b161de4dc53a1042c0ec5cc94a2d6df1e26c13e72b358b8370e14"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1776,
+    "mtime_ns": 1794856889190942000,
+    "sha256": "c5a0ed3c7d98d7b93fc195213556f96f43180ccc18ae52e5cf4510e6c366b96e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Flexible_IVT_default_conservative.npz": {
+    "size": 127349,
+    "mtime_ns": 1794856889604722600,
+    "sha256": "d359ab47b99b534f1ee6ad7e53c156f9659e692be095dc3f0e6ce9415f2ab63e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Flexible_IVT_no_merge.npz": {
+    "size": 127544,
+    "mtime_ns": 1794856890116384500,
+    "sha256": "40204b573a6cd394b4aa0ee4c22e7c93b2418de2a20dd23acc98c0e2648d92db"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Flexible_IVT_threshold20.npz": {
+    "size": 127497,
+    "mtime_ns": 1794856890608131400,
+    "sha256": "ac8073152d8fcedf6a5b59e45af20d7eb528546378c3f1c04a2f1c1183e9ad1d"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Flexible_IVT_threshold40.npz": {
+    "size": 127232,
+    "mtime_ns": 1794856890959378200,
+    "sha256": "75930d458b7097f79e6cf1c719ec27a5d8ab86fefe62fbdb4f8122ad6cd89577"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Flexible_IVT_min100.npz": {
+    "size": 127325,
+    "mtime_ns": 1794856891346749200,
+    "sha256": "ef8e5005868f20fcb23367e42ca1126a1c8177b037f2d32d93e4e11dbc11dcb8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Flexible_IDT_one_degree.npz": {
+    "size": 1387,
+    "mtime_ns": 1794856891494849800,
+    "sha256": "138794cd618b161de4dc53a1042c0ec5cc94a2d6df1e26c13e72b358b8370e14"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R080_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1776,
+    "mtime_ns": 1794856891987407400,
+    "sha256": "c5a0ed3c7d98d7b93fc195213556f96f43180ccc18ae52e5cf4510e6c366b96e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R080_IVT_default_conservative.npz": {
+    "size": 139805,
+    "mtime_ns": 1794859789834843700,
+    "sha256": "3b37f1f6b07d5478b261380872b53fa58b48f300348a1f666ea45b8c23288bf3"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R080_IVT_no_merge.npz": {
+    "size": 139991,
+    "mtime_ns": 1794859790485604200,
+    "sha256": "458c8a8d8d47557c20c054b413fb5b0a19048b8cf53477a562bc450442877053"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R080_IVT_threshold20.npz": {
+    "size": 139965,
+    "mtime_ns": 1794859791111416600,
+    "sha256": "2387e33e162a0145b837095eacdbe3290695a07022939669b5d564a73f8401d2"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R080_IVT_threshold40.npz": {
+    "size": 139735,
+    "mtime_ns": 1794859791636265600,
+    "sha256": "e048ee724822260bafad5d5a752c41881699d6c5710529aab7badf8ca22c03a3"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R080_IVT_min100.npz": {
+    "size": 139824,
+    "mtime_ns": 1794859792175675400,
+    "sha256": "bf2a04a9da0465a9144560d3be3ca38f972f77c2a17070509583fdf2c6f99f0b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R080_IDT_one_degree.npz": {
+    "size": 1501,
+    "mtime_ns": 1794859792374895100,
+    "sha256": "154c72bff3f0e27f60cc2b45f1108085e0299c30cb7b59c7bfa80701ed4fae09"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R080_REMoDNaV_dynamic.npz": {
+    "size": 1744,
+    "mtime_ns": 1794859792984759800,
+    "sha256": "82a4f712c7747c46479f5f3256e23f97ca7054d646df384efa7020e7978d32ae"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R107.npz": {
+    "size": 1553170,
+    "mtime_ns": 1794856636093840900,
+    "sha256": "8ace12797a2d0e290071e3be2b62c6943cf7336a05177b136147211815c53c7b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Strict_IVT_default_conservative.npz": {
+    "size": 150656,
+    "mtime_ns": 1794856893775692400,
+    "sha256": "e2ddce0e9f48b0484918e367e81d42b70863fc2d059d57865d7ec92f132444da"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Strict_IVT_no_merge.npz": {
+    "size": 150798,
+    "mtime_ns": 1794856894357907800,
+    "sha256": "aa13a0dbfad0f62ff84fff466b4a11c730ac9d69799dd27b5292bc6c9d24f031"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Strict_IVT_threshold20.npz": {
+    "size": 150814,
+    "mtime_ns": 1794856894914448600,
+    "sha256": "ba0cb50e28ffde526ffca8abeffeb46dd6d0506458b785daff04b007ade2b21c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Strict_IVT_threshold40.npz": {
+    "size": 150526,
+    "mtime_ns": 1794856895349172900,
+    "sha256": "84b4b0114196e02b915460451f8a104c80fadd6a6c94edd8feb042f8ea251b54"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Strict_IVT_min100.npz": {
+    "size": 150639,
+    "mtime_ns": 1794856895828581600,
+    "sha256": "1b7bedc9b1ecbfe1108c1f699417c5a46349111743cdccc82185e13873c396fd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Strict_IDT_one_degree.npz": {
+    "size": 1422,
+    "mtime_ns": 1794856896009902400,
+    "sha256": "961e3282fa57ff8fa0d42b256925f7d3e633233af16a1c788e10b2fdf48c1087"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1937,
+    "mtime_ns": 1794856896619076900,
+    "sha256": "adcaaf78aa156ae245c4a4d1db9a93710bbba32d4a8af99196fac0aa8a999b52"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Flexible_IVT_default_conservative.npz": {
+    "size": 150748,
+    "mtime_ns": 1794856897123526300,
+    "sha256": "d5b698776091c18a9a5f56a44baaa3b9762ed1f764b818606cde17e71300485a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Flexible_IVT_no_merge.npz": {
+    "size": 150897,
+    "mtime_ns": 1794856897720520400,
+    "sha256": "b1dd828f7fd71b35e017af159080b543ac4153de719ac69a231095ff4f7740df"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Flexible_IVT_threshold20.npz": {
+    "size": 150907,
+    "mtime_ns": 1794856898280475000,
+    "sha256": "dc4ad5c74da9a3684df376f4dd1e46953f05900ac51a957a7ef44e1941a1fecb"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Flexible_IVT_threshold40.npz": {
+    "size": 150620,
+    "mtime_ns": 1794856898709750500,
+    "sha256": "53dcc84961af8aada7ac2a0d36631f110d5a92059f92d6c4d8922d3d0895a7e6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Flexible_IVT_min100.npz": {
+    "size": 150733,
+    "mtime_ns": 1794856899180312500,
+    "sha256": "a11626b23e59cae548acbfe64ede3ba57ca1aa6d7105670f76d90675a86683ef"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Flexible_IDT_one_degree.npz": {
+    "size": 1422,
+    "mtime_ns": 1794856899366666800,
+    "sha256": "961e3282fa57ff8fa0d42b256925f7d3e633233af16a1c788e10b2fdf48c1087"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R107_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1937,
+    "mtime_ns": 1794856899995556300,
+    "sha256": "adcaaf78aa156ae245c4a4d1db9a93710bbba32d4a8af99196fac0aa8a999b52"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R107_IVT_default_conservative.npz": {
+    "size": 159425,
+    "mtime_ns": 1794859795005687400,
+    "sha256": "d6107975a07e3e6fe2429ae7f91f79ae537dcd9d2452e04198b5e8310c602116"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R107_IVT_no_merge.npz": {
+    "size": 159577,
+    "mtime_ns": 1794859795670499600,
+    "sha256": "70aa294e37bd7f3cfe521a1b57ada5d014d0bbd675d080b0396eeefdc8fe7087"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R107_IVT_threshold20.npz": {
+    "size": 159574,
+    "mtime_ns": 1794859796350759600,
+    "sha256": "9e2a441fb3129540b56e4eb44ebfd1b073162c51bf4936a1c7c78ada8ae6b5cd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R107_IVT_threshold40.npz": {
+    "size": 159321,
+    "mtime_ns": 1794859796899776400,
+    "sha256": "f90f4a43cde85267f61f72026024cf687d0ede65312e0d7ef5f1ec5d132fa850"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R107_IVT_min100.npz": {
+    "size": 159432,
+    "mtime_ns": 1794859797473101600,
+    "sha256": "b29d93db260df86b90704048307c29b72f40ce92d1647bc368a0b379b0ea904a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R107_IDT_one_degree.npz": {
+    "size": 1448,
+    "mtime_ns": 1794859797677871500,
+    "sha256": "1ce06d9649c2786d8866fe8accdb51d9e608a32c32557f480948972f29a7809b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R107_REMoDNaV_dynamic.npz": {
+    "size": 1950,
+    "mtime_ns": 1794859798356248500,
+    "sha256": "9becb7eff51b4eccdd9c87eb9c07b167b8c86f56a9af56026a88e86196a82aa6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R151.npz": {
+    "size": 1453908,
+    "mtime_ns": 1794856636360673300,
+    "sha256": "01e82d92d2bb8303e514e6f02f0611738e1ce6cd1128f6240b66236abc5b4198"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Strict_IVT_default_conservative.npz": {
+    "size": 139806,
+    "mtime_ns": 1794856901874512300,
+    "sha256": "035e1029c1cf8c04bc91baf72180e5e2b3afcfdc75ebd6fb50aecf5a7b5ffed9"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Strict_IVT_no_merge.npz": {
+    "size": 139939,
+    "mtime_ns": 1794856902322375500,
+    "sha256": "4cf99bab84132a09209f1954e0be91ea41df5440d50cdc3344d0fb5ed5ac41b3"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Strict_IVT_threshold20.npz": {
+    "size": 140012,
+    "mtime_ns": 1794856902756756600,
+    "sha256": "4f4ec2b835220af316d33cf13f2f23a998c3584c2bcdfb4ed7990c0e839c4e7a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Strict_IVT_threshold40.npz": {
+    "size": 139770,
+    "mtime_ns": 1794856903113626900,
+    "sha256": "bc42a1090e65ce31c8bd5f0c259a1f9efba98f0a39e0903b03c7a3c58954b94f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Strict_IVT_min100.npz": {
+    "size": 139799,
+    "mtime_ns": 1794856903471446100,
+    "sha256": "13cc43cb7aaa39fffa7e44872f174ec4d42125c538d94740d667304a4c13859a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Strict_IDT_one_degree.npz": {
+    "size": 1406,
+    "mtime_ns": 1794856903633475800,
+    "sha256": "34a54a9945b8e2aa22087be485d239935cab3ed8350732e074da8088de8be82e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1859,
+    "mtime_ns": 1794856904150724600,
+    "sha256": "ea56dbe3a8eabb24b30903ada493ddb151dd8eab7713374cf5619361a5659a2e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Flexible_IVT_default_conservative.npz": {
+    "size": 140199,
+    "mtime_ns": 1794856904546434500,
+    "sha256": "4bc257b0920ced77265b3e05ba7796dd398c001eaab8da94e75ac33e68011168"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Flexible_IVT_no_merge.npz": {
+    "size": 140329,
+    "mtime_ns": 1794856905010741300,
+    "sha256": "eb73003a93c8886a2b42432b0ad606101b32daa0b72e0f973f92b53f3a031385"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Flexible_IVT_threshold20.npz": {
+    "size": 140395,
+    "mtime_ns": 1794856905455136200,
+    "sha256": "f0178f09558bd4c1a62d70c58d0516fd4baefc6cbd271d266f88974aed4386bb"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Flexible_IVT_threshold40.npz": {
+    "size": 140160,
+    "mtime_ns": 1794856905818519000,
+    "sha256": "f1bb8d89ea930b08594e74be95bf106b736395f151c92111ab5dc82323e7ea70"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Flexible_IVT_min100.npz": {
+    "size": 140183,
+    "mtime_ns": 1794856906182313700,
+    "sha256": "65b134ad9faa5fa343bbfb16355c7fdacc79b4de1a45563bdb0e20ad30766bfc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Flexible_IDT_one_degree.npz": {
+    "size": 1406,
+    "mtime_ns": 1794856906338123200,
+    "sha256": "34a54a9945b8e2aa22087be485d239935cab3ed8350732e074da8088de8be82e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R151_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1859,
+    "mtime_ns": 1794856906859964800,
+    "sha256": "ea56dbe3a8eabb24b30903ada493ddb151dd8eab7713374cf5619361a5659a2e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R151_IVT_default_conservative.npz": {
+    "size": 147453,
+    "mtime_ns": 1794859800452198700,
+    "sha256": "84d9605e562d4a7f515655d1e1de54a241774cbb99d9405c3cb0e9b1afe35cf9"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R151_IVT_no_merge.npz": {
+    "size": 147586,
+    "mtime_ns": 1794859800996712300,
+    "sha256": "a191ef225481af53385b32c0f1ab20a06c1c300ef231edce9144bf50d4a33891"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R151_IVT_threshold20.npz": {
+    "size": 147592,
+    "mtime_ns": 1794859801534619600,
+    "sha256": "0d812cc3e9fde40caeef8545b94d348faddac18075ea073133bcfa6e59bf8cb9"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R151_IVT_threshold40.npz": {
+    "size": 147405,
+    "mtime_ns": 1794859802007775100,
+    "sha256": "1e85f98577e2820a04f2c08ec23f6033083ad0a073f2d4bdbeb0db216c092834"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R151_IVT_min100.npz": {
+    "size": 147457,
+    "mtime_ns": 1794859802470395400,
+    "sha256": "27e8997e6498b39fb80b5c9cf5b48d350be96edefdf796be8d570bcdd661d29b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R151_IDT_one_degree.npz": {
+    "size": 1469,
+    "mtime_ns": 1794859802659770200,
+    "sha256": "d52d539ea0d0360772bc6cd4a0036b882f5c4ebb1b010e562cc52d7b72e4919f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R151_REMoDNaV_dynamic.npz": {
+    "size": 1836,
+    "mtime_ns": 1794859803228709600,
+    "sha256": "178c0226d589d9cd9a12edaaafa27baf83dec7c70f752ae5549eb4d2256eea26"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R024.npz": {
+    "size": 1544530,
+    "mtime_ns": 1794856636647353400,
+    "sha256": "7ebe3c7371ce1a50b2f33762495a8a8eda922209cd635ccb2d1aebdb65868d8f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Strict_IVT_default_conservative.npz": {
+    "size": 141424,
+    "mtime_ns": 1794856908855859300,
+    "sha256": "716afb255e8610f15937aa43e0b952f694dd56d12c5c2550b9e85aac7677580a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Strict_IVT_no_merge.npz": {
+    "size": 141487,
+    "mtime_ns": 1794856909236490100,
+    "sha256": "dd0ea2faa71bd8c0afd58d126926c153a1342fc49ce32284c2e94f908c0c5377"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Strict_IVT_threshold20.npz": {
+    "size": 141691,
+    "mtime_ns": 1794856909664800200,
+    "sha256": "f0bc7b2174b9c71f864d23790577a946e27fd127207e8c6550bc08ca172ff3a6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Strict_IVT_threshold40.npz": {
+    "size": 141323,
+    "mtime_ns": 1794856909953023800,
+    "sha256": "7a250f0bc5240c4a1e1e1b78efe204f5cf80c8afe9308c480f1e901d43c0ec6c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Strict_IVT_min100.npz": {
+    "size": 141410,
+    "mtime_ns": 1794856910267343900,
+    "sha256": "4f0a99d526d1eb5373d7b86431ad896707bfdb5ad9bb393e0be3c8b2e780695f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Strict_IDT_one_degree.npz": {
+    "size": 1399,
+    "mtime_ns": 1794856910428458400,
+    "sha256": "70ea9e63e2a113d72b0518ca480c5250b42d0a59e58ff2831e9ef11ec5c324fc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1818,
+    "mtime_ns": 1794856910929067800,
+    "sha256": "ab86ec67b1d570319180c1416ccbb6b4f0244073a456efd5275d5823cb325f4a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Flexible_IVT_default_conservative.npz": {
+    "size": 141500,
+    "mtime_ns": 1794856911264853200,
+    "sha256": "e918232dfc414fd4c366a75d6a9788c6279a7b711ab2cb0827aa3a1224f10da3"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Flexible_IVT_no_merge.npz": {
+    "size": 141564,
+    "mtime_ns": 1794856911645469700,
+    "sha256": "01f1c761cffecd59caf607f89685e5507fddd780658369e84ea9d7529c8a5080"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Flexible_IVT_threshold20.npz": {
+    "size": 141767,
+    "mtime_ns": 1794856912057741000,
+    "sha256": "d85aab1987a3c8df8eb526bd7be2005275c84282d36b63680549aa006580648f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Flexible_IVT_threshold40.npz": {
+    "size": 141398,
+    "mtime_ns": 1794856912345525100,
+    "sha256": "2a7ebda98ed547f96a1c8e75946b54d71187d2cdf22b82612f31573279d3fd61"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Flexible_IVT_min100.npz": {
+    "size": 141485,
+    "mtime_ns": 1794856912661533000,
+    "sha256": "2a13846f364cf10e0c2362721fcfcc74aeefafee3718f7414aeccc7112e37e0b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Flexible_IDT_one_degree.npz": {
+    "size": 1399,
+    "mtime_ns": 1794856912823961400,
+    "sha256": "70ea9e63e2a113d72b0518ca480c5250b42d0a59e58ff2831e9ef11ec5c324fc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R024_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1818,
+    "mtime_ns": 1794856913310400400,
+    "sha256": "ab86ec67b1d570319180c1416ccbb6b4f0244073a456efd5275d5823cb325f4a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R024_IVT_default_conservative.npz": {
+    "size": 153683,
+    "mtime_ns": 1794859805568737700,
+    "sha256": "164b268ed0cbc9e145ba35369847087037db2451bf2eda00d7133ddc1dc3d6bd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R024_IVT_no_merge.npz": {
+    "size": 153774,
+    "mtime_ns": 1794859806106249100,
+    "sha256": "d3e7949af63032f898c0e01972750ac5e25569a6302708c1a32ffdd9f8c15e7b"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R024_IVT_threshold20.npz": {
+    "size": 153906,
+    "mtime_ns": 1794859806694305000,
+    "sha256": "231256311d1e06ef8495cdf4b94b13922642a31247a1254e278d033bb8a05b46"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R024_IVT_threshold40.npz": {
+    "size": 153623,
+    "mtime_ns": 1794859807159236900,
+    "sha256": "1084397cf47cfa6d1726d544094ab59b7ed9e882966d1db8b5774aa0b5a2e4c1"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R024_IVT_min100.npz": {
+    "size": 153691,
+    "mtime_ns": 1794859807627365000,
+    "sha256": "d26d10bb9392451fd57fa64d139d9a5cc15fe1ce79b57b34b3d97a2925f3f68a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R024_IDT_one_degree.npz": {
+    "size": 1467,
+    "mtime_ns": 1794859807817508300,
+    "sha256": "d693e7fb29101c296ed634c2f8851983cd38497744930436a0887e88eb64e705"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R024_REMoDNaV_dynamic.npz": {
+    "size": 1659,
+    "mtime_ns": 1794859808280651200,
+    "sha256": "8e607ee4cc633852205a9583a228ff8c9b1c531c11c79954e52b494b03169120"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R144.npz": {
+    "size": 1380246,
+    "mtime_ns": 1794856636900555100,
+    "sha256": "ad4db1c04250bfbc5e15f72b25f96c62253141bfadbca4ba05d5fc6244b95d83"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Strict_IVT_default_conservative.npz": {
+    "size": 128196,
+    "mtime_ns": 1794856916056088000,
+    "sha256": "65bdd2c2f7ac4015190b445b5da31b59c87dbd6428debef1b43a017d137859a8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Strict_IVT_no_merge.npz": {
+    "size": 128626,
+    "mtime_ns": 1794856917434131900,
+    "sha256": "b803aed58e0ae626cc65087416acd0e66ab7b91b185e2202293f84a99ac41b22"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Strict_IVT_threshold20.npz": {
+    "size": 128288,
+    "mtime_ns": 1794856918464749100,
+    "sha256": "90401f75a2ce6258a9c9dc3f0a7b63b3dbb2300d32ca533d1fcd01761774b529"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Strict_IVT_threshold40.npz": {
+    "size": 127945,
+    "mtime_ns": 1794856919225393500,
+    "sha256": "6eb9e94f2a7b24f8110f7613a666d8b3e29cbd0b3fac92093443640a894f578e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Strict_IVT_min100.npz": {
+    "size": 128166,
+    "mtime_ns": 1794856920168742800,
+    "sha256": "874c6f04b584126c310098f10eda70dcb1552bf0fe0b7a3427d8200232a97ea2"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Strict_IDT_one_degree.npz": {
+    "size": 1238,
+    "mtime_ns": 1794856920318417300,
+    "sha256": "3856e16bb96c2dc8368843c87d203670ec210f3efbf142e07101bc57b2976a0c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1744,
+    "mtime_ns": 1794856920857625200,
+    "sha256": "38c03e9241ff4967154a374979d7d163f4d4a27c45bfee141a69cdfa5c6a3183"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Flexible_IVT_default_conservative.npz": {
+    "size": 128196,
+    "mtime_ns": 1794856921825626800,
+    "sha256": "65bdd2c2f7ac4015190b445b5da31b59c87dbd6428debef1b43a017d137859a8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Flexible_IVT_no_merge.npz": {
+    "size": 128626,
+    "mtime_ns": 1794856923224071800,
+    "sha256": "b803aed58e0ae626cc65087416acd0e66ab7b91b185e2202293f84a99ac41b22"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Flexible_IVT_threshold20.npz": {
+    "size": 128288,
+    "mtime_ns": 1794856924254368400,
+    "sha256": "90401f75a2ce6258a9c9dc3f0a7b63b3dbb2300d32ca533d1fcd01761774b529"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Flexible_IVT_threshold40.npz": {
+    "size": 127945,
+    "mtime_ns": 1794856925007594000,
+    "sha256": "6eb9e94f2a7b24f8110f7613a666d8b3e29cbd0b3fac92093443640a894f578e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Flexible_IVT_min100.npz": {
+    "size": 128166,
+    "mtime_ns": 1794856925939808400,
+    "sha256": "874c6f04b584126c310098f10eda70dcb1552bf0fe0b7a3427d8200232a97ea2"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Flexible_IDT_one_degree.npz": {
+    "size": 1238,
+    "mtime_ns": 1794856926086385000,
+    "sha256": "3856e16bb96c2dc8368843c87d203670ec210f3efbf142e07101bc57b2976a0c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R144_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1744,
+    "mtime_ns": 1794856926622792300,
+    "sha256": "38c03e9241ff4967154a374979d7d163f4d4a27c45bfee141a69cdfa5c6a3183"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R144_IVT_default_conservative.npz": {
+    "size": 147223,
+    "mtime_ns": 1794859811399219900,
+    "sha256": "d8a21f690eb1bd4115a344f497db34c66957d0cd3dd727cbff5f99ad1d021cdd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R144_IVT_no_merge.npz": {
+    "size": 147658,
+    "mtime_ns": 1794859812854504500,
+    "sha256": "469c6ff000be8c0efd7457b9f67c33d59e18fcee41e324d8173eada01a324de8"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R144_IVT_threshold20.npz": {
+    "size": 147305,
+    "mtime_ns": 1794859813961611700,
+    "sha256": "44772d72b87d3cc39a045a1049bf66e58c8170335885f7669f67ed711e93f1bd"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R144_IVT_threshold40.npz": {
+    "size": 146981,
+    "mtime_ns": 1794859814823254100,
+    "sha256": "ec0f57f3772e45d185a98fc8aa5dc663d6e85e8b1f78d5d404d6b7ee00a6766f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R144_IVT_min100.npz": {
+    "size": 147215,
+    "mtime_ns": 1794859815836062200,
+    "sha256": "ab168a10954c64b9baa1e41ff033e67c5c4fe8da8ed34e6150e8642fe7d39ee1"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R144_IDT_one_degree.npz": {
+    "size": 1362,
+    "mtime_ns": 1794859816079520900,
+    "sha256": "a365f7396f730495eb36bd4e64e58d4ffba98d9b6b13f02502b7d0193294ff39"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R144_REMoDNaV_dynamic.npz": {
+    "size": 1443,
+    "mtime_ns": 1794859816595016900,
+    "sha256": "b03c4ee8c3df703e0f1eb1620e55bef25b283ea39d48d40273fcab39224a6140"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R244.npz": {
+    "size": 1330659,
+    "mtime_ns": 1794856637169654900,
+    "sha256": "bf16cd127d74f106524c33ab97437eed2aacc7a896b7b56ac1d94d59d53631f0"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Strict_IVT_default_conservative.npz": {
+    "size": 57873,
+    "mtime_ns": 1794856928685920100,
+    "sha256": "b978429480bbfe2179a6b03bee40357e81df2990df2d135cf9dbf43e432d3415"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Strict_IVT_no_merge.npz": {
+    "size": 58045,
+    "mtime_ns": 1794856928845715700,
+    "sha256": "c5b75fc6b6416d6d56186c3fb8220465eaa46cfb7677e3fa64a342632f0b0196"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Strict_IVT_threshold20.npz": {
+    "size": 57944,
+    "mtime_ns": 1794856928979624900,
+    "sha256": "087cf1b09eae8acbf6f1504a93269848cfa104f8b3845d46d90d1f719b1ee464"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Strict_IVT_threshold40.npz": {
+    "size": 57802,
+    "mtime_ns": 1794856929075580400,
+    "sha256": "864ce33292a26f54ce75dd265cabd1c8347abc3a4c0537b7e53b4bdb7de14558"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Strict_IVT_min100.npz": {
+    "size": 57871,
+    "mtime_ns": 1794856929182814300,
+    "sha256": "4496cda993d9730c632d71ecbbf0079a667d1f6789a3f7dc030e72e3f3286dbe"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Strict_IDT_one_degree.npz": {
+    "size": 1079,
+    "mtime_ns": 1794856929234584600,
+    "sha256": "5c8605b01b4389110968f45cdf61ca44b5a3ce41964f33920051c0bddb372c42"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1260,
+    "mtime_ns": 1794856929398381200,
+    "sha256": "7166d2fdc264ed7b80396eb5fa5818136195d28d8a7e1a1e3a1eac29dcc4e91e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Flexible_IVT_default_conservative.npz": {
+    "size": 67205,
+    "mtime_ns": 1794856929540227000,
+    "sha256": "bc8f1b6e3bdf571c4f4233421c5d8b8d9bdb495b8181284753d88a74925ed884"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Flexible_IVT_no_merge.npz": {
+    "size": 67380,
+    "mtime_ns": 1794856929715365400,
+    "sha256": "0766023f8fe050b89956394d7d3babb5516ca6214bf9eaf0fc36e7c633de369a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Flexible_IVT_threshold20.npz": {
+    "size": 67304,
+    "mtime_ns": 1794856929876715300,
+    "sha256": "06c3ea7b1538ad68ad19034ddfc59a4e306e0fb687e2b2213a08cde8fa31d887"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Flexible_IVT_threshold40.npz": {
+    "size": 67114,
+    "mtime_ns": 1794856929983843300,
+    "sha256": "093d7f2e1a846ed17412366e1ee17ee39f6bfa7f3a625d8687c8aab34ed4a7b5"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Flexible_IVT_min100.npz": {
+    "size": 67196,
+    "mtime_ns": 1794856930105058200,
+    "sha256": "6d36f586402be93a278011c3e071c9ab6f7a5b52de9a7a83cc94e6108e0643a7"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Flexible_IDT_one_degree.npz": {
+    "size": 1115,
+    "mtime_ns": 1794856930165425900,
+    "sha256": "155f32590f0f48e0ccd51f248212b7495dfc9c3ed78b006308716e7103465e51"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R244_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1327,
+    "mtime_ns": 1794856930349144600,
+    "sha256": "c7117d067be8fafd92a3122c30e593f2cf08ce2df9798016703a9d251a6bacdc"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R244_IVT_default_conservative.npz": {
+    "size": 139279,
+    "mtime_ns": 1794859819142790600,
+    "sha256": "ec7a6c1aa0d819d0115d7a4e1aaf20af8d790797be8fcc8971a8e4a5fbb43a03"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R244_IVT_no_merge.npz": {
+    "size": 139584,
+    "mtime_ns": 1794859819538428400,
+    "sha256": "b75d00b09ebda99d7be0217adfc9d75714b26a136996aea7e7e3a5da66b432e2"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R244_IVT_threshold20.npz": {
+    "size": 139414,
+    "mtime_ns": 1794859819862039200,
+    "sha256": "a59d5c12db1c64fc50e73f481d9c826ee3e7c65baf90c61b429670ebd988beac"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R244_IVT_threshold40.npz": {
+    "size": 139119,
+    "mtime_ns": 1794859820103137800,
+    "sha256": "a031959a61913b97e69bb19ba02b26c87376e6ecac6bf7e01fdcbbcd0cc65f16"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R244_IVT_min100.npz": {
+    "size": 139274,
+    "mtime_ns": 1794859820366466500,
+    "sha256": "b51016405fdcbdd8271ff0f2890310736a851aa27130aaaa8ecb42a920dede8f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R244_IDT_one_degree.npz": {
+    "size": 1413,
+    "mtime_ns": 1794859820561262500,
+    "sha256": "a2b01a74b4821e2c6d49b7a3f7af2c0aa8257d6bf441436ee33b526cf6a71a9a"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R244_REMoDNaV_dynamic.npz": {
+    "size": 1677,
+    "mtime_ns": 1794859820977320000,
+    "sha256": "851ddcfdc2274a39d9b825daabc98bd377a842b4bb1d71faac219824337ced68"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/Part2_IS-R262.npz": {
+    "size": 1192643,
+    "mtime_ns": 1794856637426765800,
+    "sha256": "4cdf39cc24f94251cba6eafe5b704fbe787b0dd29faf2ef01e34a090d2b8eb86"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Strict_IVT_default_conservative.npz": {
+    "size": 92894,
+    "mtime_ns": 1794856932593272600,
+    "sha256": "1cbf7ba2726cbb9a1d6261dc981e4989c850eeff09e05dd3a276cfa7fb8fa34e"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Strict_IVT_no_merge.npz": {
+    "size": 92978,
+    "mtime_ns": 1794856932832173100,
+    "sha256": "6e670b9c069e6bc92f71805744f76b98edd6528b0bc73c81887504845aedc2a3"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Strict_IVT_threshold20.npz": {
+    "size": 92958,
+    "mtime_ns": 1794856933046691400,
+    "sha256": "a4b2e4ca594006d9e5f3dbd418fd16580c1fe767230ef2258116d0fe5ed9832c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Strict_IVT_threshold40.npz": {
+    "size": 92851,
+    "mtime_ns": 1794856933227191300,
+    "sha256": "65594579e4ceccf46c5b1e448b3feb5edc9ea9228426f8b6f42f144f9ddf76d7"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Strict_IVT_min100.npz": {
+    "size": 92859,
+    "mtime_ns": 1794856933415395600,
+    "sha256": "3ad46e0a7034865974f2d3ce851895a01bd7cd0b1468e3abbe3415c490d40490"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Strict_IDT_one_degree.npz": {
+    "size": 1246,
+    "mtime_ns": 1794856933518833600,
+    "sha256": "d1a0e9ee3d117bb7c6641f234a1b2a7ed73ff604d9c185fe2a2af5bd1ad8a147"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Strict_REMoDNaV_dynamic.npz": {
+    "size": 1583,
+    "mtime_ns": 1794856933834370800,
+    "sha256": "47cdf70721e0a2243a7d09df2b66df98f5e75f3c06bcc56b88b8e0b73991e617"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Flexible_IVT_default_conservative.npz": {
+    "size": 93438,
+    "mtime_ns": 1794856934048064600,
+    "sha256": "f58136e52edbb01519a7a7623eb07b8ef81c2806f2bc2aebfd54822d64c49bad"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Flexible_IVT_no_merge.npz": {
+    "size": 93523,
+    "mtime_ns": 1794856934275758800,
+    "sha256": "af302c104f99420c16d7a6fcd2b4a8fa9f3b6608c9dc77af3d397cf44c743f16"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Flexible_IVT_threshold20.npz": {
+    "size": 93504,
+    "mtime_ns": 1794856934495172500,
+    "sha256": "819cfe3974f0b6879947afa732d0d12d437cbf9c52e22aceec646226fc97e256"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Flexible_IVT_threshold40.npz": {
+    "size": 93390,
+    "mtime_ns": 1794856934678043900,
+    "sha256": "bbb307d3783dd77b6cdfcd55f36211ceee43b4547dce37843fa6150810d50464"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Flexible_IVT_min100.npz": {
+    "size": 93404,
+    "mtime_ns": 1794856934875004300,
+    "sha256": "62898c783486435d6a5cc01397f92107157b354536b3f8d5e1706415e3c9b0fa"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Flexible_IDT_one_degree.npz": {
+    "size": 1246,
+    "mtime_ns": 1794856934977957900,
+    "sha256": "d1a0e9ee3d117bb7c6641f234a1b2a7ed73ff604d9c185fe2a2af5bd1ad8a147"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_predictions/Part2_IS-R262_Flexible_REMoDNaV_dynamic.npz": {
+    "size": 1583,
+    "mtime_ns": 1794856935291714000,
+    "sha256": "47cdf70721e0a2243a7d09df2b66df98f5e75f3c06bcc56b88b8e0b73991e617"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R262_IVT_default_conservative.npz": {
+    "size": 116560,
+    "mtime_ns": 1794859823738127900,
+    "sha256": "036e34630c7f2d803c48e99da225a5f6dc80104ba046ffadd6116839c0bca6d9"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R262_IVT_no_merge.npz": {
+    "size": 116668,
+    "mtime_ns": 1794859824183884600,
+    "sha256": "a2f1cd89eb026b9cf6ec71b565294a85c426b531283ec92af2a71e50e266f810"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R262_IVT_threshold20.npz": {
+    "size": 116579,
+    "mtime_ns": 1794859824615825600,
+    "sha256": "4374e2f251f5c34e8f26a2a7ffbe1b4916b9ef0ce7652934b0246a63b4dc90d3"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R262_IVT_threshold40.npz": {
+    "size": 116511,
+    "mtime_ns": 1794859825043748100,
+    "sha256": "c32a2d07175cc355ea964147be3617455aeae13b02a0e63777f42708f653f929"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R262_IVT_min100.npz": {
+    "size": 116574,
+    "mtime_ns": 1794859825456404800,
+    "sha256": "8ef3302bf2bef6eb784b01f2b6b3bc7cec779fe0272e87572b82dfb88a925cc9"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R262_IDT_one_degree.npz": {
+    "size": 1376,
+    "mtime_ns": 1794859825690205300,
+    "sha256": "5d1355ff05457dae5e0c6412f97e998a448f7d7066b4a6124d7d147a28876a6c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered/reference_predictions/Part2_IS-R262_REMoDNaV_dynamic.npz": {
+    "size": 1689,
+    "mtime_ns": 1794859826495659700,
+    "sha256": "5fc7a01684caf660dd2ee24d59507879049beefa674f17140ffc02a7f038ad20"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/reference_duration_set_comparison.parquet": {
+    "size": 10084,
+    "mtime_ns": 1794857594022648300,
+    "sha256": "1e6b5d263d034daf371d05371b4f9358471402f8afcc06247b834c7aa55473d0"
+  }
+}

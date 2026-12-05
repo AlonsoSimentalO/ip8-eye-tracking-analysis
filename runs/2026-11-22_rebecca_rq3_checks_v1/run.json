@@ -1,0 +1,15 @@
+{
+  "study": "all",
+  "command": "repository-checks",
+  "status": "complete",
+  "package_sha256": "ee4940b36a9b3416bd74f3420a83b318ae751fda077d23b4a201163fadc7748c",
+  "started_utc": "2026-11-22T18:14:20.857979+00:00",
+  "result": {
+    "passed": true,
+    "tests": 101
+  },
+  "completed_utc": "2026-11-22T18:14:24.717667+00:00",
+  "outputs": {
+    "test_results.json": "9c4dc3bb5b39064685dab7dbd8a4f6f9588cabbd1835dbf8eee3b4ba3d3ed32c"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "study": "ismini",
+  "command": "ismini-rq3-phase3",
+  "status": "complete",
+  "package_sha256": "980bca948c1cebe54c83017ebd453efb9d208256552b7c7c7916d5ccf1048a2f",
+  "started_utc": "2026-11-22T16:31:00.324621+00:00",
+  "result": {
+    "primary_rows": 80,
+    "primary_estimates": 78,
+    "total_result_rows": 360
+  },
+  "completed_utc": "2026-11-22T16:31:05.062260+00:00",
+  "outputs": {
+    "associations.csv": "693d809573d350843f28132cd02d2c710a73b052f125caccae4eff04bc3bfb7a",
+    "associations.parquet": "e60eec8955ef4ad9ec6ab70ad3450fec0d0bddd230f1629e84e3a8dd91cdcbfd",
+    "figures/01_episode_feature_effects.pdf": "d8d4564b02f9ebb3f13c7fe778a6588359ab866b9528064c8573c943ce8e30bc",
+    "figures/01_episode_feature_effects.png": "172c326fa73ccd306011bcba548c3bcbe6020b982950d7cef091f247bcbd4b71",
+    "figures/01_episode_feature_effects.svg": "5cd90aebd1648420bc46f7f3eb024514022ebbd89a7b2484aada7a128573100e",
+    "figures/02_P1M_aoi_effects.pdf": "9cc649044839e24f77b4e0f335550aa839230753fe1ede41ee7f70719c85a9a8",
+    "figures/02_P1M_aoi_effects.png": "ea31e33c19a3759132f71df394764b54a3b2597b3eca9b6d57d333be9c3973b0",
+    "figures/02_P1M_aoi_effects.svg": "fc4f82ed11e6064e60e2eb63554adda033bb2eb36c036cc971efcf07aae4ebd8",
+    "figures/03_P2M_aoi_effects.pdf": "71c4879e0c48c41929b224771d95dd9e73b36f82486095484d2ecaa861ba8aea",
+    "figures/03_P2M_aoi_effects.png": "bdd5c7b65e789da38e2de71a950f81d60194feab7e9e135d8a95d5ec7f6d5415",
+    "figures/03_P2M_aoi_effects.svg": "b239ad32bc33ab1273b1a74fb782bf66ec230699a36163e46a1d5563b1c654c3",
+    "observed_fitted_cells.csv": "0894e7340772bc94c9724cccb307c44e57df8f2f3e9d52f220fd5a6bfed37e58",
+    "observed_fitted_cells.parquet": "b0fb27501bb04fa20a14a71573daa44fc1b4494305053f4cdb00900197179d5d",
+    "primary_associations.csv": "86ad474f4511917317dd0246ca5a9c302076b650e0907e33af24c75ced8e5af8",
+    "primary_associations.parquet": "b3af01d764f08426d4ffe2e3e928c2bfd057606345285edb785fff86b592342e",
+    "protocol.json": "15ddd3778528be0cde2d6f6150c8cd0969fe17ac46a223d724dd77713b356b0d",
+    "sources.json": "d15af2444d9e4081f0735415ec0410ba57556cafa5253d47f096f031a5c34723"
+  }
+}

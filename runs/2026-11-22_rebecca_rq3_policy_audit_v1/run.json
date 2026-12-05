@@ -1,0 +1,27 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-quality-audit",
+  "status": "complete",
+  "package_sha256": "d59ef70201a75efae2a0c4e194672a54269fb08ab19c3254b2215d0da76e4df7",
+  "started_utc": "2026-11-22T18:28:00.031605+00:00",
+  "result": {
+    "paired": 236,
+    "membership": {
+      "both": 195,
+      "neither": 29,
+      "flexible_only": 12
+    }
+  },
+  "completed_utc": "2026-11-22T18:28:00.139604+00:00",
+  "outputs": {
+    "coverage.csv": "c7b3d25a05e857060b19776cc54124a394772ec28200edc8e2fa6f96362cdb0e",
+    "coverage.parquet": "00b96d56f9068575e10d0342d6c2c4992c92c07a5e7d00d215bb379506ef086c",
+    "paired_measurement_deltas.csv": "a8c6a04a45bb8a79974bfcefe90cb556b261d59c717d222e9311c9a0ae37c5a8",
+    "paired_measurement_deltas.parquet": "26ccc05dd8f584c334f16a930329d4b4d383818cab91b9dc6dc7883cf8f6988e",
+    "paired_policy.csv": "c8cbdc47228e1b5df60015a90cb7396587141a3b72894201c52d70b42e40e566",
+    "paired_policy.parquet": "539b364ff48557670c5f0894398d05dab28706aeff33a63ea19005a17adb25af",
+    "quality_composition.csv": "5088762fc9a52eb81a8c91b9bf252d8fcdc2f6a856fbffad1f3c427bd01c1401",
+    "quality_composition.parquet": "bcecf31679f4ce4d0142e23a0b0c40a8a5df705a840150bc30995a8d228050df",
+    "source.json": "bf72d83d0595b16e874cb3dc4cb19589071da7cf9ebc26ef876a80b5f4ce6026"
+  }
+}

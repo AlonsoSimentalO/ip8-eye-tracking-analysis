@@ -1,0 +1,34 @@
+{
+  "study": "ismini",
+  "command": "aoi-phase4-verification",
+  "status": "complete",
+  "package_sha256": "b80f55887f0ec643fccbe7cb4e85b94375faf22337d3041be2f0da87255342ed",
+  "started_utc": "2026-11-21T18:48:24.872123+00:00",
+  "result": {
+    "passed": true,
+    "sealed_files": 191,
+    "masks": 161,
+    "dwell_rows": 5474,
+    "maximum_absolute_accounting_error": 2.220446049250313e-16,
+    "zero_offset_route_checks": 322
+  },
+  "completed_utc": "2026-11-21T18:48:31.073149+00:00",
+  "outputs": {
+    "C0011_episode_walkthrough.csv": "237f2ca728ab5b2f29b7a9ef0e6d8c5cb5b3e4467816e669c9583fed71045c82",
+    "C0011_episode_walkthrough.parquet": "fdf6e3c6edae9c49e1298aaa427d69f9bb0908ef222c580d839afb3f3334b6d7",
+    "figures/participant_chronology.pdf": "9d05a68bb7083052d94e701966fb7d641a5828be03ea0ae3e3bfe978b8bca6ae",
+    "figures/participant_chronology.png": "4be63277db4a4ecbb38524f582619165c8f5d4618fa7ab7df0bfc5cd1b2f734e",
+    "figures/participant_chronology.svg": "1fd2973065365a497276d82496254973d43527656e981d13b31a848908bf2b88",
+    "figures/terminal_tail_exception.pdf": "97961bef2d1273a5d4b23a3a9f0131c237accd0a7d73a006efb676769b29020e",
+    "figures/terminal_tail_exception.png": "1be245b17cfe2b00ca69ca56c8150e2af8768bf62a798d930156742aaeca36d6",
+    "figures/terminal_tail_exception.svg": "ef5f0761bb99fa4a705461a176b25e019533e3b44835887b2f0676c23da8e36e",
+    "README.md": "4e5484bc1bbfc322aac275764080c4265b50ce02c17b476b5dd09ac5a7f3439b",
+    "route_terminal_hold_summary.csv": "669ca05f1f136305e8a39504b7fcb48edd0853ea747ed14127e213b518e8956d",
+    "route_terminal_hold_summary.parquet": "0393bd780a498d38c7c2508cc645f11b048767c85ffe6903023012f8a80363a1",
+    "terminal_geometry_hold.csv": "32c5a18893239450f2bab90bad7cdf125dc2e17bb82c07bb5dcfa3642ba4986f",
+    "terminal_geometry_hold.parquet": "19cd4e57df2affa0d2363673f828277c80e7549201281923985bd1c19fc7f860",
+    "terminal_tail_exception.csv": "b850bbd29578d6351068bd9d038e3ccf0b5c7c620f871a9397b32353f8b9f42d",
+    "terminal_tail_exception.parquet": "9bf6e45890e52a8a65325396cd9354466193224dac383c022d077c52f8181bce",
+    "verification.json": "ad8611d5f8f6aa78d1e7cc7e9adbef3eaa4972fb70a1122dfce5c19bec4d41cb"
+  }
+}

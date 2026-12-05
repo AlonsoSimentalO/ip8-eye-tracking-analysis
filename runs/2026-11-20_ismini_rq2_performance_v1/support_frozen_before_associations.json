@@ -1,0 +1,9 @@
+{
+  "support_tables_sha256": {
+    "Strict": "cbb8ce60cf34c01d93b264f7fa1b8acf2d386bc545bc57b87fc9bdb3932d1ec9",
+    "Flexible": "5a180fd127195ec61441d9656b2c6e05a9b61fb9177ca46955a8189d51fd4960"
+  },
+  "common_episode_count": 226,
+  "minimum_each_age": 3,
+  "policy": "Minimal local redundancy display only. All eligible episodes used; no gaze-dependent threshold."
+}

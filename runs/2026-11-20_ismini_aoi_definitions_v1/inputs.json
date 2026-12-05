@@ -1,0 +1,52 @@
+{
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery/all_movie_interval_linkage.parquet": {
+    "size": 61310,
+    "mtime_ns": 1795098468280614200,
+    "sha256": "f14a8a0a3c8c058ee373e23522c1e616edac37b9a0f299d78615a34ddcec9a55"
+  },
+  "runs/2026-11-19_ismini_rq1_consolidation_v2/imagery/movie_probes.parquet": {
+    "size": 2634,
+    "mtime_ns": 1795098469045199200,
+    "sha256": "39fb92d3c6eeb8ba122b76a8acb5d20540fe337956220de00264d38b4b7db702"
+  },
+  "Ismini/data/P1M_All_AOIs_3Part1_DE.txt": {
+    "size": 498928,
+    "mtime_ns": 1604723102000000000,
+    "sha256": "239cef589aae24caa68fe399e648c220fd82e32a10613540b9c282306166bba8"
+  },
+  "Ismini/data/ismini_original_data/Movies/6d63eda6-9034-4ae9-987a-0f486135670f.avi": {
+    "size": 91992494,
+    "mtime_ns": 1461662960000000000,
+    "sha256": "f7a9d00875b7785f5baaa044457eb7b0adef60d07c953c1cf0d3071e4251cb22"
+  },
+  "Ismini/data/P2M_All_AOIs.txt": {
+    "size": 429415,
+    "mtime_ns": 1616557476687055100,
+    "sha256": "f0de28cf565aa8acc5260dfbd19c676ffdc138297f80b263775ed000fbd8067c"
+  },
+  "Ismini/data/ismini_original_data/Movies/3e6db312-06e1-456c-9805-7c581e384a9a.avi": {
+    "size": 83712814,
+    "mtime_ns": 1461662968000000000,
+    "sha256": "03acdd61a1a705944c597164ee410e141286aa008779ad156ea46ff6be6f218c"
+  },
+  "Ismini/data/AOI_Stats_03_P1_DE.txt": {
+    "size": 16718,
+    "mtime_ns": 1604825036000000000,
+    "sha256": "7986b9ca6b8ee64223064ee8077c950e610583d6a997acd32e10418fb5a8c48c"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2/references/reference_manifest.json": {
+    "size": 9859,
+    "mtime_ns": 1794856637427766400,
+    "sha256": "d973311a1f9bcb793130d328ef23a87ea53e9c9435c7a264c41c0e2020f5f99b"
+  },
+  "Ismini/data/ismini_original_data/database.db3": {
+    "size": 300561408,
+    "mtime_ns": 1790951937911804300,
+    "sha256": "df3a207ad0b4988da660e6474044fbd826d37aa9c3ad967e344dba540730020d"
+  },
+  "configs/tools.local.json": {
+    "size": 224,
+    "mtime_ns": 1794000632146083200,
+    "sha256": "93eefbc368b505aec307689c977f1539ab46c3ed681cb6cfc8eb896ff09715e4"
+  }
+}

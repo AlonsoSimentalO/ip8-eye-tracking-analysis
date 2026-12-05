@@ -1,0 +1,9 @@
+{
+  "all_pupil_episode_and_bin_counts_reconciled": true,
+  "K_pair_and_bin_calculations_reproduced": true,
+  "figure_examples": {
+    "Ismini historical Excel pilot": "Part2_IS-R080",
+    "Rebecca centroid-based candidate": "RE-R036-I005"
+  },
+  "matched_comparisons": 4
+}

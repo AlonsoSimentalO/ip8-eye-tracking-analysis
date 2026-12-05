@@ -1,0 +1,103 @@
+{
+  "selection": "min, lower-middle, max recording-level code0-any availability among strict mapped valid recordings containing three actual movie intervals; first movie window only",
+  "eligible_recordings": 161,
+  "examples": [
+    {
+      "example": "low",
+      "recording_id": "65c485c5-7898-42cf-ab80-3132e7e8cba3",
+      "study_code": "Y30",
+      "phase": "Part1",
+      "selection_recording_code0_any_pct": 17.168758073445286,
+      "movie": {
+        "media_interval_id": "1ffd11b7-fa5c-462f-8226-779fb375598f",
+        "recording_id": "65c485c5-7898-42cf-ab80-3132e7e8cba3",
+        "db_media_start": 19909516044,
+        "db_media_stop": 19999274201,
+        "media_x_px": -320,
+        "media_y_px": -180,
+        "media_width_px": 1920,
+        "media_height_px": 1080,
+        "stimulus": "P2R.avi",
+        "route_code": "P2",
+        "condition_code": "R",
+        "start_us": 25150321,
+        "stop_us": 114908478,
+        "recovered_samples": 26933
+      },
+      "geometry": {
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.00146484375,
+        "display_width_px": 1280,
+        "display_height_px": 720
+      },
+      "samples": 26933,
+      "output": "low.npz",
+      "source_unchanged": true
+    },
+    {
+      "example": "middle",
+      "recording_id": "1438ca30-04da-4a88-bccd-0ce05b57bb34",
+      "study_code": "Y37",
+      "phase": "Part1",
+      "selection_recording_code0_any_pct": 80.59158736267581,
+      "movie": {
+        "media_interval_id": "cfe8d828-6df6-43c1-9429-caf855342eec",
+        "recording_id": "1438ca30-04da-4a88-bccd-0ce05b57bb34",
+        "db_media_start": 95125595092,
+        "db_media_stop": 95214635989,
+        "media_x_px": -320,
+        "media_y_px": -180,
+        "media_width_px": 1920,
+        "media_height_px": 1080,
+        "stimulus": "P2A.avi",
+        "route_code": "P2",
+        "condition_code": "A",
+        "start_us": 25472173,
+        "stop_us": 114513070,
+        "recovered_samples": 26717
+      },
+      "geometry": {
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0,
+        "display_width_px": 1280,
+        "display_height_px": 720
+      },
+      "samples": 26717,
+      "output": "middle.npz",
+      "source_unchanged": true
+    },
+    {
+      "example": "high",
+      "recording_id": "b3ebd5c8-861a-43ae-9cb5-cf1bed9abaa3",
+      "study_code": "Y42",
+      "phase": "Part2",
+      "selection_recording_code0_any_pct": 98.96943954058958,
+      "movie": {
+        "media_interval_id": "3d6628c2-33d5-4b17-ba9b-5ffbea22505c",
+        "recording_id": "b3ebd5c8-861a-43ae-9cb5-cf1bed9abaa3",
+        "db_media_start": 4215946906,
+        "db_media_stop": 4305505835,
+        "media_x_px": -320,
+        "media_y_px": -180,
+        "media_width_px": 1920,
+        "media_height_px": 1080,
+        "stimulus": "P1R.avi",
+        "route_code": "P1",
+        "condition_code": "R",
+        "start_us": 7476979,
+        "stop_us": 97035908,
+        "recovered_samples": 26872
+      },
+      "geometry": {
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1344.9986572265625,
+        "display_width_px": 1280,
+        "display_height_px": 720
+      },
+      "samples": 26872,
+      "output": "high.npz",
+      "source_unchanged": true
+    }
+  ],
+  "scope": "illustrative, not a representative probability sample; no original data modified"
+}

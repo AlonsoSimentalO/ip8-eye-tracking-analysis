@@ -1,0 +1,13 @@
+{
+  "version": "Flexible",
+  "eligible_10_episodes": 272,
+  "eligible_10_people": 73,
+  "eligible_20_episodes": 238,
+  "eligible_20_people": 69,
+  "common_10_20_episodes": 238,
+  "median_abs_resolution_change": 0.008598415423757791,
+  "max_abs_resolution_change": 0.04103947971757718,
+  "primary_M3_estimator": "MixedLM_REML_random_intercept_Wald_normal",
+  "fallback_models": 1,
+  "models_estimated": 10
+}

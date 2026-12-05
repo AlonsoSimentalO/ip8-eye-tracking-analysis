@@ -1,0 +1,87 @@
+{
+  "policy": {
+    "date": "2026-11-19",
+    "scope": "Phase5 v3 mean fixation duration admission audit; models are conditional on the measurement gate",
+    "reference_run": "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2",
+    "raw_reference_run": "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2_unfiltered",
+    "phase4": "runs/2026-11-15_ismini_rq1_phase4_v2",
+    "detector_config": "configs/studies/ismini_rq1_events.json",
+    "candidate": "IVT_default_conservative",
+    "endpoint": "Unweighted arithmetic mean of complete fixation-event durations per observed segment, milliseconds; one event contributes once",
+    "admission_targets": {
+      "median_absolute_relative_error_percent": 10,
+      "maximum_absolute_relative_error_percent": 20,
+      "median_absolute_error_ms": 20,
+      "maximum_absolute_error_ms": 40,
+      "matched_median_absolute_duration_error_ms": 20
+    },
+    "target_rationale": "Pragmatic prospective engineering tolerances for an approximately 200-300 ms aggregate: typical error <=10% and <=20 ms, no segment >20% or >40 ms. Not published universal cutoffs, not hypothesis-test thresholds, and not adjusted to obtain admission. Previous event-equivalence targets remain unchanged and failed.",
+    "decision": "Require both code-0 and code-0+1 candidate input views to pass all aggregate targets against all complete exported events AND the support-qualified reference sensitivity, in all 14 segments and the fixed 10 held-out segments. Require finite nonnegative arithmetic, unchanged detector settings, no anomalous matched duration scale. Raw unfiltered output is retained as a diagnostic and is not an admission target. Do not substitute matched-only means or choose a different detector after seeing this gate.",
+    "limitations": [
+      "Both workbooks represent the same seven Older/Mixed participants, two segments each; no direct younger/Abstract/Realistic reference validation is possible.",
+      "Candidate censoring is relative to source continuity/eye-switch boundaries, not just the exported segment; missing complete events can bias its mean.",
+      "The support-qualified comparison conditions on observed support and is not interchangeable with the whole-segment reference mean.",
+      "All source events, including censored events and raw invalid-input candidates, remain in audit tables. Completeness is an explicit endpoint rule, not a physical source exclusion.",
+      "If the gate fails, stop before full-cohort extraction/models and document why. A different operationalization would require a separately justified follow-up, not a tuned replacement in this run."
+    ]
+  },
+  "unchanged_detectors": [
+    {
+      "name": "IVT_default_conservative",
+      "kind": "ivt",
+      "threshold": 30,
+      "window_us": 20000,
+      "min_fix_ms": 60,
+      "merge": true
+    },
+    {
+      "name": "IVT_no_merge",
+      "kind": "ivt",
+      "threshold": 30,
+      "window_us": 20000,
+      "min_fix_ms": 60,
+      "merge": false
+    },
+    {
+      "name": "IVT_threshold20",
+      "kind": "ivt",
+      "threshold": 20,
+      "window_us": 20000,
+      "min_fix_ms": 60,
+      "merge": true
+    },
+    {
+      "name": "IVT_threshold40",
+      "kind": "ivt",
+      "threshold": 40,
+      "window_us": 20000,
+      "min_fix_ms": 60,
+      "merge": true
+    },
+    {
+      "name": "IVT_min100",
+      "kind": "ivt",
+      "threshold": 30,
+      "window_us": 20000,
+      "min_fix_ms": 100,
+      "merge": true
+    },
+    {
+      "name": "IDT_one_degree",
+      "kind": "idt",
+      "threshold": 1,
+      "window_us": 20000,
+      "min_fix_ms": 100,
+      "merge": false
+    },
+    {
+      "name": "REMoDNaV_dynamic",
+      "kind": "remodnav",
+      "threshold": 30,
+      "window_us": 20000,
+      "min_fix_ms": 60,
+      "merge": false
+    }
+  ],
+  "selection_note": "Primary detector fixed before this audit; alternatives diagnose sensitivity, not replacements selected to pass."
+}

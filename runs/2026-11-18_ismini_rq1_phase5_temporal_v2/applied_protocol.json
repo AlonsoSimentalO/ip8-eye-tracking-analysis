@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-18",
+  "phase4": "runs/2026-11-15_ismini_rq1_phase4_v2",
+  "phase5": "runs/2026-11-16_ismini_rq1_phase5_v1",
+  "gate_validation": "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2",
+  "features": [
+    "temporal_rms_change"
+  ],
+  "feature_bounds": {
+    "temporal_rms_change": [
+      -0.7071067811865476,
+      0.7071067811865476
+    ]
+  },
+  "unbounded_models": [
+    "S_raw_M3"
+  ],
+  "versions": [
+    "Strict",
+    "Flexible"
+  ],
+  "resolutions": [
+    1,
+    10,
+    20
+  ],
+  "primary_bins": 10,
+  "early_fraction": 0.3,
+  "late_fraction": 0.3,
+  "temporal_bin_support_percent": {
+    "Strict": 80,
+    "Flexible": 50
+  },
+  "primary_model": "M3_quality",
+  "eligibility_label": "Phase4_and_temporal_early_late_bin_support",
+  "models": [
+    "M1_design",
+    "M2_abilities",
+    "M3_quality",
+    "M4_age_MRT",
+    "M5_age_VSM",
+    "M6_age_rendering",
+    "S_common_M3",
+    "S_no_realistic_M3",
+    "S_window20_M3",
+    "S_raw_M3"
+  ],
+  "optimizers": [
+    "lbfgs",
+    "bfgs",
+    "powell"
+  ],
+  "maximum_iterations": 1500,
+  "boundary_icc": 1e-06,
+  "quality_reference_percent": 90,
+  "quality_unit_percentage_points": 10,
+  "decisions": [
+    "Generation retains all 483 episodes and all source samples: moments are stratified by native validity pair, left/right/both projection and all/on-display domain. Every pair contributes to the all-domain raw ledger, including codes 2-4. No episode eligibility is applied at generation.",
+    "The analysis stage assembles validity0 and validity01 on-display views from the preserved moments. This is mathematically equivalent to the earlier gaze-mask definitions, without deleting original strata, raw candidates or episodes.",
+    "Primary endpoint is mean RMS across last three of ten equal-duration bins minus mean RMS across first three; RMS is centered within each bin. This is not global RMS, centroid shift, learning rate or intersection-aligned attention.",
+    "Primary inference uses unchanged Phase4 whole-episode eligibility plus every early/late bin >=80 percent Strict or >=50 percent Flexible. These were proposed before this full extraction and yield anticipated 161/50 and 272/73 episode/person coverage; counts are verified rather than tuned.",
+    "Twenty-bin sensitivity uses first/last six bins with the same bin-support floor, explicitly reporting any changed membership. No endpoint/resolution is selected by age, ability association, p-value or better fit.",
+    "Raw unbounded temporal candidates are preserved for all episodes. S_raw_M3 uses them on the identical primary-eligible episodes as a measurement sensitivity only, not the primary physiological gaze interpretation.",
+    "Reuse the Phase5 participant random-intercept REML design, fixed full81 score scaling, quality decomposition and separate interactions. No re-estimation of v1 RMS/entropy models; no new gaze metric family beyond temporal RMS.",
+    "Use declared optimizer/fallback rules, pointwise95 Wald intervals and primary cluster-OLS/influence sensitivities. No confirmatory multiple-testing claim, prediction training, new RQs or additional phase.",
+    "Unknown calibration, inferred human/age mapping, W1 abilities, score-publication labels, differential missingness and stimulus/time confounding remain unresolved."
+  ],
+  "common_set_episodes": 161
+}

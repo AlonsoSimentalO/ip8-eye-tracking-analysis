@@ -1,0 +1,114 @@
+{
+  "version": "Strict",
+  "registered_episodes": 483,
+  "eligible_episodes": 161,
+  "eligible_people": 50,
+  "model_fits_requested": 10,
+  "models_estimated": 10,
+  "fallback_fits": 1,
+  "primary_model": "M3_quality",
+  "primary_coefficients": [
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Intercept",
+      "estimate": -0.017845462340933083,
+      "standard_error": 0.008584123099721194,
+      "lower_95": -0.034670034455244955,
+      "upper_95": -0.0010208902266212114,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Older",
+      "estimate": -0.00011051512322641953,
+      "standard_error": 0.009207588070877066,
+      "lower_95": -0.018157056126626103,
+      "upper_95": 0.017936025880173262,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Mixed",
+      "estimate": -0.01079111944030028,
+      "standard_error": 0.006028016015962466,
+      "lower_95": -0.022605813729817337,
+      "upper_95": 0.001023574849216776,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Realistic",
+      "estimate": -0.01700936983909809,
+      "standard_error": 0.00671879639796601,
+      "lower_95": -0.030177968798568912,
+      "upper_95": -0.0038407708796272654,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Route_P2",
+      "estimate": 0.04277242025170835,
+      "standard_error": 0.005072992653013044,
+      "lower_95": 0.03282953735796648,
+      "upper_95": 0.05271530314545021,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Part2",
+      "estimate": -0.009434707239387082,
+      "standard_error": 0.0050102320679182065,
+      "lower_95": -0.019254581646694406,
+      "upper_95": 0.0003851671679202407,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "MRT_z",
+      "estimate": -0.0004277016315932748,
+      "standard_error": 0.003566026843246939,
+      "lower_95": -0.007416985812260336,
+      "upper_95": 0.006561582549073786,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "VSM_z",
+      "estimate": -0.004689264184609555,
+      "standard_error": 0.004510450573566609,
+      "lower_95": -0.01352958486284814,
+      "upper_95": 0.0041510564936290285,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Support_between_10pp",
+      "estimate": 0.0011344512188934163,
+      "standard_error": 0.011016811120729468,
+      "lower_95": -0.020458101802216692,
+      "upper_95": 0.022727004240003523,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "temporal_rms_change",
+      "term": "Support_within_10pp",
+      "estimate": 0.002268781848562068,
+      "standard_error": 0.01422280805153657,
+      "lower_95": -0.02560740969147591,
+      "upper_95": 0.030144973388600046,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    }
+  ],
+  "maximum_fixed_variance_deletion_change_in_SE": 0.7782039877185606,
+  "high_VIF_rows": 0
+}

@@ -1,0 +1,23 @@
+{
+  "confusion_rows_reference_UFS_columns_candidate_UFSP": [
+    [
+      3302,
+      65,
+      73,
+      0
+    ],
+    [
+      789,
+      19584,
+      92,
+      0
+    ],
+    [
+      435,
+      122,
+      2543,
+      0
+    ]
+  ],
+  "warnings_errors": []
+}

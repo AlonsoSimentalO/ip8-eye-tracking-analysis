@@ -1,0 +1,28 @@
+{
+  "stage": "Phase5 v3 mean fixation duration association supplement",
+  "generation_episodes": 483,
+  "generation_people": 81,
+  "source_samples": 12984282,
+  "retained_fixation_events_all_views": 268589,
+  "generation_input_views": [
+    "Raw",
+    "Strict",
+    "Flexible"
+  ],
+  "versions": {
+    "Strict": {
+      "episodes": 226,
+      "people": 67,
+      "models_estimated": 10,
+      "fallback_fits": 0
+    },
+    "Flexible": {
+      "episodes": 313,
+      "people": 79,
+      "models_estimated": 10,
+      "fallback_fits": 0
+    }
+  },
+  "measurement_status": "approximate aggregate reference agreement; not exact historical event reconstruction",
+  "other_metrics_or_RQs_started": false
+}

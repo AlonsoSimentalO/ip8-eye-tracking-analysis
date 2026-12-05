@@ -1,0 +1,22 @@
+{
+  "runs/2026-11-28_gaze_stage_a_verification_v1/verification.json": "94c97ec52c3956f7daafa69788aa7b52971d87a39626d724706ab2e69418901c",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/admission.json": "7551933366e6692804efe33831c7e6b3cfae2bdd4697a132c28bd98dd0eeeaca",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/admission.json": "6e3e1a6647f572e8c616ce31059f93cf7e474063cd05ddbb949d4045b8532a2d",
+  "runs/2026-11-28_ismini_dynamic_event_check_v2/admission.json": "a17daf3c700991d4979e487e65d7969cb386a7e9d6037a188272127377e90390",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/ismini_pupil_episodes.parquet": "8bc977801ad3f20ad708f99264ca511cd9b78df1eba8c310b5a2dc10ba7f7381",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/ismini_pupil_bins.parquet": "d60368927118dc110eb196a2facc96fba29e16f2d24f25c21173d058e7e37472",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/rebecca_pupil_bins.parquet": "1071852412ecbb08da75acf00990d9f07383459f49d7f6bfb46a334e8e91ac4d",
+  "runs/2026-11-22_ismini_rq3_phases1_2_v2/learning_episodes.parquet": "94402cc2d3c2a0dc911b1f868c79fb20a7fbc7d61cb5ca852115b9169acced89",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/rebecca_pupil_episodes.parquet": "3e8170fb8abe14e2ca5a06cb9d35e0e2faf32b8579f282aeef1cb964dfb9f36b",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/rebecca_candidate_k_episodes.parquet": "ecf736f56e0b4f86943e62ddf9c8f7e014da42c43f7c3d702bda3d6baf7ef88e",
+  "runs/2026-11-22_rebecca_rq3_phases1_2_v1/route_features.parquet": "45ccfabde0b8b32337aa6224dffb44c320716a3ff6b324f7463edde6b2396244",
+  "runs/2026-11-28_rebecca_rq3_recognition_v2/protocol.json": "f916ea08f267a6a4bcf1947f70dcf792f5bf44e50185c43626c843e45ee70f97",
+  "runs/2026-11-28_rebecca_rq3_recognition_v2/sources.json": "bfde2bd9ad7ba4334d8a831c34914ef425875bef7403b9b8163e7ee952e0a058",
+  "runs/2026-11-22_rebecca_rq3_phases1_2_v1/route_outcomes.parquet": "a3dd44486aa4159404c456f7c19b3768566c45ca072e647453683da06ef1e1cd",
+  "Rebecca/derived/experimental_structure/v1/behavioural_trials.parquet": "e11c2c885b5e57e115c48d383ab4ce104993422389a1a7e5f1afde4068085e52",
+  "Rebecca/derived/experimental_structure/v1/behaviour_gaze_linkage.parquet": "29c0c89fff5e55b82f8c36a9762d305e55a15dee84ebd87d932d40753918da87",
+  "Rebecca/derived/experimental_structure/v1/scene_intervals.parquet": "ad1299f7ddcaceb88b74b2d2e9f6ee9667fab8127de601a50176ae397f15cfa4",
+  "Rebecca/derived/quality_eda/v1/behaviour_person_route.csv": "11cc26bb01fdccba606e82b642d405dccda0add26936d560ee09401372d1230a",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/rebecca_candidate_k_pairs.parquet": "4e86692442ff51513833fb07184bcdfacaa77e332ac0725edfc032cb70433978",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/rebecca_candidate_k_bins.parquet": "5ab6a7d24c01ebe255b31c8f6accbd7da6aca4e182310d9f99d082267b460a0d"
+}

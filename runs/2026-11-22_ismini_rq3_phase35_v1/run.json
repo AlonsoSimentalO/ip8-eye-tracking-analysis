@@ -1,0 +1,27 @@
+{
+  "study": "ismini",
+  "command": "ismini-rq3-phase35",
+  "status": "complete",
+  "package_sha256": "241733c283449014be180ba26a3aee377fa25362aeb517caadf84a9dffe6ff38",
+  "started_utc": "2026-11-22T16:54:53.245440+00:00",
+  "result": {
+    "allocation_rows": 324,
+    "model_rows": 36,
+    "estimable_models": 30
+  },
+  "completed_utc": "2026-11-22T16:55:12.829293+00:00",
+  "outputs": {
+    "allocation.csv": "6cbf36df0d6d062fe24661208c59be826015db26589fd2fa2d5ad4a40aba5822",
+    "allocation.parquet": "d3e72ebd48e47c3666806027f5ef16af2bfaf58651b0d41bf36923d7fe822016",
+    "effects.csv": "1946205a6eed959c8f2079a9c6c9e74e76de36c0fdffa81d3d1f23dbc6555161",
+    "effects.parquet": "7f891da5ff624b6fb263e943344c328b4a83e0cc9fb3edac8232451214b4298d",
+    "figures/01_allocation_shares.pdf": "6a689a72ca4c5f978d60be147099ab4e5c7b18ea5162e63d836817c8c5e99509",
+    "figures/01_allocation_shares.png": "74cd4f7a6c2a52c1f82398c8fddc055c12c8b6342f5afee59f8f1a755964954d",
+    "figures/01_allocation_shares.svg": "70988c6d78378a7d4f9dc88dec96284db6e41014c602ea52fe906d8ff0371f40",
+    "figures/02_allocation_effects.pdf": "751e519132324d395377b1752cfce7a60fdb98d0aed162d42491aa40f5b1e721",
+    "figures/02_allocation_effects.png": "9bee55579039b80be36df561cebcbeb2e3b2b7319b856c9b379e2ab8990febf3",
+    "figures/02_allocation_effects.svg": "0ea41336cbaa27d19c1ee4a4d5a94f76ef04bedba4750e02f8bc7d10a77d7196",
+    "protocol.json": "2777e053c3595dd1ab1ceace48c737b1a24a15094a27be01ca29101e61812822",
+    "sources.json": "286001bfee288c0b0b782518ddce953ac845b68a761b840a574a9b34ff0e486d"
+  }
+}

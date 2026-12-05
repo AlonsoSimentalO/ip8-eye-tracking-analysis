@@ -1,0 +1,42 @@
+{
+  "decisions": [
+    "Episode is the observational unit; participant intercept accounts for repeated routes/styles/parts. No sample-level modeling.",
+    "M1 includes age group, rendering, route and part. M2 adds MRT and VSM. M3 adds between-participant mean support and within-participant support deviation, each per 10 percentage points.",
+    "M4 and M5 add one age-by-ability interaction at a time to M3. M6 is an explicitly added exploratory age-by-rendering diagnostic, motivated by selective Younger-Realistic support; not a replacement primary model.",
+    "MRT/VSM use full registered 81-person means and sample SDs, fixed across versions and sensitivity subsets. No median splits, score repair, imputation or participant selection.",
+    "Quality means are computed on each declared analysis subset; between/within support is descriptive adjustment, not correction for selection, calibration or missing gaze.",
+    "All model families attempted for both features and both policies. Full-rank finite designs required. No significance-driven selection, automatic interaction removal or random-slope search.",
+    "A failed, non-positive-definite or boundary random-intercept fit is explicitly flagged; same-design participant-cluster-robust OLS is the declared fallback, with G-1 t intervals and finite-sample covariance correction. This is also always shown for primary M3.",
+    "Mixed-model intervals are asymptotic normal 95% intervals, not Satterthwaite/Kenward-Roger or multiplicity-adjusted intervals. No confirmatory significance claims or REML likelihood comparisons across fixed effects.",
+    "S_common_M3 uses the identical Strict-eligible episode IDs under each processing mask. S_no_realistic_M3 explicitly omits only Realistic for sensitivity, retaining the full registry elsewhere.",
+    "Primary-model participant-deletion influence holds full-fit variance components fixed; it is conditional GLS influence, not a refitted-variance jackknife or exclusion rule.",
+    "No new gaze features, feature extraction, raw-sample reading, prediction training, causal claims or Phase 6 execution."
+  ],
+  "source": "runs/2026-11-15_ismini_rq1_phase4_v2",
+  "scope": {
+    "Strict": 226,
+    "Flexible": 313
+  },
+  "score_scaling": {
+    "MRT40": {
+      "n": 81,
+      "minimum": 4.0,
+      "q25": 12.0,
+      "median": 16.0,
+      "q75": 24.0,
+      "maximum": 40.0,
+      "mean": 18.37037037037037,
+      "sample_sd": 8.679637729255242
+    },
+    "VSM24": {
+      "n": 81,
+      "minimum": -4.0,
+      "q25": 6.0,
+      "median": 14.0,
+      "q75": 20.0,
+      "maximum": 24.0,
+      "mean": 13.222222222222221,
+      "sample_sd": 8.384509526501832
+    }
+  }
+}

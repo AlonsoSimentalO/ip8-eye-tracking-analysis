@@ -1,0 +1,52 @@
+{
+  "source": "ResourcesFrom13Nov/Eye-movement Analysis Leticia Handover.docx",
+  "source_fingerprint": {
+    "size": 357464,
+    "mtime_ns": 1794581514014049700,
+    "sha256": "04c57fd51eb4c5a38a663e8aab0b197df8195e6f68e6fc31b85dfc96ac3d3737"
+  },
+  "integrated_copy": "Ismini/survey_data/raw/handover_2026-11-13/References/Eye-movement Analysis Leticia Handover.docx",
+  "byte_identical_copy": true,
+  "paragraphs": [
+    {
+      "nonempty_paragraph_index_zero_based": 14,
+      "text": "Madhumitha’s Thesis - "
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 15,
+      "text": "https://drive.google.com/file/d/1zBmwusKI5DZkt6TDueh4xOQGYgJ9YEOH/view?usp=sharing"
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 16,
+      "text": "Check Chapter 4 - for content related to AOI analysis"
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 23,
+      "text": "D:\\EyeTrackingData_Ismini\\EyeTracking_Nov_2020\\03_P1_DE\\P1M_All_AOIs_3Part1_DE (For the coordinates on keyframes marked manually [by Semjon and Agnieszka] for  path 1 )"
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 24,
+      "text": "D:\\EyeTrackingData_Ismini\\EyeTracking_Nov_2020\\03_P1_DE\\P2M_All_AOIs (For the coordinates on keyframes marked manually [by Semjon and Agnieszka] for  path 2 )"
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 28,
+      "text": "Open C:\\Users\\madhumitha\\Documents\\Tobii Studio Projects\\IsminiLokkaExperiment1"
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 29,
+      "text": "This file has the annotations made by Agnieszka and Semjon in it, so would serve to be a good ‘sample’ file to get familiar with Tobii Studio and the project."
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 36,
+      "text": "Areas of Interest  - Already manually annotated by Agnieszka and Semjon. There are 17 structures in total which have been marked and can be classified into 5 categories (B-series, T-series, Build-series, road, sky). Further details about the same can be found in my thesis."
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 41,
+      "text": "C:\\Users\\Leticia\\eye-tracking\\AOI_LFM_2408_raw_data.ipynb is the Notebook which merge all the raw data ( for all the participants and all the sections) together in a dataFrame. The idea is to be able to plot easily various variables and or work with the raw data. "
+    },
+    {
+      "nonempty_paragraph_index_zero_based": 42,
+      "text": "I also managed to combine with the AOI and now it is possible to find the coordinates of the AOI at each time step. Just one precaution I have only used the coordinates for Part 1, I need to include the part 2 coordinates of the AOI, but need to discuss if I am using the right file…"
+    }
+  ]
+}

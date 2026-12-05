@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-20",
+  "source_pilot": "runs\\2026-11-20_ismini_aoi_pilot_v1",
+  "timing": "Measurement refinement after original17-state pilot; not retrospectively preregistered",
+  "reason": "Source Route is explicit and visually corroborated; all other original IDs form an annotation union without inventing landmark relevance or B/T meanings.",
+  "states": [
+    "valid_other",
+    "Route",
+    "other_annotated_union",
+    "unknown",
+    "overlap"
+  ],
+  "overlap_policy": "Route plus any non-Route is ambiguous; not assigned by priority",
+  "no_new_metric_family": true,
+  "no_inferential_models": true,
+  "perturbations": [
+    [
+      0,
+      0
+    ],
+    [
+      -10,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      0,
+      -10
+    ],
+    [
+      0,
+      10
+    ]
+  ],
+  "time_offsets_ms": [
+    -100,
+    -41.708,
+    0,
+    41.708,
+    100
+  ],
+  "residence_ms": [
+    0,
+    60,
+    100,
+    150
+  ],
+  "all_variants_retained": true,
+  "paired_visibility": "Rate denominator and counted transitions require both classes geometrically visible; camera motion still not a saccade claim"
+}

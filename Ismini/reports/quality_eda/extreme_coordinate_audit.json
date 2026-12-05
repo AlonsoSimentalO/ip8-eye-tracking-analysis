@@ -1,0 +1,59 @@
+{
+  "selection": "saved normalized-coordinate minima exceed one million display extents; bounded reread of flagged recordings only",
+  "records_reread": 1,
+  "findings": [
+    {
+      "recording_id": "26133ba0-e96f-466d-80de-b8c3ddc3677b",
+      "analysis_person": "O36",
+      "phase": "1W",
+      "recording_samples": 388320,
+      "flagged_samples": 1,
+      "counts": {
+        "left_code0_million_display_units": 0,
+        "right_code0_million_display_units": 1,
+        "pair_00": 1
+      },
+      "sample_index_min": 10134,
+      "sample_index_max": 10134,
+      "recording_time_us_min": 33783536,
+      "recording_time_us_max": 33783536,
+      "flagged_value_ranges": {
+        "validity_left": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "validity_right": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "gaze_left_x_mm": {
+          "min": 555.4835205078125,
+          "max": 555.4835205078125
+        },
+        "gaze_left_y_mm": {
+          "min": -446.58447265625,
+          "max": -446.58447265625
+        },
+        "gaze_right_x_mm": {
+          "min": -5045747712.0,
+          "max": -5045747712.0
+        },
+        "gaze_right_y_mm": {
+          "min": 2820667904.0,
+          "max": 2820667904.0
+        },
+        "pupil_left_mm": {
+          "min": 3.576416015625,
+          "max": 3.576416015625
+        },
+        "pupil_right_mm": {
+          "min": 2.687255859375,
+          "max": 2.687255859375
+        }
+      },
+      "source_unchanged": true,
+      "interpretation": "Finite, code-0 coordinate artifact or unresolved sentinel candidate; cause not established. Already outside active-display bounds; no remapping or deletion applied."
+    }
+  ],
+  "native_files_read": false
+}

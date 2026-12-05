@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-19",
+  "validation_run": "runs/2026-11-19_ismini_rq1_phase5_v3",
+  "validation_config": "configs/studies/ismini_rq1_fixation.json",
+  "phase4": "runs/2026-11-15_ismini_rq1_phase4_v2",
+  "phase5": "runs/2026-11-16_ismini_rq1_phase5_v1",
+  "features": [
+    "mean_fixation_duration_ms"
+  ],
+  "feature_bounds": {
+    "mean_fixation_duration_ms": [
+      0,
+      100000
+    ]
+  },
+  "versions": [
+    "Strict",
+    "Flexible"
+  ],
+  "primary_model": "M3_quality",
+  "minimum_complete_events": 2,
+  "eligibility_label": "Phase4_support_and_at_least_two_complete_fixations",
+  "models": [
+    "M1_design",
+    "M2_abilities",
+    "M3_quality",
+    "M4_age_MRT",
+    "M5_age_VSM",
+    "M6_age_rendering",
+    "S_common_M3",
+    "S_no_realistic_M3",
+    "S_including_censored_M3",
+    "S_raw_M3"
+  ],
+  "optimizers": [
+    "lbfgs",
+    "bfgs",
+    "powell"
+  ],
+  "maximum_iterations": 1500,
+  "boundary_icc": 1e-06,
+  "quality_reference_percent": 90,
+  "quality_unit_percentage_points": 10,
+  "plot_feature": "mean_fixation_duration_ms",
+  "plot_feature_label": "Mean fixation duration (ms)",
+  "plot_sensitivity_model": "S_including_censored_M3",
+  "plot_sensitivity_label": "Including boundary-censored events",
+  "decisions": [
+    "Proceed only after the fixed-detector aggregation audit passes; approximate mean recovery is not exact historical event reproduction or physiological validation.",
+    "Generation processes all 483 episodes and every source sample, with Raw, validity0 and validity01 detector-input views. No episode eligibility is applied during generation. Preserve all candidate events including censored and invalid-input flags, and all raw labels.",
+    "Detection is nonlinear. Invalid native values cannot be removed from a completed scalar after detection; analytical input views must be reconstructed separately. This does not remove or overwrite any raw source or candidate.",
+    "Primary endpoint is the arithmetic mean of complete fixed I-VT candidate fixation durations, one event counted once, milliseconds. All-event means are a separately labeled censoring sensitivity, not substituted after inspecting associations.",
+    "Analytical eligibility is the unchanged Phase4 policy plus at least two complete fixation events and a finite positive mean. Two is only a minimum definability/stability guard, not a claim that two events provide high reliability. No empirical censoring/count threshold is tuned to age or scores. All event counts/censoring/continuity are reported.",
+    "Raw unfiltered candidates on the identical primary membership are measurement diagnostics, not physiological/cognitive evidence. Invalid inputs can introduce artificial events and alter boundaries.",
+    "Use the existing participant random-intercept REML M1-M6, common-set, no-Realistic and primary participant-cluster OLS sensitivities, fixed full81 score scaling and unchanged quality decomposition. Add including-censored and raw-input M3 sensitivities for this endpoint.",
+    "Model native milliseconds for interpretability and comparability of the same endpoint; assess residual skewness, heterogeneity, negative predictions and participant influence explicitly. Do not select a transform or exclusion using associations. No likelihood ranking across fixed-effect designs.",
+    "Retain pointwise exploratory intervals and all optimizer attempts; use the established cluster-OLS fallback for boundary/nonconverged/invalid mixed fits. No new age or ability cutoffs, no saccadic metric, no other RQ, no prediction training.",
+    "Seven reference people are Older/Mixed only. Full-cohort arithmetic/geometry checks extend technical applicability, not external measurement validation of younger/other-rendering groups. Calibration and historical filter settings remain unresolved."
+  ],
+  "fixed_detector": {
+    "name": "IVT_default_conservative",
+    "kind": "ivt",
+    "threshold": 30,
+    "window_us": 20000,
+    "min_fix_ms": 60,
+    "merge": true
+  }
+}

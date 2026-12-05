@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "historical_preservation": {
+    "passed": true,
+    "preexisting_files": 20398,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "frozen_runs_unchanged": true,
+  "consumed_inputs_unchanged": true,
+  "all_483_episodes_retained": true,
+  "reference_reexecution_exact": true,
+  "reference_input_views": 42,
+  "source_samples": 12984282,
+  "matched_deliverables": true,
+  "native_eye_position_exact_time_linkage": true,
+  "GLS_coefficient_crosschecks_passed": true,
+  "other_RQs_or_training_started": false
+}

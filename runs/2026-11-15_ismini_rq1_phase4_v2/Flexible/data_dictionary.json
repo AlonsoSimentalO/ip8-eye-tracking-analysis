@@ -1,0 +1,16 @@
+{
+  "rms_spatial_dispersion": "Time-weighted root mean squared distance from the centroid, normalized screen units.",
+  "normalized_grid_entropy": "Time-weighted Shannon occupancy entropy in a fixed 4x4 screen grid divided by log2(16).",
+  "MRT40": "Historical supplied total, 0-40; original string and provenance retained.",
+  "VSM24": "Historical supplied penalized total, -24 to 24; EN/DE penalty detail unresolved.",
+  "exact_age_years": "Not recovered as a validated analytical covariate; no age imputation.",
+  "Expertise": "Supplied numeric index; weighting not independently reconstructed, not years.",
+  "LanguagesSpoken": "Supplied number of languages, original source string retained.",
+  "Gender": "Recorded M/F source categories; no inferred biological interpretation.",
+  "SleepHours": "Categorical source code 1/2/3; not interpreted as literal hours.",
+  "EducationalLevel": "Categorical source code; educational labels/order not newly inferred.",
+  "NewLanguageLearning": "Recorded Y/N category.",
+  "MemoryTraining": "Recorded Y/N category.",
+  "eligible": "Version-specific overall AND every-bin support criteria; no row deletion.",
+  "person_style_features": "Unweighted mean across eligible routes per person/style; route count retained; not new independent people."
+}

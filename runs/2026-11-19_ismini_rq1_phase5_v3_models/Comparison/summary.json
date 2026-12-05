@@ -1,0 +1,7 @@
+{
+  "matched_policies": true,
+  "models_per_version": 10,
+  "primary_point_estimate_sign_changes": 2,
+  "common_set_episodes": 226,
+  "interpretation": "Overlapping selected cohorts, not independent replication or causal processing effects."
+}

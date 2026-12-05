@@ -1,0 +1,33 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-phase35",
+  "status": "complete",
+  "package_sha256": "5e5c50b4046d9ad4d6943e9538f16a52cb009938a1c676c7279a7db6060d1596",
+  "started_utc": "2026-11-22T19:30:07.077757+00:00",
+  "result": {
+    "admission": {
+      "temporal_rms_change": true,
+      "mean_fixation_duration_ms": true
+    },
+    "event_agreement_by_condition": {
+      "A": 0.9999702703907957,
+      "B": 0.9999615359958972
+    },
+    "episodes": 236,
+    "recordings": 59
+  },
+  "completed_utc": "2026-11-22T19:31:02.673257+00:00",
+  "outputs": {
+    "admission.json": "607cfb8a8d8617ca1d3e850ea05f4bc2c9394b7531a2d058e96a6821feda6719",
+    "extension_features.csv": "143547a4ad2840ddf970f2011cc52fb9632829432b89fc2d67abf28b44b8082b",
+    "extension_features.parquet": "1f38bb7bf67ee964f5d03147c04d7c896c295a9e62c99cdfe8e62e81643b3822",
+    "ivt_recording_validation.csv": "43dbc0c9fbde61a63be60348ffc2bf5d5e16fd062ac942d997a999fc8ed58e98",
+    "ivt_recording_validation.parquet": "280d9b76bc879576e71d74c493edcf16651261de14f301a6bc77bdc041b0f00a",
+    "measurement_summary.csv": "0474db88ecdb1068ae3f9d3b8b53d6e7339d986fb1f7cff7014efa09d3eb9ec3",
+    "measurement_summary.parquet": "ec6298c86216a8717bec753fe73fa2655aad99e15ca7e0c23d2c5896988373cb",
+    "protocol.json": "ec9d3401d26d74db5429204dd8caacea7fa32786faca66e0dfa385c75d29d85b",
+    "sources.json": "4f044e5e3a99fa07b20dd68579ffc018fabed8e94ae277efa3f630378c71fd1e",
+    "temporal_bins.csv": "89e5b22450b1f5040008d971050fa65c8c5e899b37600c43859be9282adea22f",
+    "temporal_bins.parquet": "dc5cae8a98fb2ff1ce7cabf391b47a8346c24887577abeec42aab500f8f2c0bf"
+  }
+}

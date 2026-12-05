@@ -1,0 +1,30 @@
+{
+  "pupil": "runs/2026-11-28_gaze_stage_a_pupil_v1",
+  "rebecca_events": "runs/2026-11-28_gaze_stage_a_rebecca_events_v2",
+  "stage_a_verification": "runs/2026-11-28_gaze_stage_a_verification_v1",
+  "ismini_dynamic_check": "runs/2026-11-28_ismini_dynamic_event_check_v2",
+  "ismini_prepared": "runs/2026-11-22_ismini_rq3_phases1_2_v2",
+  "rebecca_prepared": "runs/2026-11-22_rebecca_rq3_phases1_2_v1",
+  "rebecca_recognition": "runs/2026-11-28_rebecca_rq3_recognition_v2",
+  "steps": {
+    "median_pupil_mm": 0.5,
+    "median_amplitude_deg": 1,
+    "mean_k": 0.5
+  },
+  "age_center_years": 25,
+  "age_step_years": 5,
+  "fold_count": 5,
+  "seeds": [
+    12,
+    24,
+    48,
+    96,
+    192
+  ],
+  "ridge_penalty": 1,
+  "minimum_people": 20,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 408,
+  "primary": "Strict. Pupil in both studies, Rebecca centroid amplitude, and Rebecca exploratory K. No native Ismini amplitude or K. Study-specific participant-aware models and prediction.",
+  "outcomes": "Ismini immediate turn recall. Rebecca route JRD and scheduled scene recognition; hit rate, correct rejection and answered original RT as secondary checks. No cross-study pooling."
+}

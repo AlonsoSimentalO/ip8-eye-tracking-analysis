@@ -1,0 +1,9 @@
+{
+  "endpoint": "mean last3 local-bin RMS minus mean first3 local-bin RMS",
+  "primary_resolution": 10,
+  "units": "signed normalized screen distance",
+  "eligibility": "separate analytical view, all generation strata and registry rows retained",
+  "S_raw_M3": "unfiltered numerical sensitivity on identical primary cohort, not quality-certified gaze",
+  "model_membership": "response values and transformed covariates included per model",
+  "censoring": "no interpolation of unsupported bins; no event detector is used"
+}

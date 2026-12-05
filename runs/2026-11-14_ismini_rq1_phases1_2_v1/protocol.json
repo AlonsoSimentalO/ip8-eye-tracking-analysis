@@ -1,0 +1,59 @@
+{
+  "version": "ismini-rq1-preparation-v1",
+  "study": "ismini",
+  "date": "2026-11-14",
+  "rq": "How are age group and spatial ability associated with gaze patterns during route learning, accounting for rendering condition and tracking quality?",
+  "handover_root": "Ismini/survey_data/raw/handover_2026-11-13",
+  "handover_manifest": "runs/2026-11-14_ismini_handover_source_integration_v1/source_manifest.csv",
+  "score_reference": "Data/TasksInPublications/All.Accuracy.txt",
+  "score_views": [
+    "Data/TasksInPublications/All.Accuracy.txt",
+    "Data/TasksInPublications/Young.Accuracy.W0.W1.txt",
+    "Data/TasksInPublications/older.Accuracy.W0.W1.txt",
+    "Data/AccuracyYoung.txt",
+    "Data/AccuracyOlder.txt"
+  ],
+  "scores": {
+    "MRT40": {
+      "minimum": 0,
+      "maximum": 40
+    },
+    "VSM24": {
+      "minimum": -24,
+      "maximum": 24
+    }
+  },
+  "expected_source_codes": 81,
+  "expected_groups": {
+    "Younger": 42,
+    "Older": 39
+  },
+  "expected_stimuli": [
+    "P1A",
+    "P1M",
+    "P1R",
+    "P2A",
+    "P2M",
+    "P2R"
+  ],
+  "styles": {
+    "A": "Abstract",
+    "M": "Mixed",
+    "R": "Realistic"
+  },
+  "coverage": "Ismini/reports/participant_coverage/participant_by_phase.csv",
+  "recording_links": "Ismini/reports/experimental_reconstruction/recording_linkage.csv",
+  "reconstruction_coverage": "Ismini/reports/experimental_reconstruction/participant_phase_route_condition.csv",
+  "movie_quality": "Ismini/reports/quality_eda/movie_interval_quality.csv",
+  "quality_methods": "Ismini/reports/quality_eda/methods.md",
+  "survey_coverage": "runs/2026-11-11_survey-integrate_v3/ismini/reports/participant_coverage_wide.csv",
+  "descriptive_support_markers_percent": [
+    50,
+    80
+  ],
+  "support_policy": "No feature eligibility threshold or participant exclusion is applied. Markers describe source-sample availability only, not time coverage or feature suitability.",
+  "source_priority": "Use All.Accuracy as supplied-score reference only if both supplied scores agree with every detailed/subgroup view for each participant. Contradictions stop preparation; do not choose a favorable view.",
+  "identity_policy": "Exact native foreign-key links remain exact; normalization of supplied source codes to reconstructed candidate people is evidence-qualified. Do not assign YO08/U02 to O08.",
+  "score_policy": "Import historical supplied scores, retain their source strings, hashes and row/column provenance. Do not rescore tests, select raw submissions, median-split ability or infer exact ages.",
+  "task_policy": "Learning-video episodes only. All native recordings remain in the registry, but questionnaire/follow-up gaze is not relabelled learning. No gaze features, filters, inferential tests or models in phases 1-2."
+}

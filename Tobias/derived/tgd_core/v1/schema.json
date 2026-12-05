@@ -1,0 +1,128 @@
+{
+  "format": "tobias-core-v1",
+  "fields": [
+    {
+      "name": "project",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "recording_key",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "participant_key",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "recording_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "participant_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "recording_alias",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "participant_alias",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "test_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "test_label",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "database_valid",
+      "type": "bool",
+      "nullable": false
+    },
+    {
+      "name": "sample_index",
+      "type": "uint64",
+      "nullable": false
+    },
+    {
+      "name": "recording_time_us",
+      "type": "int64",
+      "nullable": false
+    },
+    {
+      "name": "eye_tracker_timestamp_us",
+      "type": "int64",
+      "nullable": false
+    },
+    {
+      "name": "gaze_left_x_mm",
+      "type": "float",
+      "nullable": false
+    },
+    {
+      "name": "gaze_left_y_mm",
+      "type": "float",
+      "nullable": false
+    },
+    {
+      "name": "gaze_right_x_mm",
+      "type": "float",
+      "nullable": false
+    },
+    {
+      "name": "gaze_right_y_mm",
+      "type": "float",
+      "nullable": false
+    },
+    {
+      "name": "pupil_left_mm",
+      "type": "float",
+      "nullable": false
+    },
+    {
+      "name": "pupil_right_mm",
+      "type": "float",
+      "nullable": false
+    },
+    {
+      "name": "validity_left",
+      "type": "uint8",
+      "nullable": false
+    },
+    {
+      "name": "validity_right",
+      "type": "uint8",
+      "nullable": false
+    },
+    {
+      "name": "raw_validity_word",
+      "type": "uint32",
+      "nullable": false
+    },
+    {
+      "name": "native_unmapped_bytes_32_55",
+      "type": "fixed_size_binary[24]",
+      "nullable": false
+    },
+    {
+      "name": "eventmonitor_word",
+      "type": "uint32",
+      "nullable": false
+    }
+  ],
+  "float_units": "ADCS gaze mm and pupil mm",
+  "clock_units": "native microseconds",
+  "raw_value_policy": "No masking, rounding, filtering or interpolation"
+}

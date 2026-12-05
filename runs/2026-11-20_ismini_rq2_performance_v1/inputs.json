@@ -1,0 +1,77 @@
+{
+  "configs/studies/ismini_rq2_performance.json": {
+    "size": 3536,
+    "mtime_ns": 1795174512799037300,
+    "sha256": "27444382079bb3ef455d58c9494043e5ebe0fa718e1d8825117558f95f3cd9f0"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/run.json": {
+    "size": 35034,
+    "mtime_ns": 1794850340968397000,
+    "sha256": "1ef1a07ec69698f2ac0e2c7c879f900899c55000517a16afe6437e9e32bf9ad4"
+  },
+  "runs/2026-11-18_ismini_rq1_phase5_temporal_v2/run.json": {
+    "size": 24174,
+    "mtime_ns": 1795018901403134600,
+    "sha256": "658260b83b72abfa0e9c6770858372f8e01cb18bb5ec0cbc6a197d6e6f8348c8"
+  },
+  "runs/2026-11-19_ismini_rq1_phase5_v3_models/run.json": {
+    "size": 236906,
+    "mtime_ns": 1795084070150593000,
+    "sha256": "748a6e65acecfbdb9d58418e9c1fba631e68a03c13907f1d5f0b12b0e61ad69e"
+  },
+  "runs/2026-11-20_ismini_rq2_ability_v1/run.json": {
+    "size": 13667,
+    "mtime_ns": 1795168283759985700,
+    "sha256": "79e6e53c76251c4ee35a779b31d2fd3d2b557ea8a1eeff4737129f8bf1510a6f"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/score_scaling.json": {
+    "size": 410,
+    "mtime_ns": 1794850323477439300,
+    "sha256": "e1e9805a232057466ff0b975903561a1a56567c9ded5c5331c5c11950b6d2ea6"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Strict/episode_registry.parquet": {
+    "size": 121924,
+    "mtime_ns": 1794850323582952300,
+    "sha256": "81bcb4d0dbf74889c0f30a9c73baa2ada2e1b826a47918c6023708f2f4b66c83"
+  },
+  "runs/2026-11-16_ismini_rq1_phase5_v1/Flexible/episode_registry.parquet": {
+    "size": 134048,
+    "mtime_ns": 1794850324782535100,
+    "sha256": "6c4f6ff599bc4e56a11ec33b6dade708d07f1a737c60493b4e0089caa38bc3a5"
+  },
+  "runs/2026-11-14_ismini_handover_source_integration_v1/source_manifest.csv": {
+    "size": 16658,
+    "mtime_ns": 1794666427420003900,
+    "sha256": "1a807d6efed55c0e20d13c4b2d2b71a28cb5609a9317de9aa77199da48dfc1f9"
+  },
+  "Ismini/survey_data/raw/handover_2026-11-13/Data/AccuracyYoung.txt": {
+    "size": 9988,
+    "mtime_ns": 1794666425967401200,
+    "sha256": "bee93c7faa99c11eb79204105e6cf061a4439fbadef7d34cbf44f3a4bbb7b1c5"
+  },
+  "runs/2026-11-14_ismini_rq1_phases1_2_v1/phase1/source_views/Data__AccuracyYoung.parquet": {
+    "size": 27765,
+    "mtime_ns": 1794668380654059900,
+    "sha256": "92e371b77af523a754620648081f220823bce3a6e556ec02d2e384369e63c221"
+  },
+  "Ismini/survey_data/raw/handover_2026-11-13/Data/AccuracyOlder.txt": {
+    "size": 9294,
+    "mtime_ns": 1794666425843143100,
+    "sha256": "4549d1b655e2afe649b5585cc17edcd90250b17b3e634f992109b51bb9cf8313"
+  },
+  "runs/2026-11-14_ismini_rq1_phases1_2_v1/phase1/source_views/Data__AccuracyOlder.parquet": {
+    "size": 27193,
+    "mtime_ns": 1794668380673626900,
+    "sha256": "48aacd4d5d777aaf14b06f7d69f1e096cc0cb786079cbf01ba56396d46e9163c"
+  },
+  "runs/2026-11-11_survey-integrate_v3/ismini/processed/fields.csv": {
+    "size": 318242,
+    "mtime_ns": 1794392290124461400,
+    "sha256": "3860b91a7ae51af8c6acb84d7c307a7760cbea2818a16a07787bad7c676a34e6"
+  },
+  "Ismini/survey_data/raw/handover_2026-11-13/READ_ME.docx": {
+    "size": 105829,
+    "mtime_ns": 1794666425921363600,
+    "sha256": "7ceeed1a3fa2ba8aa670b76d2771a7d8c8b87ff8c7262a80bb9a373ed700cdc6"
+  }
+}

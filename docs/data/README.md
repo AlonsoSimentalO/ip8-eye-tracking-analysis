@@ -4,14 +4,16 @@ The three reconstructed datasets are real, participant-level Parquet
 releases. The [release inventory](release_inventory.csv) identifies the exact
 directory and volume of each one. This Git repository delivers analysis code,
 dataset schemas, documentation, and [aggregate evidence](../analysis/README.md).
-A complete research handover also requires authorized access to the matching
-data releases.
+The authorized private checkout also includes a data delivery. Hydrate the
+large files and restore the packaged Rebecca export following
+[the checkout instructions](../../data_delivery/README.md).
 
 ## Data handover for authorized readers
 
 The paths below are relative to the full IP8 workspace. Provide the frozen
 directories through the approved research storage or handover channel and
-retain the relative paths expected by the study configurations.
+retain the relative paths expected by the study configurations. In the
+authorized checkout, Git LFS populates those paths.
 
 | Study | Recovered recordings | Experimental and behavioral layer |
 | --- | --- | --- |

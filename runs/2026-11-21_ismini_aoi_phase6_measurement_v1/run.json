@@ -1,0 +1,18 @@
+{
+  "study": "ismini",
+  "command": "aoi-phase6-measurement",
+  "status": "complete",
+  "package_sha256": "ae093dd3c64ca11dd29502f010d25b2095604151d1b5894553fba4af2dffd4ae",
+  "started_utc": "2026-11-21T22:23:20.296466+00:00",
+  "result": {
+    "rows": 52182
+  },
+  "completed_utc": "2026-11-21T22:30:28.950115+00:00",
+  "outputs": {
+    "all_perturbations.csv": "b23c44054531f9adcf7f46975891f7d1d20b14dd5a13b192df15061f299cc6b6",
+    "all_perturbations.parquet": "5238432c38e8ea82377b0560bbb8101c7be81845ec467afb2f14207dc2356a84",
+    "measurement_check.json": "511edbfae34a44779b063b670439d6df1b048035aa59f5042b71d235f451850c",
+    "measurement_inputs.json": "1da39cd621fd9b99b9073fe4e5b2b12ec57e0c68c1d454b11cf36d89f426117d",
+    "protocol.json": "ca655de67a7ca998cf233667abd41cbc944a559d90969e127bc994b98e578bd4"
+  }
+}

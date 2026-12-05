@@ -1,0 +1,34 @@
+{
+  "processing": "one raw-unfiltered version; no Strict/Flexible branches",
+  "reference_segments": 14,
+  "reference_gaze_rows": 377552,
+  "reference_numerically_uncomputable_rows": 0,
+  "reference_rows_with_neither_eye_code01": 68747,
+  "reference_rows_with_either_eye_code2_4": 78249,
+  "reference_off_display_raw_rows": 64549,
+  "population_episodes_retained": 483,
+  "population_people_retained": 81,
+  "population_source_samples": 12984282,
+  "population_numerically_uncomputable_rows": 0,
+  "heldout_default": {
+    "split": "heldout",
+    "detector": "IVT_default_conservative",
+    "all_row_agreement": 0.7358721287162192,
+    "fixation_sample_F1": 0.8300947507531813,
+    "saccade_sample_F1": 0.7301199219591824,
+    "fixation_event_precision": 0.68101196303352,
+    "fixation_event_recall": 0.8066169199488469,
+    "saccade_event_precision": 0.4458873531734226,
+    "saccade_event_recall": 0.6098040815167022,
+    "macro_F1_fixation_saccade": 0.7801073363561819
+  },
+  "amplitude_summary": {
+    "heldout_matched_pairs": 1582,
+    "median_absolute_angle_error_deg": 0.024203679939336253,
+    "p95_absolute_angle_error_deg": 0.6487298181801646,
+    "maximum_absolute_angle_error_deg": 40.96134989991303,
+    "pairs_including_eye_code2_4": 387
+  },
+  "new_association_models": false,
+  "gates3_4_executed": false
+}

@@ -1,0 +1,22 @@
+{
+  "study": "ismini+rebecca",
+  "command": "verify-gaze-followup",
+  "status": "complete",
+  "package_sha256": "ea3eb43594ecda0e745209936dfdf3e0e8ca97cef256c19a674e2b197307e2d4",
+  "started_utc": "2026-11-28T19:57:11.954500+00:00",
+  "result": {
+    "source_hashes": 353,
+    "output_hashes": 80,
+    "linked_immediate_totals_reproduced": 161,
+    "unique_scored_items": 1127,
+    "time_pupil_differences_reproduced": 392,
+    "matched_recognition_models": 20,
+    "façade_window_rows_checked": 322
+  },
+  "completed_utc": "2026-11-28T19:57:15.783503+00:00",
+  "outputs": {
+    "facade_common_score_sensitivity.csv": "f3be62e921ffd717310a24ee4708452ea91091f70752807ba8565993ff360a75",
+    "facade_common_score_sensitivity.parquet": "5aea87c906801a17fd9dcfdcfe8105c6d1fd5cc78e3c5eb7f3306f810ebf3260",
+    "verification.json": "5938ecadeeb05d417364aeb28b94101e647de688889a4552af0e575c65e2cfff"
+  }
+}

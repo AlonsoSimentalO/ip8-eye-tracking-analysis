@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "consumed_inputs_unchanged": true,
+  "historical_preservation": {
+    "passed": true,
+    "preexisting_files": 20397,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "source_counts_reproduced": true,
+  "all_483_episodes_used": true,
+  "no_subsampling": true,
+  "phase4_not_executed": true
+}

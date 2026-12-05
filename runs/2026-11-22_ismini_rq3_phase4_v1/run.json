@@ -1,0 +1,38 @@
+{
+  "study": "ismini",
+  "command": "ismini-rq3-phase4",
+  "status": "complete",
+  "package_sha256": "da594edb4efaaa0ac24ca8567122b31298dc0edb5f81f7d1bd9b201c5fe39d12",
+  "started_utc": "2026-11-22T17:01:55.130025+00:00",
+  "result": {
+    "candidates": 41,
+    "evaluated_policy_cohort_rows": 160,
+    "participants": 81,
+    "repeats": 5
+  },
+  "completed_utc": "2026-11-22T17:02:21.429542+00:00",
+  "outputs": {
+    "figures/held_out_episode.pdf": "56b95280791c219cfb66fd2626e67f930250b49a1363fc6fdc4b8118917e0c9c",
+    "figures/held_out_episode.png": "7586dfb6a6d1400c669f9843fd91740a3c24379b9af6243d112882de14fa2546",
+    "figures/held_out_episode.svg": "e174af33c22d0f6953be330490dfd6312e89d99ed8106292243494d61a201c3a",
+    "figures/held_out_object.pdf": "7efb4b92f12ecff1875ceee22e7ad7f98d36db2871807431b0020877422f910d",
+    "figures/held_out_object.png": "2de4405c7383a0703945006ad62577124cca88998829c0868593e2277347bfcd",
+    "figures/held_out_object.svg": "c87bc6c3ac5868f1f989c2d1640c2f9dd9a3042390b5beaeb6f684d6519fcb58",
+    "figures/held_out_relative.pdf": "443f1bbf2c195439e6dfeba4aefc9b8a73a7408fb333f298391b9517fea03e19",
+    "figures/held_out_relative.png": "6270b1751cb0b773964b5a7b1ae65d3f795835ddb32d50fdf4379eb02d1dbdc5",
+    "figures/held_out_relative.svg": "31baaa91abca48b1708df3a47250230e7dfe435051eea467f7fff4c0c8aa6278",
+    "figures/held_out_union.pdf": "91933e8b1d2c8c6946e75714edf3a631775bb3686900db340b1129c2d0a792d6",
+    "figures/held_out_union.png": "4e9294f667739b5993e89084140280b015336704892ba8f1d10ce7afa3fee7f0",
+    "figures/held_out_union.svg": "e85ecd41b024e6d2cac1fece6ec4a3f707200c4670f8918295e02c1e8a6a47f2",
+    "fold_assignments.csv": "9169fbd7f673f867a228fb0a5dbd6cee979079150c67d2ba8fa3b62d97b474ba",
+    "fold_assignments.parquet": "b8ab88269fbc10bb4f88833ff3e964e2ecb92980c6680f661a5da5cd08b49107",
+    "held_out_predictions.csv": "be82f2feb1768626af5a6aa402946fbc0b1145358f7246d7884481ec8a7c7e49",
+    "held_out_predictions.parquet": "a61e7eefed1ecf7672b697bae34db3ea372fc613304cb7a756f4e766a98f8b00",
+    "prediction_summary.csv": "a6321afc685be76377918791d4babba1e584f678533b2561a90bf928db1f05a4",
+    "prediction_summary.parquet": "d3154329bfd5810a565d62309c680953e945fee6d94a9b5a272249f0eb3b4a44",
+    "protocol.json": "d42db162d7a7e40500fee269979d654e929b4c0cc8c8f80437e3db7068ffc90d",
+    "repeat_results.csv": "b43b8854c80f955dadbca0de2249c0b7e2fcc57ee407aad3d1cc9b7f6d7cc9fd",
+    "repeat_results.parquet": "0e10f2b689d84ff3aac8b04ebdbb08815ba202ab2fa24aa7fe853c5cff4fc8ae",
+    "sources.json": "f61356585e39ec6afdca7cf7b86aaef66dc5ee501089f75df339412d673535b4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "study": "ismini+rebecca",
+  "command": "verify-gaze-metrics-stage-b",
+  "status": "complete",
+  "package_sha256": "256b4c1480a92a1c431365cffa27248103845b72bdf54475ec18e6d9568e1bf0",
+  "started_utc": "2026-11-28T18:40:40.978954+00:00",
+  "result": {
+    "source_files_verified": 20,
+    "output_hashes_verified": 72,
+    "prediction_comparisons_reconciled": 28,
+    "training_only_K_scales_reproduced": 200,
+    "held_out_K_predictions_reproduced": 7840
+  },
+  "completed_utc": "2026-11-28T18:40:49.257952+00:00",
+  "outputs": {
+    "verification.json": "136e0891b9933e6f537762cf8e5f71ad73a371119649135ec79404e3462b0426"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/ismini_pupil_episodes.parquet": "8bc977801ad3f20ad708f99264ca511cd9b78df1eba8c310b5a2dc10ba7f7381",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/ismini_pupil_bins.parquet": "d60368927118dc110eb196a2facc96fba29e16f2d24f25c21173d058e7e37472",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/rebecca_pupil_episodes.parquet": "3e8170fb8abe14e2ca5a06cb9d35e0e2faf32b8579f282aeef1cb964dfb9f36b",
+  "runs/2026-11-28_gaze_stage_a_pupil_v1/rebecca_pupil_bins.parquet": "1071852412ecbb08da75acf00990d9f07383459f49d7f6bfb46a334e8e91ac4d",
+  "runs/2026-11-28_gaze_stage_a_ismini_events_v2/historical_k_pilot_pairs.parquet": "5b1054ac8f9880c154551510fef5a67a68dbe024e7d4b9d29909db696d3d9686",
+  "runs/2026-11-28_gaze_stage_a_ismini_events_v2/native_matched_triplets.parquet": "f7ceb5cda28401f80490ab748e6b9be867102d95cba0964594731c94d945dcc5",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/rebecca_candidate_k_episodes.parquet": "ecf736f56e0b4f86943e62ddf9c8f7e014da42c43f7c3d702bda3d6baf7ef88e",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/rebecca_candidate_k_pairs.parquet": "4e86692442ff51513833fb07184bcdfacaa77e332ac0725edfc032cb70433978",
+  "runs/2026-11-28_gaze_stage_a_ismini_events_v2/historical_k_pilot_scaling.parquet": "873b5fc1e5c29b0da181a21446b9e5dcc416fe64392ee6c91390841ab0f4a865",
+  "runs/2026-11-28_gaze_stage_a_ismini_events_v2/historical_k_pilot_bins.parquet": "e606e2110d0cf9509cc1b691df8fd1e96ebbb5694a2861653b7df9ee6aba63ff",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/rebecca_candidate_k_scaling.parquet": "b322cecac869c37bd1379d948a7caa34d3ee850404f2554b5a522f0bdb73b061",
+  "runs/2026-11-28_gaze_stage_a_rebecca_events_v2/rebecca_candidate_k_bins.parquet": "5ab6a7d24c01ebe255b31c8f6accbd7da6aca4e182310d9f99d082267b460a0d"
+}

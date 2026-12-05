@@ -1,0 +1,42 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-phase35",
+  "status": "complete",
+  "package_sha256": "91921675b6013f329d20e80dfff2d421677177990f808ca13ff400c1a927d24c",
+  "started_utc": "2026-11-22T19:31:30.205411+00:00",
+  "result": {
+    "validated_features": {
+      "temporal_rms_change": true,
+      "mean_fixation_duration_ms": true
+    },
+    "extension_associations": 6,
+    "consolidated_rows": 12
+  },
+  "completed_utc": "2026-11-22T19:31:32.791202+00:00",
+  "outputs": {
+    "coefficients.csv": "4210aa30227f5b79dda77c1ded9ae704570d7d0c2e6d243b8334837a9efe621c",
+    "coefficients.parquet": "1e5790af920db846956ede46c0d0e36b8efeb6fa91ff5e9cec9c9ae67cf7abff",
+    "consolidated_effects.csv": "e7702337f0445f26d376b16ad8f02793a814843198d6da4137e5e1cc43c6b114",
+    "consolidated_effects.parquet": "0ecee15182c89a6e4ac5909b127b0cecb8e4c50b6e8f6c3633727b21ff4f02ca",
+    "coverage.csv": "26e021bd5d80f411998760a5b6731b39ae6605c5f50197401b4a0a0f0ee6fdb6",
+    "coverage.parquet": "c102fa4e253bcb35e4ecbb25de221646504578a8f5c56686ed15e4eecdc34689",
+    "effects.csv": "6903a9d1cdba9d5a7eee4ab6408401fe33f9b9dbb48149060b6a935328f0de4d",
+    "effects.parquet": "5b32c4ee698c89fd7b29a0bee389ee8685b689a24856f2839a40687f484eff0d",
+    "figures/01_association_effects.pdf": "4d3b631478eb9be2eb84d4c4c0a538011cdc7c84c2ff1d92d440854a2c3cc265",
+    "figures/01_association_effects.png": "6283a2203767adb92c390c2023e6fadf256426aec9d6b16b8d9ad1cefe5d46b1",
+    "figures/01_association_effects.svg": "dce04be80627ad4ceb8fc00387f3b315ac05c730d2266c08e667ccdff36c1b42",
+    "figures/02_primary_residual_diagnostics.pdf": "0cd522a50cc4707c1fdb4091ba6a9b4bfb837803e5b15d41890532d8bee5b63c",
+    "figures/02_primary_residual_diagnostics.png": "45778388c05d631bfeabd88b0d63b6e8fca44a1101f4829dc601bbac86dbd010",
+    "figures/02_primary_residual_diagnostics.svg": "25a385d7b29f1b6bea2d2373c4c9c7f86f7f1f83e130885f5f42c5c0104fb8d9",
+    "fit_diagnostics.csv": "d4d62152d5003e8888084f5007e34d4173cce17f2d0a3fbf4b9b24f5a046008d",
+    "fit_diagnostics.parquet": "82b8df6595199ec7446b452cd54f28e3e5039ad13d87e76d430c0af18081a22c",
+    "influence.csv": "a447283f7cb0772dd957fa42a06eb0068c1d947bd92b5924a76c6a02f2e75ddb",
+    "influence.parquet": "f6073f5e88c22e9c6965a7e6008ffbd813dd86478b2ce25c4b13117baaf07907",
+    "protocol.json": "ec9d3401d26d74db5429204dd8caacea7fa32786faca66e0dfa385c75d29d85b",
+    "residuals.csv": "439a2e7c10feacbbaed29b2fb2e2d49eede4e03a75179fe9835628b7363b6de6",
+    "residuals.parquet": "6b090f854d701cc46d26929d4a48a8a3540b3f4a5f3eb1be220c0ffc2636072d",
+    "sources.json": "b62f11a4c47cc9c2a628e7095e05cbd081b645fb1b7672d59e698fced4b3698c",
+    "vif.csv": "a608c34af9acfe775e0327055ca5f327719df96e4f6f97be71a4eb8a18b43dbe",
+    "vif.parquet": "ed3b0d9211adf0e0ac08d5f2ccdf2d09055721600e6dd4ecf42d33589191d7cf"
+  }
+}

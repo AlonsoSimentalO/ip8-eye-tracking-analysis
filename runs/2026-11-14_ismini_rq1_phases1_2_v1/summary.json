@@ -1,0 +1,186 @@
+{
+  "date": "2026-11-14",
+  "people_with_supplied_scores": 81,
+  "age_groups": {
+    "Older": 39,
+    "Younger": 42
+  },
+  "expected_candidate_learning_episodes": 486,
+  "captured_candidate_learning_episodes": 483,
+  "missing_candidate_learning_episodes": 3,
+  "people_all_six": 80,
+  "unclassified_learning_intervals_retained": 4,
+  "all_learning_intervals": 487,
+  "candidate_learning_samples": 12984282,
+  "all_learning_samples": 13065341,
+  "recordings_registered_and_footer_verified": 264,
+  "score_view_comparisons": 486,
+  "score_conflicts": 0,
+  "supplied_VSM_without_raw_test_answers": [
+    "O35",
+    "Y40"
+  ],
+  "source_order_vs_test_prefix_mismatches": 3,
+  "quality_by_age_style": [
+    {
+      "age_group": "Younger",
+      "condition": "A",
+      "episodes": 84,
+      "participants": 42,
+      "samples": 2253850,
+      "sample_pooled_availability_percent": 84.31128957117821,
+      "sample_pooled_on_display_percent": 84.13270625818045,
+      "episode_availability_median_percent": 90.32743887411888,
+      "episode_availability_minimum_percent": 18.895737412743205,
+      "episodes_at_or_above_50pct": 81,
+      "episodes_at_or_above_80pct": 61
+    },
+    {
+      "age_group": "Younger",
+      "condition": "M",
+      "episodes": 84,
+      "participants": 42,
+      "samples": 2258824,
+      "sample_pooled_availability_percent": 58.0037665617153,
+      "sample_pooled_on_display_percent": 57.793568688839855,
+      "episode_availability_median_percent": 62.07636632056281,
+      "episode_availability_minimum_percent": 3.2788723969043256,
+      "episodes_at_or_above_50pct": 49,
+      "episodes_at_or_above_80pct": 28
+    },
+    {
+      "age_group": "Younger",
+      "condition": "R",
+      "episodes": 84,
+      "participants": 42,
+      "samples": 2260829,
+      "sample_pooled_availability_percent": 38.13623232893775,
+      "sample_pooled_on_display_percent": 38.07881976036224,
+      "episode_availability_median_percent": 26.164130027068566,
+      "episode_availability_minimum_percent": 0.6202183762905742,
+      "episodes_at_or_above_50pct": 31,
+      "episodes_at_or_above_80pct": 12
+    },
+    {
+      "age_group": "Older",
+      "condition": "A",
+      "episodes": 77,
+      "participants": 39,
+      "samples": 2066120,
+      "sample_pooled_availability_percent": 77.17184868255474,
+      "sample_pooled_on_display_percent": 76.9763614891681,
+      "episode_availability_median_percent": 86.66320127724353,
+      "episode_availability_minimum_percent": 1.9292132770951769,
+      "episodes_at_or_above_50pct": 65,
+      "episodes_at_or_above_80pct": 49
+    },
+    {
+      "age_group": "Older",
+      "condition": "M",
+      "episodes": 77,
+      "participants": 39,
+      "samples": 2072391,
+      "sample_pooled_availability_percent": 72.31092009181666,
+      "sample_pooled_on_display_percent": 72.14304636528531,
+      "episode_availability_median_percent": 85.11316072156166,
+      "episode_availability_minimum_percent": 5.23168908819133,
+      "episodes_at_or_above_50pct": 61,
+      "episodes_at_or_above_80pct": 43
+    },
+    {
+      "age_group": "Older",
+      "condition": "R",
+      "episodes": 77,
+      "participants": 39,
+      "samples": 2072268,
+      "sample_pooled_availability_percent": 70.86650954413233,
+      "sample_pooled_on_display_percent": 70.81231771180175,
+      "episode_availability_median_percent": 83.5090585090585,
+      "episode_availability_minimum_percent": 3.009336755570435,
+      "episodes_at_or_above_50pct": 59,
+      "episodes_at_or_above_80pct": 45
+    }
+  ],
+  "score_descriptives": [
+    {
+      "field": "MRT40",
+      "age_group": "Younger",
+      "n": 42,
+      "minimum": 8.0,
+      "q25": 15.0,
+      "median": 22.0,
+      "q75": 28.75,
+      "maximum": 40.0,
+      "mean": 22.023809523809526,
+      "sample_sd": 8.469423038022144
+    },
+    {
+      "field": "MRT40",
+      "age_group": "Older",
+      "n": 39,
+      "minimum": 4.0,
+      "q25": 9.5,
+      "median": 14.0,
+      "q75": 17.0,
+      "maximum": 40.0,
+      "mean": 14.435897435897436,
+      "sample_sd": 7.111128683064209
+    },
+    {
+      "field": "VSM24",
+      "age_group": "Younger",
+      "n": 42,
+      "minimum": -2.0,
+      "q25": 13.25,
+      "median": 20.0,
+      "q75": 24.0,
+      "maximum": 24.0,
+      "mean": 18.166666666666668,
+      "sample_sd": 6.230987341668455
+    },
+    {
+      "field": "VSM24",
+      "age_group": "Older",
+      "n": 39,
+      "minimum": -4.0,
+      "q25": 2.0,
+      "median": 10.0,
+      "q75": 14.0,
+      "maximum": 20.0,
+      "mean": 7.897435897435898,
+      "sample_sd": 7.070304362520574
+    }
+  ],
+  "score_overlap": {
+    "MRT40": {
+      "lower": 8.0,
+      "upper": 40.0,
+      "nonempty": true,
+      "counts_in_common_range": {
+        "Younger": 42,
+        "Older": 33
+      },
+      "interpretation": "Observed marginal range intersection only; no equivalence, adequate local density or causal identification established."
+    },
+    "VSM24": {
+      "lower": -2.0,
+      "upper": 20.0,
+      "nonempty": true,
+      "counts_in_common_range": {
+        "Younger": 24,
+        "Older": 37
+      },
+      "interpretation": "Observed marginal range intersection only; no equivalence, adequate local density or causal identification established."
+    },
+    "joint_common_range_rectangle": {
+      "Younger": 24,
+      "Older": 32
+    }
+  },
+  "participant_exclusions_applied": false,
+  "raw_submissions_selected": false,
+  "feature_extraction_performed": false,
+  "models_or_inferential_tests_performed": false,
+  "gaze_sample_payloads_read": false,
+  "gate_A": "Phases 1-2 completed; proceed to a bounded feature pilot only after review. Quality differences remain substantive; no eligibility threshold frozen."
+}

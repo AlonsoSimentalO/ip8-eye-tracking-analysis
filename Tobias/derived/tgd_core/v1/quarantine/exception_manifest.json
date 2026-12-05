@@ -1,0 +1,84 @@
+{
+  "source_files_moved": false,
+  "exceptions": [
+    {
+      "project": "PS",
+      "file_group_alias": "PS-F001",
+      "native_id": "183eca7e-512b-4314-b316-c571ab8bd342",
+      "status": "quarantined_unlinked",
+      "reason": "No current database recording/participant or TSV identity linkage",
+      "converted_to_main_dataset": false,
+      "source_untouched": true,
+      "samples": 10344,
+      "structural_core_recoverable": true,
+      "clocks_monotonic": true,
+      "core_floats_finite": true,
+      "validity_pairs": {
+        "0,0": 9805,
+        "4,0": 22,
+        "0,4": 112,
+        "4,4": 389,
+        "3,1": 14,
+        "2,2": 2
+      },
+      "metadata_support": "Unresolved: geometry, test, participant and recording linkage are not assigned"
+    },
+    {
+      "project": "PS",
+      "file_group_alias": "PS-F005",
+      "native_id": "795eb8bc-657c-42a4-afbf-30c6f1e85f14",
+      "status": "quarantined_unlinked",
+      "reason": "No current database recording/participant or TSV identity linkage",
+      "converted_to_main_dataset": false,
+      "source_untouched": true,
+      "samples": 15581,
+      "structural_core_recoverable": true,
+      "clocks_monotonic": true,
+      "core_floats_finite": true,
+      "validity_pairs": {
+        "0,0": 14751,
+        "4,4": 594,
+        "0,4": 117,
+        "4,0": 50,
+        "2,2": 3,
+        "3,1": 65,
+        "1,3": 1
+      },
+      "metadata_support": "Unresolved: geometry, test, participant and recording linkage are not assigned"
+    },
+    {
+      "project": "PS",
+      "file_group_alias": "PS-F010",
+      "native_id": "d72192d0-96c2-410f-97e2-f05227770741",
+      "status": "quarantined_unlinked",
+      "reason": "No current database recording/participant or TSV identity linkage",
+      "converted_to_main_dataset": false,
+      "source_untouched": true,
+      "samples": 10532,
+      "structural_core_recoverable": true,
+      "clocks_monotonic": true,
+      "core_floats_finite": true,
+      "validity_pairs": {
+        "0,0": 9510,
+        "4,4": 793,
+        "0,4": 51,
+        "4,0": 109,
+        "3,1": 14,
+        "1,3": 48,
+        "2,2": 7
+      },
+      "metadata_support": "Unresolved: geometry, test, participant and recording linkage are not assigned"
+    },
+    {
+      "project": "TC",
+      "recording_alias": "TC-R001",
+      "status": "quarantined_unsupported_version",
+      "version": "3.4.1",
+      "samples_header": 1690,
+      "paired_count_matches": true,
+      "reader_rejects_version": true,
+      "payload_decoded": false,
+      "source_untouched": true
+    }
+  ]
+}

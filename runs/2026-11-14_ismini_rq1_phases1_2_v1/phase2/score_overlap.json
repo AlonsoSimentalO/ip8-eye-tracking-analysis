@@ -1,0 +1,26 @@
+{
+  "MRT40": {
+    "lower": 8.0,
+    "upper": 40.0,
+    "nonempty": true,
+    "counts_in_common_range": {
+      "Younger": 42,
+      "Older": 33
+    },
+    "interpretation": "Observed marginal range intersection only; no equivalence, adequate local density or causal identification established."
+  },
+  "VSM24": {
+    "lower": -2.0,
+    "upper": 20.0,
+    "nonempty": true,
+    "counts_in_common_range": {
+      "Younger": 24,
+      "Older": 37
+    },
+    "interpretation": "Observed marginal range intersection only; no equivalence, adequate local density or causal identification established."
+  },
+  "joint_common_range_rectangle": {
+    "Younger": 24,
+    "Older": 32
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "study": "rebecca",
+  "command": "rebecca-rq3-age",
+  "status": "complete",
+  "package_sha256": "d0bd8a2a254b111a0bb6812e9bc60e8af896b9f4e67cdbcaa72e2c507995e9da",
+  "started_utc": "2026-11-28T15:17:45.413033+00:00",
+  "result": {
+    "linked_routes": 236,
+    "linked_people": 59,
+    "behavior_people": 60,
+    "reproduced_original_jrd_fits": 12,
+    "independently_checked_fits": 39,
+    "recognition_as_outcome_fitted": false
+  },
+  "completed_utc": "2026-11-28T15:17:48.110140+00:00",
+  "outputs": {
+    "age_curves.csv": "325ecf9b9c78baa09c093fcb2d79ebf7b3bd1d3f7b603e598800fe3f4ba986ef",
+    "age_curves.parquet": "eeeb9993750d677b33c3b68a9f330189d3dd5eff23544180752f6947706c5be8",
+    "age_effects.csv": "ca0becb478131a6c49b5e3ff3b6f220f46505dec6248647dc5d86e0989eeddcb",
+    "age_effects.parquet": "756bb9bdbf044a0cc9900b9bb799b9a651ed51c87e6475ba5cc2d1b5e9565b6b",
+    "coverage_by_age.csv": "8a9c33f888ec74a049220fa2a566333d6f5bbb009585bacd9a6cdf0a7d91e477",
+    "coverage_by_age.parquet": "4ea8b0bf759eb1d9d0e42b29b2dacb19c005f1988c9cbedcbea4c85a758baed5",
+    "diagnostics.csv": "89d694de2cffb92ceefd064cd8765e8b1f1468579cbccd07d765b3c907c8685a",
+    "diagnostics.parquet": "90f9494ef5a82d9cd88c19c191c299b8b8c3c7f6206fad993d62aed5d4cb3480",
+    "figures/01_continuous_age_patterns.pdf": "94eec08a52383c56b6c6db030bf31ce629199ec5dc9a635579b25b1deaf062b1",
+    "figures/01_continuous_age_patterns.png": "7491c388e84b155f6571c4cbf6c49437c98caafcafdab30d8e22015e6b7b6002",
+    "figures/01_continuous_age_patterns.svg": "a9cffd6444f59d8f30c517a891af03008c2139dd08a41e5d102c688160a73e32",
+    "figures/02_jrd_age_adjustment.pdf": "6e36087519ad3c9e5c89f05484ed96e78b69d83695cc2e7d5ec767ea4885e697",
+    "figures/02_jrd_age_adjustment.png": "6975b34e63564cebb89dd39fcda6d505068f35fcae28061ee2808f7fee8024da",
+    "figures/02_jrd_age_adjustment.svg": "2c02b324f6fc052dc4b987bc77c1fd303e269200eb1aaf07e22a81e4d3ac5de1",
+    "influence.csv": "09de697664d803fa9f5dcdd1c813428faa0824a001f3b978b56217cc87d58266",
+    "influence.parquet": "d8cc3dc02785463b70e1139e4faad876b3f5467bad4082cca971d4363ae2b199",
+    "jrd_comparisons.csv": "6e113f190d3703435c4d3c012d4b9314a1f3fe9ab0b4328a32031de2d1b86c44",
+    "jrd_comparisons.parquet": "b13f7523433ab63d9f9ed83dfc37101fb47392d09e469cf4f122301b15ab9867",
+    "protocol.json": "5c7f18bbee7e14e5d39c05384a4732baaa06775eec997007b94ccd2aa1618f27",
+    "sources.json": "12d232b43ad6b8d46853cdd23e9cd31726e5305ff45f254156842387a37440ec"
+  }
+}

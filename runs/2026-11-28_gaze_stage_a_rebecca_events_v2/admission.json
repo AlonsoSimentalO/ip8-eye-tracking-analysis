@@ -1,0 +1,25 @@
+{
+  "recordings": 59,
+  "episode_policy_rows": 472,
+  "candidate_pairs_both_policies": 225882,
+  "stable_episode_fraction": {
+    "Flexible": 1.0,
+    "Strict": 1.0
+  },
+  "centroid_gate_passed": true,
+  "candidate_k_pairs": 225882,
+  "K_bin_stability_fraction": {
+    "Flexible": 1.0,
+    "Strict": 1.0
+  },
+  "exploratory_K_shape_gate_passed": true,
+  "physiological_endpoint_amplitude_admitted": false,
+  "amplitude_eligible_episodes": {
+    "Flexible": 207,
+    "Strict": 195
+  },
+  "temporal_eligible_episodes": {
+    "Flexible": 199,
+    "Strict": 195
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-15",
+  "preparation": "runs/2026-11-14_ismini_rq1_phases1_2_v1",
+  "phase3": "runs/2026-11-15_ismini_rq1_phase3_v1",
+  "score_review": "runs/2026-11-14_ismini_rq1_review_v1/README.md",
+  "demographic_sources": [
+    "Ismini/survey_data/raw/handover_2026-11-13/Data/DemographicsYoung.txt",
+    "Ismini/survey_data/raw/handover_2026-11-13/Data/DemographicsOlder.txt"
+  ],
+  "versions": {
+    "Strict": {
+      "max_validity": 0,
+      "overall_percent": 80,
+      "bin_minimum_percent": 50,
+      "role": "primary"
+    },
+    "Flexible": {
+      "max_validity": 1,
+      "overall_percent": 50,
+      "bin_minimum_percent": 30,
+      "role": "exploratory_lower_support"
+    }
+  },
+  "features": [
+    "rms_spatial_dispersion",
+    "normalized_grid_entropy"
+  ],
+  "grid": 4,
+  "gap_limit_us": 5000,
+  "time_bins": 10,
+  "scope": "All 483 captured candidate-linked learning episodes retained per version. Eligibility gates feature use, never removes registry rows. No random subsampling, resampling, inferential tests, score repair or Phase 5.",
+  "threshold_assessment": "Flexible 50/30 is defensible only as a declared exploratory lower-support sensitivity: up to half of overall exposure and 70 percent of a temporal bin may be unobserved. It is not a validated universal criterion or equivalent to Strict. Thresholds fixed before feature/score relationships.",
+  "validity_evidence": {
+    "author": "Tobii AB",
+    "title": "Tobii Studio User's Manual 3.4.5",
+    "section": "10.10.9.1",
+    "printed_page": 138,
+    "url": "https://doczz.net/doc/3029088/tobii-studio-user-s-manual",
+    "corroboration_url": "https://archive.measuringbehavior.org/mb2010/files/tutorials/Tobii_MB2010_tutorial_handouts.pdf",
+    "corroboration_page": 42,
+    "interpretation": "Legacy pair (1,3)/(3,1): one eye found, assigned probably left/right. Use the code-1 eye only; code 3 is not a second reliable eye. Code 2 ambiguous and codes 3/4 excluded. Code 1 is not a numeric calibration-accuracy guarantee. Manual is adjacent to recorded Studio 3.4.6, with observed pair validation. Do not substitute modern binary SDK validity semantics."
+  }
+}

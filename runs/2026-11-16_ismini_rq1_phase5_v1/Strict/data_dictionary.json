@@ -1,0 +1,47 @@
+{
+  "labels": {
+    "rms_spatial_dispersion": "RMS Spatial Dispersion",
+    "normalized_grid_entropy": "Normalized Grid Entropy",
+    "Older": "Older minus Younger (conditional)",
+    "Mixed": "Mixed minus Abstract",
+    "Realistic": "Realistic minus Abstract",
+    "MRT_z": "MRT per full-cohort SD",
+    "VSM_z": "VSM per full-cohort SD",
+    "Support_between_10pp": "Between-person support per 10 pp",
+    "Support_within_10pp": "Within-person support per 10 pp"
+  },
+  "references": [
+    "Younger",
+    "Abstract",
+    "P1",
+    "Part1"
+  ],
+  "score_scaling": {
+    "MRT40": {
+      "n": 81,
+      "minimum": 4.0,
+      "q25": 12.0,
+      "median": 16.0,
+      "q75": 24.0,
+      "maximum": 40.0,
+      "mean": 18.37037037037037,
+      "sample_sd": 8.679637729255242
+    },
+    "VSM24": {
+      "n": 81,
+      "minimum": -4.0,
+      "q25": 6.0,
+      "median": 14.0,
+      "q75": 20.0,
+      "maximum": 24.0,
+      "mean": 13.222222222222221,
+      "sample_sd": 8.384509526501832
+    }
+  },
+  "estimates_units": "original feature units; ability per full-81 SD; support per 10 percentage points",
+  "registry": "all 483 episodes with every original Phase 4 field retained",
+  "model_membership": "exact interval keys and transformed covariates per subset",
+  "residuals": "conditional residuals include participant BLUP where mixed model is usable",
+  "influence": "fixed-variance delete-participant GLS, not exclusions",
+  "intervals": "pointwise 95%, no multiplicity adjustment; no causal interpretation"
+}

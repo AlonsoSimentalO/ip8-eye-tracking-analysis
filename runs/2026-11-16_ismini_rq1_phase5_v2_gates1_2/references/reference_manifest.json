@@ -1,0 +1,302 @@
+{
+  "segments": [
+    {
+      "part": "Part1",
+      "recording_id": "da5dfb48-d755-43ec-8213-31fce06dfe83",
+      "recording_alias": "IS-R233",
+      "participant_id": "0508f251-7fbe-40bd-b6bb-dec44b52b524",
+      "candidate_person": "C0011",
+      "file": "Part1_IS-R233.npz",
+      "samples": 26996,
+      "first_native_index": 9580,
+      "last_native_index": 36575,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part1",
+      "recording_id": "f4a5103b-39e9-4090-af76-a36e32113bb3",
+      "recording_alias": "IS-R250",
+      "participant_id": "6927ad90-e1b7-4f50-9881-cfd7b11c1546",
+      "candidate_person": "C0012",
+      "file": "Part1_IS-R250.npz",
+      "samples": 27002,
+      "first_native_index": 7546,
+      "last_native_index": 34547,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part1",
+      "recording_id": "cc23817e-21b6-4108-8a7e-923130f48c48",
+      "recording_alias": "IS-R223",
+      "participant_id": "7e55bc70-f143-41c3-990b-ee6f7c5a729d",
+      "candidate_person": "C0013",
+      "file": "Part1_IS-R223.npz",
+      "samples": 27005,
+      "first_native_index": 12047,
+      "last_native_index": 39051,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part1",
+      "recording_id": "a4414920-9373-4e34-92fe-11e77d2f34d6",
+      "recording_alias": "IS-R178",
+      "participant_id": "83265d6f-f27b-4403-b75d-3170bb7242a6",
+      "candidate_person": "C0014",
+      "file": "Part1_IS-R178.npz",
+      "samples": 27001,
+      "first_native_index": 8581,
+      "last_native_index": 35581,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1344.9986572265625
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part1",
+      "recording_id": "e3a68335-3d91-4734-a66f-4865eab5c3e1",
+      "recording_alias": "IS-R243",
+      "participant_id": "5d9f0f0e-f6e2-42c3-b654-c2613a1fc5c9",
+      "candidate_person": "C0015",
+      "file": "Part1_IS-R243.npz",
+      "samples": 26997,
+      "first_native_index": 8425,
+      "last_native_index": 35421,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part1",
+      "recording_id": "e306e7c1-9788-4b0d-89ad-9ad34ff4ee68",
+      "recording_alias": "IS-R241",
+      "participant_id": "9f274d76-68d2-41f0-88f8-657d59c0934d",
+      "candidate_person": "C0033",
+      "file": "Part1_IS-R241.npz",
+      "samples": 28268,
+      "first_native_index": 6807,
+      "last_native_index": 35074,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part1",
+      "recording_id": "6d162163-7009-48e1-b182-0a637eb8173d",
+      "recording_alias": "IS-R108",
+      "participant_id": "c952f60c-ae03-4369-984e-f415adc00dcd",
+      "candidate_person": "C0039",
+      "file": "Part1_IS-R108.npz",
+      "samples": 27001,
+      "first_native_index": 8048,
+      "last_native_index": 35048,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1344.9986572265625
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part2",
+      "recording_id": "505d2408-1496-4299-9b05-a52e3cdbf7e9",
+      "recording_alias": "IS-R080",
+      "participant_id": "48aeb3e3-b817-4cb3-a171-3da3733c4c42",
+      "candidate_person": "C0011",
+      "file": "Part2_IS-R080.npz",
+      "samples": 26752,
+      "first_native_index": 3630,
+      "last_native_index": 30381,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part2",
+      "recording_id": "6a4d4164-080a-4c50-9bab-33866eb4a1ec",
+      "recording_alias": "IS-R107",
+      "participant_id": "04d6ccde-c7cf-4139-a17f-a517169ca577",
+      "candidate_person": "C0012",
+      "file": "Part2_IS-R107.npz",
+      "samples": 26752,
+      "first_native_index": 10297,
+      "last_native_index": 37048,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part2",
+      "recording_id": "904b7520-c316-4bf2-9d10-c351a9032377",
+      "recording_alias": "IS-R151",
+      "participant_id": "340be972-cf86-427a-9ef0-09b8a1f58f2a",
+      "candidate_person": "C0013",
+      "file": "Part2_IS-R151.npz",
+      "samples": 26756,
+      "first_native_index": 2077,
+      "last_native_index": 28832,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part2",
+      "recording_id": "12a2dfa1-963c-4a50-bca7-0b002dd057ff",
+      "recording_alias": "IS-R024",
+      "participant_id": "4dadece2-d5c4-4a23-95ac-6125c2fe5184",
+      "candidate_person": "C0014",
+      "file": "Part2_IS-R024.npz",
+      "samples": 26754,
+      "first_native_index": 8101,
+      "last_native_index": 34854,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1344.9986572265625
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part2",
+      "recording_id": "87d89297-d8d0-4422-a046-55beecd24acc",
+      "recording_alias": "IS-R144",
+      "participant_id": "311f78a0-06bf-43ca-b048-c8c6cd0f978c",
+      "candidate_person": "C0015",
+      "file": "Part2_IS-R144.npz",
+      "samples": 26756,
+      "first_native_index": 1888,
+      "last_native_index": 28643,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part2",
+      "recording_id": "e56ef31f-dc92-4816-8f85-fbcbaa7c9650",
+      "recording_alias": "IS-R244",
+      "participant_id": "2294ddc0-b9de-4a3b-baee-79fc9302dd40",
+      "candidate_person": "C0033",
+      "file": "Part2_IS-R244.npz",
+      "samples": 26757,
+      "first_native_index": 9822,
+      "last_native_index": 36578,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1345.0
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    },
+    {
+      "part": "Part2",
+      "recording_id": "fd52cddc-e66d-46fc-992b-9133313f89dd",
+      "recording_alias": "IS-R262",
+      "participant_id": "6d782790-6a36-4baa-893e-ac409ef5b421",
+      "candidate_person": "C0039",
+      "file": "Part2_IS-R262.npz",
+      "samples": 26755,
+      "first_native_index": 2339,
+      "last_native_index": 29093,
+      "geometry": {
+        "display_width_px": 1280,
+        "display_height_px": 720,
+        "tracking_width_mm": 2406.0,
+        "tracking_height_mm": 1344.9986572265625
+      },
+      "alignment": "all exact eye-tracker clock, contiguous native indices"
+    }
+  ],
+  "settings": {
+    "Part1": {
+      "filters": {
+        "I-VT filter": 190284,
+        "": 1
+      },
+      "total_rows": 190285,
+      "non_gaze_rows": 15
+    },
+    "Part2": {
+      "filters": {
+        "I-VT filter": 187296,
+        "": 1
+      },
+      "total_rows": 187297,
+      "non_gaze_rows": 15
+    }
+  },
+  "fields": [
+    "RecordingTimestamp",
+    "FixationIndex",
+    "SaccadeIndex",
+    "GazeEventDuration",
+    "FixationPointX (MCSpx)",
+    "FixationPointY (MCSpx)",
+    "SaccadicAmplitude",
+    "EyePosLeftX (ADCSmm)",
+    "EyePosLeftY (ADCSmm)",
+    "EyePosLeftZ (ADCSmm)",
+    "EyePosRightX (ADCSmm)",
+    "EyePosRightY (ADCSmm)",
+    "EyePosRightZ (ADCSmm)",
+    "DistanceLeft",
+    "DistanceRight",
+    "GazePointLeftX (ADCSmm)",
+    "GazePointLeftY (ADCSmm)",
+    "GazePointRightX (ADCSmm)",
+    "GazePointRightY (ADCSmm)",
+    "ValidityLeft",
+    "ValidityRight"
+  ],
+  "event_type_codes": {
+    "0": "Unclassified",
+    "1": "Fixation",
+    "2": "Saccade"
+  }
+}

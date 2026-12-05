@@ -1,0 +1,44 @@
+{
+  "study": "ismini",
+  "command": "ismini-aoi-coarse",
+  "status": "complete",
+  "package_sha256": "5fd8f614cc36a529878adfe86fe5535e64c6aba56165931c12d70acbefdb431c",
+  "started_utc": "2026-11-20T15:12:26.473047+00:00",
+  "result": {
+    "Strict": {
+      "observed_coarse_fractions": 44,
+      "dwell_005_flags": 15,
+      "median_max_dwell_change": 0.038684002014444996,
+      "median_100ms_count": 2.0,
+      "transition_nonzero_baseline_windows": 15,
+      "transition_020_flags": 15,
+      "median_maximum_absolute_count_change": 2.0
+    },
+    "Flexible": {
+      "observed_coarse_fractions": 44,
+      "dwell_005_flags": 15,
+      "median_max_dwell_change": 0.038680329742840414,
+      "median_100ms_count": 2.0,
+      "transition_nonzero_baseline_windows": 15,
+      "transition_020_flags": 15,
+      "median_maximum_absolute_count_change": 2.0
+    }
+  },
+  "completed_utc": "2026-11-20T15:14:03.355501+00:00",
+  "outputs": {
+    "coarse_dwell.csv": "41df3191a05a721dfdcf2f07e238e76841d2e4a7ed3248418c799f1c1606c8af",
+    "coarse_dwell.parquet": "100c818463e03fc023663936bd02f57fe8f9d8b0ff788cb1f9a78c2df16c4c56",
+    "coarse_dwell_stability.csv": "a1f978c9dbf34ce35777811a5643fb7494543229e9030d3a523e25706ef43204",
+    "coarse_dwell_stability.parquet": "83b9078701a07b826ba1991712650e2daacf38894647c995cd8baa8d71e8324f",
+    "coarse_transition_stability.csv": "b53ce78f28f8774db181ee519ba2275b34193b4fb11ee60000402775b19b38a5",
+    "coarse_transition_stability.parquet": "bdebd6a1340fa98c3c298c2e05d3fd4bb8e37f980be5be4fd2ee96be64377f33",
+    "coarse_transitions.csv": "0dda3ef9690e6e75f308472b2a23ad1eb34c541fe58798f49b0b311cf9934ccf",
+    "coarse_transitions.parquet": "8161cf1505d32cef1f3f149964afc043f15c565092f1f8a8627df970522588f1",
+    "figures/01_coarse_stability.pdf": "4c807878f1b31163e91f87c45c901e974422191c1af0dbe43998b11480fe92a2",
+    "figures/01_coarse_stability.png": "7255fa9393b05f39e0c295a35dd51c696aab31cb76ef2119bc5b0dfc3237d315",
+    "figures/01_coarse_stability.svg": "3e234f523f5e6b05e746cd8a65a1a9deba466de57dcab19cb9ebf060f4b558b1",
+    "protocol_before_coarse_measurement.json": "f1333ca037d1b5f6e810715eabfc89a7da0ded3f07d3542799bfeb695a200f64",
+    "README.md": "bf51513f97d41590fab800c7d32deb3927f2126a7035ac7a079dd01a755f7c91",
+    "summary.json": "f7ffaa68d39e690bd6d23018c58665d2c51ab4bd021d0d5355b77530afc1566c"
+  }
+}

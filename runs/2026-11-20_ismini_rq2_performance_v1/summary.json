@@ -1,0 +1,39 @@
+{
+  "source_score_cells": 486,
+  "source_participants": 81,
+  "linked_gaze_intervals": 483,
+  "score_cells_without_gaze": 3,
+  "coverage": [
+    {
+      "policy": "Strict",
+      "captured": 483,
+      "eligible_episodes": 226,
+      "eligible_people": 67,
+      "Younger": 33,
+      "Older": 34
+    },
+    {
+      "policy": "Flexible",
+      "captured": 483,
+      "eligible_episodes": 313,
+      "eligible_people": 79,
+      "Younger": 40,
+      "Older": 39
+    }
+  ],
+  "supported_exact_stimulus_score_cells": {
+    "Strict": 7,
+    "Flexible": 13
+  },
+  "attempted_fits": 24,
+  "estimated_fits": 24,
+  "mixed_effects_fits": 24,
+  "cluster_OLS_fallback_fits": 0,
+  "supported_primary_age_contrasts_unique_per_policy_metric_score": 18,
+  "supported_primary_age_intervals_excluding_zero": 0,
+  "maximum_GLS_crosscheck_error": 2.2083029849184754e-15,
+  "rq2_status": "Bounded ability and immediate-recall branches complete; practical similarity not established",
+  "new_gaze_metrics": 0,
+  "new_gaze_extraction": false,
+  "RQ3_started": false
+}

@@ -1,0 +1,63 @@
+{
+  "phase": "F",
+  "version": "quality-eda-v1",
+  "protocol_sha256": "b3527babd4a2bbbec6434b159adca6b48823955d12cab4792d8344dceacbeea9",
+  "outputs": {
+    "candidate_condition_quality.csv": {
+      "sha256": "8804127616a19da5a8cda7c29ca28d1fda13e180ede801d06d1b13f181923916",
+      "bytes": 189739
+    },
+    "interval_quality.parquet": {
+      "sha256": "e1737593763dbd7b0b89f56a2c62ca22cfdfbe4d03ea0a6375f098e811571211",
+      "bytes": 244490
+    },
+    "measurement_histograms.npz": {
+      "sha256": "c918209382560c0ddc98db3267e2a9fa8f1c00bcf3941c66ddb17078b6abe510",
+      "bytes": 622512
+    },
+    "native_participant_quality.csv": {
+      "sha256": "c92d6f01728bfc1c95b58e7e07107ce402d3b1e2972125a8daa6cba94e8fcad0",
+      "bytes": 55026
+    },
+    "pooled_quality.csv": {
+      "sha256": "c5325b9c1a3891af0b145d878d5d009df24593b39d7e2e89d867be07a2ab5c19",
+      "bytes": 191003
+    },
+    "protocol.json": {
+      "sha256": "b3527babd4a2bbbec6434b159adca6b48823955d12cab4792d8344dceacbeea9",
+      "bytes": 9141
+    },
+    "recording_activity_condition_quality.csv": {
+      "sha256": "7b05311111f3312d2b22c4b3330c8a4178c94aaa13327da6c36bd25179ebcff8",
+      "bytes": 943608
+    },
+    "recording_quality.csv": {
+      "sha256": "f36f2807953e4d3561079e533a0e02ce843f663098e02e85e5f3abbe7eb6d340",
+      "bytes": 84476
+    },
+    "spatial_histograms.npz": {
+      "sha256": "e0ae10e5e31dfccf0b50ac94c2edcd5090a81076a12e05ec73db4b0e396a642f",
+      "bytes": 546815
+    },
+    "timestamp_interval_histograms.json": {
+      "sha256": "805a397b4513f24efe8eedabdc2c91fd4c0ce9105e3722acb21a375b9db8bd83",
+      "bytes": 15735
+    },
+    "time_bins_5s.csv": {
+      "sha256": "5b8d527400fe1d3ec9a9df0cc3a5f83337972bc0f292d32c57e18b3b96cffa44",
+      "bytes": 1031829
+    },
+    "unavailable_run_durations.npz": {
+      "sha256": "aaf86d22d7ba39cf9ffebe193e1c24bac3f52093875f7a2170d2e805404ed86d",
+      "bytes": 96868
+    }
+  },
+  "guards": {
+    "source_hashes_unchanged": true,
+    "core_tree_unchanged": true,
+    "structure_tree_unchanged": true,
+    "original_tree_unchanged": true,
+    "ismini_unchanged": true
+  },
+  "exclusions_applied": false
+}

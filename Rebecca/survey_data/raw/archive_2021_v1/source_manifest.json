@@ -1,0 +1,104 @@
+{
+  "version": "surveymonkey-integration-v1",
+  "archive_path": "SurveyMonkey_Fernando_January2021.zip",
+  "archive_sha256": "9bfbe01cef46d1f11d66b56d76a7a3706113544c697f848e41be4abcb3c26df6",
+  "study": "rebecca",
+  "members": [
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/Navigation-Study-2017_Visuospatial-Memory-Test_design.pdf",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 525285,
+      "zip_crc32": "0b051706",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Rebecca/survey_data/raw/archive_2021_v1/Navigation-Study-2017_Visuospatial-Memory-Test/Navigation-Study-2017_Visuospatial-Memory-Test_design.pdf",
+      "sha256": "aaf9acbf39fdebd2987b9fb6c8952175c0b695311ef6cfa8ff876605c893b7f9"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/individual_responses/Navigation-Study-2017_Visuospatial-Memory-Test_individual-responses.pdf",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 245799,
+      "zip_crc32": "2ccc2d13",
+      "retain": true,
+      "purpose": "individual response report; additional completion/status evidence",
+      "raw_path": "Rebecca/survey_data/raw/archive_2021_v1/Navigation-Study-2017_Visuospatial-Memory-Test/individual_responses/Navigation-Study-2017_Visuospatial-Memory-Test_individual-responses.pdf",
+      "sha256": "e07c123b6c9f66669cbfabbdf7c3f3f91f8b13638f0b5db9347b5b897de50470"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/responses_data/Navigation-Study-2017_Visuospatial-Memory-Test_responses_condensed.csv",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 8483,
+      "zip_crc32": "b26825b2",
+      "retain": true,
+      "purpose": "canonical labeled individual responses",
+      "raw_path": "Rebecca/survey_data/raw/archive_2021_v1/Navigation-Study-2017_Visuospatial-Memory-Test/responses_data/Navigation-Study-2017_Visuospatial-Memory-Test_responses_condensed.csv",
+      "sha256": "5eee7d716649abbae4fcd7b0ed1daf8e782bf8da7f47555587862189bf144ad3"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/responses_data/Navigation-Study-2017_Visuospatial-Memory-Test_responses_condensed.xlsx",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 12188,
+      "zip_crc32": "5eb5d1a3",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/responses_data/Navigation-Study-2017_Visuospatial-Memory-Test_responses_expanded.csv",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 16319,
+      "zip_crc32": "416d7a02",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/responses_data/Navigation-Study-2017_Visuospatial-Memory-Test_responses_expanded.xlsx",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 13453,
+      "zip_crc32": "c4b20589",
+      "retain": false,
+      "purpose": "alternative response encoding/format; retained in original ZIP"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/summary_data/Navigation-Study-2017_Visuospatial-Memory-Test_summary.csv",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 1189,
+      "zip_crc32": "7a0a91dd",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/summary_data/Navigation-Study-2017_Visuospatial-Memory-Test_summary.pdf",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 66043,
+      "zip_crc32": "7d798683",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/summary_data/Navigation-Study-2017_Visuospatial-Memory-Test_summary.pptx",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 214471,
+      "zip_crc32": "7c708135",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/2_not-filed/Navigation-Study-2017_Visuospatial-Memory-Test/summary_data/Navigation-Study-2017_Visuospatial-Memory-Test_summary.xlsx",
+      "survey_folder": "Navigation-Study-2017_Visuospatial-Memory-Test",
+      "bytes": 14500,
+      "zip_crc32": "bb709397",
+      "retain": false,
+      "purpose": "aggregate/alternative material; retained in original ZIP, not a verified scoring key"
+    },
+    {
+      "zip_member": "SurveyMonkey/rebecca-meier/Copy-of-Demographic_Pre-questionnaire_1W_EN/Copy-of-Demographic_Pre-questionnaire_1W_EN_design.pdf",
+      "survey_folder": "Copy-of-Demographic_Pre-questionnaire_1W_EN",
+      "bytes": 164762,
+      "zip_crc32": "7d952775",
+      "retain": true,
+      "purpose": "questionnaire definition, instructions and visual stimuli",
+      "raw_path": "Rebecca/survey_data/raw/archive_2021_v1/Copy-of-Demographic_Pre-questionnaire_1W_EN/Copy-of-Demographic_Pre-questionnaire_1W_EN_design.pdf",
+      "sha256": "32887962522dbf4519431fd14b7d52b68e09bf113ecb5b2994b0f8afb2a83744"
+    }
+  ]
+}

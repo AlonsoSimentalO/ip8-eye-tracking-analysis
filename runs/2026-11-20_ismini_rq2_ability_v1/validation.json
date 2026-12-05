@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "historical_preservation": {
+    "passed": true,
+    "preexisting_files": 20398,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "consumed_inputs_unchanged": true,
+  "frozen_source_outputs_unchanged": true,
+  "new_model_specifications": 0,
+  "original_model_reproductions_for_covariance": 16,
+  "formal_equivalence_tests": 0,
+  "new_metric_extraction": false,
+  "matching_or_score_bins": false,
+  "source_registries_preserved_483": true,
+  "pointwise_support_uses_unique_people": true
+}

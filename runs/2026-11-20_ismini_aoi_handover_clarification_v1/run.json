@@ -1,0 +1,20 @@
+{
+  "study": "ismini",
+  "command": "aoi-handover-content-clarification",
+  "status": "complete",
+  "package_sha256": "69892a360995fa05d87bbccac645ab0d05cd01bcbb3457ca3a81cc784e06c15b",
+  "started_utc": "2026-11-20T13:04:30.037666+00:00",
+  "result": {
+    "source_unchanged": true,
+    "integrated_copy_byte_identical": true,
+    "embedded_images_copied": 2,
+    "new_metrics": 0
+  },
+  "completed_utc": "2026-11-20T13:04:30.052668+00:00",
+  "outputs": {
+    "handover_evidence.json": "8c0506bb826bd62cce105416f54e966c43da1920d0ace1327607d0668d7b569a",
+    "image1.png": "a0a01fc14b2973aa9f6cfe8fea977194dff1b7797def6bf36285007dc1ee2d4a",
+    "image2.png": "f55e7646c46b49053bfe8e5c837385428d978ac5be24a2b761e24c39b56f06d4",
+    "README.md": "765df88313805b0f06a32df519ce5dccfef4c324e0b34295a6c99f60ed6a027b"
+  }
+}

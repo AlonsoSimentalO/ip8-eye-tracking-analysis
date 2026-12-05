@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "historical_preservation": {
+    "passed": true,
+    "preexisting_files": 20398,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "consumed_inputs_unchanged": true,
+  "frozen_releases_unchanged": {
+    "runs/2026-11-15_ismini_rq1_phase4_v2": true,
+    "runs/2026-11-16_ismini_rq1_phase5_v1": true,
+    "runs/2026-11-16_ismini_rq1_phase5_v2_gates1_2": true
+  },
+  "generation_all_483_episodes_retained": true,
+  "generation_source_samples": 12984282,
+  "source_samples_not_quality_excluded": true,
+  "maximum_global_RMS_regression_error": 6.106226635438361e-16,
+  "maximum_bin_direct_crosscheck_error": 6.38378239159465e-16,
+  "exact_same_strict_flexible_deliverables": true,
+  "other_RQs_or_new_metric_families_started": false
+}

@@ -1,0 +1,12 @@
+{
+  "admission": {
+    "temporal_rms_change": true,
+    "mean_fixation_duration_ms": true
+  },
+  "event_agreement_by_condition": {
+    "A": 0.9999702703907957,
+    "B": 0.9999615359958972
+  },
+  "episodes": 236,
+  "recordings": 59
+}

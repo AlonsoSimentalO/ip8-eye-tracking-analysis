@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "declared_counts_all_match": true,
+  "finite_coordinates": true,
+  "strictly_increasing_times": true,
+  "new_interpolation": false,
+  "gaze_membership_computed": false,
+  "active_zero_area_frames": 0
+}

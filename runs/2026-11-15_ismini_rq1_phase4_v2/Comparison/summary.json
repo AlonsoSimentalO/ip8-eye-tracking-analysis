@@ -1,0 +1,258 @@
+{
+  "episode_membership": {
+    "neither": 170,
+    "flexible_only": 87,
+    "both": 226
+  },
+  "participant_membership": {
+    "flexible_only": 12,
+    "both": 67,
+    "neither": 2
+  },
+  "factorial_coverage": [
+    {
+      "age_group": "Younger",
+      "condition": "A",
+      "validity_processing": "Strict",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 59,
+      "eligible_people": 33
+    },
+    {
+      "age_group": "Younger",
+      "condition": "A",
+      "validity_processing": "Strict",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 72,
+      "eligible_people": 40
+    },
+    {
+      "age_group": "Younger",
+      "condition": "A",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 60,
+      "eligible_people": 33
+    },
+    {
+      "age_group": "Younger",
+      "condition": "A",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 74,
+      "eligible_people": 40
+    },
+    {
+      "age_group": "Younger",
+      "condition": "M",
+      "validity_processing": "Strict",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 24,
+      "eligible_people": 16
+    },
+    {
+      "age_group": "Younger",
+      "condition": "M",
+      "validity_processing": "Strict",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 41,
+      "eligible_people": 23
+    },
+    {
+      "age_group": "Younger",
+      "condition": "M",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 25,
+      "eligible_people": 17
+    },
+    {
+      "age_group": "Younger",
+      "condition": "M",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 41,
+      "eligible_people": 23
+    },
+    {
+      "age_group": "Younger",
+      "condition": "R",
+      "validity_processing": "Strict",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 12,
+      "eligible_people": 9
+    },
+    {
+      "age_group": "Younger",
+      "condition": "R",
+      "validity_processing": "Strict",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 24,
+      "eligible_people": 17
+    },
+    {
+      "age_group": "Younger",
+      "condition": "R",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 12,
+      "eligible_people": 9
+    },
+    {
+      "age_group": "Younger",
+      "condition": "R",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 25,
+      "eligible_people": 17
+    },
+    {
+      "age_group": "Older",
+      "condition": "A",
+      "validity_processing": "Strict",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 46,
+      "eligible_people": 28
+    },
+    {
+      "age_group": "Older",
+      "condition": "A",
+      "validity_processing": "Strict",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 59,
+      "eligible_people": 34
+    },
+    {
+      "age_group": "Older",
+      "condition": "A",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 48,
+      "eligible_people": 29
+    },
+    {
+      "age_group": "Older",
+      "condition": "A",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 62,
+      "eligible_people": 36
+    },
+    {
+      "age_group": "Older",
+      "condition": "M",
+      "validity_processing": "Strict",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 42,
+      "eligible_people": 24
+    },
+    {
+      "age_group": "Older",
+      "condition": "M",
+      "validity_processing": "Strict",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 55,
+      "eligible_people": 33
+    },
+    {
+      "age_group": "Older",
+      "condition": "M",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 44,
+      "eligible_people": 25
+    },
+    {
+      "age_group": "Older",
+      "condition": "M",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 57,
+      "eligible_people": 33
+    },
+    {
+      "age_group": "Older",
+      "condition": "R",
+      "validity_processing": "Strict",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 43,
+      "eligible_people": 26
+    },
+    {
+      "age_group": "Older",
+      "condition": "R",
+      "validity_processing": "Strict",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 54,
+      "eligible_people": 30
+    },
+    {
+      "age_group": "Older",
+      "condition": "R",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Strict",
+      "eligible_episodes": 43,
+      "eligible_people": 26
+    },
+    {
+      "age_group": "Older",
+      "condition": "R",
+      "validity_processing": "Flexible",
+      "threshold_policy": "Flexible",
+      "eligible_episodes": 54,
+      "eligible_people": 30
+    }
+  ],
+  "paired_difference_summary": [
+    {
+      "feature": "rms_spatial_dispersion",
+      "scope": "all_483",
+      "n": 483,
+      "minimum": 0.0,
+      "q25": 4.35541535185463e-05,
+      "median": 0.0002940883936183303,
+      "q75": 0.001966011537982121,
+      "maximum": 0.11125208027528638,
+      "mean": 0.003780865921431851,
+      "sample_sd": 0.011823020346731286
+    },
+    {
+      "feature": "rms_spatial_dispersion",
+      "scope": "common_eligible",
+      "n": 226,
+      "minimum": 0.0,
+      "q25": 2.2294498627971338e-05,
+      "median": 0.0001257119295654252,
+      "q75": 0.000543595996030842,
+      "maximum": 0.007919610385001385,
+      "mean": 0.0006105750702289793,
+      "sample_sd": 0.0012232590169722307
+    },
+    {
+      "feature": "normalized_grid_entropy",
+      "scope": "all_483",
+      "n": 483,
+      "minimum": 0.0,
+      "q25": 0.00014857717536936876,
+      "median": 0.0008305234197837352,
+      "q75": 0.005285717259213618,
+      "maximum": 0.36328740290078115,
+      "mean": 0.009778925204861877,
+      "sample_sd": 0.028515957093080514
+    },
+    {
+      "feature": "normalized_grid_entropy",
+      "scope": "common_eligible",
+      "n": 226,
+      "minimum": 0.0,
+      "q25": 7.77500833418765e-05,
+      "median": 0.0004046940723154979,
+      "q75": 0.0016055626125718314,
+      "maximum": 0.02854026387717623,
+      "mean": 0.0017899528489712742,
+      "sample_sd": 0.003681018123403358
+    }
+  ],
+  "mask_vs_threshold_effects_separated": true,
+  "no_causal_decomposition_claim": true
+}

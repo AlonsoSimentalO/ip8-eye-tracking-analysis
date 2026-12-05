@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "AOI": 0,
+    "AOIGroup": 0,
+    "MovingAoi": 2,
+    "MovingAoiGroup": 1,
+    "KeyFrame": 3
+  },
+  "aois": [
+    {
+      "MovingAoiId": "0c230ea3-adcb-4364-a833-10e403adff5a",
+      "Name": "Ellipse",
+      "MediaId": "8609dc71-a010-4a13-995f-3b0b189db718",
+      "MediaName": "P1A.avi",
+      "MediaType": 0,
+      "TestId": "5a85685d-b63c-4aa3-90fb-5aca69c26ddd",
+      "FileName": "a1b2159a-a1e8-49d8-a956-8838f239c18f.avi"
+    },
+    {
+      "MovingAoiId": "1bef8997-d27f-40e2-8842-2f3b5ecb36b2",
+      "Name": "Ellipse",
+      "MediaId": "3136ba0f-40d7-4785-8e56-c12d7509ffb7",
+      "MediaName": "https://www.surveymonkey.com/r/7J5XJ85 (CRC)",
+      "MediaType": 5,
+      "TestId": "5a85685d-b63c-4aa3-90fb-5aca69c26ddd",
+      "FileName": "664a09f6-f241-4087-be43-a19a71111327.png"
+    }
+  ],
+  "keyframes": [
+    {
+      "KeyFrameId": "4dd85767-7b50-4633-874f-ff82a33e17ae",
+      "MovingAoiId": "0c230ea3-adcb-4364-a833-10e403adff5a",
+      "PointInTime_raw": 0,
+      "IsCollectingData": 0,
+      "vertices": 32,
+      "xmin": 760.0,
+      "xmax": 839.0,
+      "ymin": 75.0,
+      "ymax": 173.0,
+      "geometry_sha256": "297f542ba369ad733101ff817bbc1992960baf6d6093d33c51cf01602c8ad961",
+      "time_unit_status": "raw stored integer; not independently established as keyframe API contract"
+    },
+    {
+      "KeyFrameId": "c9c05d30-5588-4937-a20d-1fd330503fc8",
+      "MovingAoiId": "0c230ea3-adcb-4364-a833-10e403adff5a",
+      "PointInTime_raw": 89715000,
+      "IsCollectingData": 1,
+      "vertices": 32,
+      "xmin": 760.0,
+      "xmax": 839.0,
+      "ymin": 75.0,
+      "ymax": 173.0,
+      "geometry_sha256": "297f542ba369ad733101ff817bbc1992960baf6d6093d33c51cf01602c8ad961",
+      "time_unit_status": "raw stored integer; not independently established as keyframe API contract"
+    },
+    {
+      "KeyFrameId": "fab83439-07e1-4ce7-b9f6-43030fca7816",
+      "MovingAoiId": "1bef8997-d27f-40e2-8842-2f3b5ecb36b2",
+      "PointInTime_raw": 0,
+      "IsCollectingData": 1,
+      "vertices": 32,
+      "xmin": 579.0,
+      "xmax": 713.0,
+      "ymin": 248.0,
+      "ymax": 330.0,
+      "geometry_sha256": "7f951b76b321d4d6edc4608e11bd225e8fd866cbf99a83edde1f0aebbf40a076",
+      "time_unit_status": "raw stored integer; not independently established as keyframe API contract"
+    }
+  ]
+}

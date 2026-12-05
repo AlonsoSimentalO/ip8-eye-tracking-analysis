@@ -1,0 +1,26 @@
+{
+  "study": "ismini+rebecca",
+  "command": "verify-gaze-metrics-stage-a",
+  "status": "complete",
+  "package_sha256": "6a9dfe85e6efd1012914f325f901221388ad2425032e439775d6e21bc7a993eb",
+  "started_utc": "2026-11-28T17:33:08.235413+00:00",
+  "result": {
+    "all_pupil_episode_and_bin_counts_reconciled": true,
+    "K_pair_and_bin_calculations_reproduced": true,
+    "figure_examples": {
+      "Ismini historical Excel pilot": "Part2_IS-R080",
+      "Rebecca centroid-based candidate": "RE-R036-I005"
+    },
+    "matched_comparisons": 4
+  },
+  "completed_utc": "2026-11-28T17:33:09.556278+00:00",
+  "outputs": {
+    "figures/01_example_k_temporal_profiles.pdf": "bac3963af23c088dc369b756eee343c7a99dd712fd131e54ec543f49c8602da5",
+    "figures/01_example_k_temporal_profiles.png": "6526e0687f737ae2ba0b0772ed71ac982e32be6d4c87a2d44f6c97c90fd382ab",
+    "figures/01_example_k_temporal_profiles.svg": "45650811c38df66fc26ab9f27411967d23dfd7c849c09c26029e36a69e838caf",
+    "matched_policy_differences.csv": "14518cc63352a0bf7741a578b25a265e91d491d3ec57012d3c3edeabb0ae768c",
+    "matched_policy_differences.parquet": "861271c2bf4700b10d24fc62ca2c22c84a1df64c989bf418f55fe12304341e8e",
+    "sources.json": "51dcfc934f64096960bafdd78fef9367bdf4b61d2dd28205fa09231889d93920",
+    "verification.json": "94c97ec52c3956f7daafa69788aa7b52971d87a39626d724706ab2e69418901c"
+  }
+}

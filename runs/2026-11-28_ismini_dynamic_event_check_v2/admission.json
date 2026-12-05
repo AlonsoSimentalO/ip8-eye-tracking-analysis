@@ -1,0 +1,12 @@
+{
+  "segments": 14,
+  "heldout_people": 5,
+  "dynamic_labels_reproduced": 28,
+  "remodnav_version": "1.1.2",
+  "warnings": {
+    "numpy_deprecation": 1467,
+    "other": 0
+  },
+  "advance_native_Ismini_amplitude_and_K": false,
+  "outcome_models_run": false
+}

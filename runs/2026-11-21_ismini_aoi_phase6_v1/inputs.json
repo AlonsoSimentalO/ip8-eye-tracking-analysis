@@ -1,0 +1,12 @@
+{
+  "runs/2026-11-21_ismini_aoi_phase6_measurement_v1/all_perturbations.parquet": {
+    "size": 878888,
+    "mtime_ns": 1795300228374335500,
+    "sha256": "5238432c38e8ea82377b0560bbb8101c7be81845ec467afb2f14207dc2356a84"
+  },
+  "runs/2026-11-20_ismini_rq2_performance_v1/Strict/episode_registry.parquet": {
+    "size": 125930,
+    "mtime_ns": 1795174975211509700,
+    "sha256": "87a6fdfae7e5137395bc02ff931dc28c95417acc62ee22b1bf527e8824307b40"
+  }
+}

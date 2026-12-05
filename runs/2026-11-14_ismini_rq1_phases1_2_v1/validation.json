@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "consumed_inputs_changed": [],
+  "historical_preservation": {
+    "passed": true,
+    "preexisting_files": 20397,
+    "changed": [],
+    "method": "All pre-existing paths checked by size and mtime; consumed inputs and archive also SHA-256 checked. Not a full rehash of every gaze file."
+  },
+  "supplied_score_strings_and_views_retained": true,
+  "score_views_agree": true,
+  "native_registry_and_footer_counts_agree": true,
+  "every_movie_interval_reconciled": true,
+  "missing_capture_is_null_not_zero_quality": true,
+  "parquet_roundtrips_passed": true,
+  "sample_payloads_read": false,
+  "no_features_models_or_exclusions": true
+}

@@ -1,0 +1,114 @@
+{
+  "version": "Strict",
+  "registered_episodes": 483,
+  "eligible_episodes": 226,
+  "eligible_people": 67,
+  "model_fits_requested": 10,
+  "models_estimated": 10,
+  "fallback_fits": 0,
+  "primary_model": "M3_quality",
+  "primary_coefficients": [
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Intercept",
+      "estimate": 310.70300690872716,
+      "standard_error": 14.940764799582285,
+      "lower_95": 281.4196460000621,
+      "upper_95": 339.98636781739225,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Older",
+      "estimate": -30.41448280277528,
+      "standard_error": 23.222037365727136,
+      "lower_95": -75.92883968724385,
+      "upper_95": 15.099874081693297,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Mixed",
+      "estimate": -13.300910703848288,
+      "standard_error": 6.130450157339612,
+      "lower_95": -25.316372221251836,
+      "upper_95": -1.2854491864447404,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Realistic",
+      "estimate": 11.245721189463579,
+      "standard_error": 6.591401733953308,
+      "lower_95": -1.6731888167197688,
+      "upper_95": 24.164631195646926,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Route_P2",
+      "estimate": -2.8672212486108255,
+      "standard_error": 4.921829637684289,
+      "lower_95": -12.513830076513855,
+      "upper_95": 6.779387579292205,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Part2",
+      "estimate": -0.47812735019288705,
+      "standard_error": 4.929464078676679,
+      "lower_95": -10.139699407483096,
+      "upper_95": 9.183444707097323,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "MRT_z",
+      "estimate": 13.953702624444231,
+      "standard_error": 9.533164477948379,
+      "lower_95": -4.730956411031178,
+      "upper_95": 32.63836165991964,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "VSM_z",
+      "estimate": 2.3602557433651645,
+      "standard_error": 10.99788248866005,
+      "lower_95": -19.195197840612273,
+      "upper_95": 23.915709327342604,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Support_between_10pp",
+      "estimate": -3.3988098474904196,
+      "standard_error": 17.045423937722905,
+      "lower_95": -36.80722686664422,
+      "upper_95": 30.009607171663383,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    },
+    {
+      "model": "M3_quality",
+      "feature": "mean_fixation_duration_ms",
+      "term": "Support_within_10pp",
+      "estimate": 26.07304023999502,
+      "standard_error": 8.771914684120498,
+      "lower_95": 8.880403383660799,
+      "upper_95": 43.26567709632924,
+      "estimator": "MixedLM_REML_random_intercept_Wald_normal"
+    }
+  ],
+  "maximum_fixed_variance_deletion_change_in_SE": 0.6565592626776977,
+  "high_VIF_rows": 0
+}

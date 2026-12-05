@@ -1,0 +1,29 @@
+{
+  "phases": "1-3 plus rendering transfer investigation; no Phase4",
+  "reference_recordings": 7,
+  "reference_gaze_samples": 190270,
+  "reference_object_screens": 119,
+  "reference_object_screens_passed": 115,
+  "reference_fixed_map_all_screens_pass": false,
+  "pilot_episodes": 11,
+  "pilot_people": 9,
+  "policies": {
+    "Strict": {
+      "window_object_rows": 374,
+      "dwell_005_flagged": 56,
+      "transition_020_flagged_windows": 22
+    },
+    "Flexible": {
+      "window_object_rows": 374,
+      "dwell_005_flagged": 56,
+      "transition_020_flagged_windows": 22
+    }
+  },
+  "rendering_pairs_investigated": 4,
+  "A_R_annotations_admitted": false,
+  "dwell_admission": "not admitted: reference gate incomplete/failed",
+  "transition_admission": "exploratory state descriptor only; no eye-movement/strategy claim or full-cohort admission",
+  "semantic_landmark_roles": "unresolved beyond original IDs; referenced chapter4 inaccessible",
+  "new_association_models": 0,
+  "full_cohort_conversion": false
+}

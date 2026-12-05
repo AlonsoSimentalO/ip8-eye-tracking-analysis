@@ -1,0 +1,15 @@
+{
+  "reference_type_codes": {
+    "0": "Unclassified",
+    "1": "Fixation",
+    "2": "Saccade",
+    "3": "Pursuit candidate only"
+  },
+  "geometry": "provisional native extension, numeric agreement independently checked against 14 reference segments",
+  "all_sample_metrics": "all aligned exported gaze rows; includes unavailable input",
+  "supported_reference_metrics": "supplemental diagnostic, not replacement acceptance rule",
+  "event_matching": "one-to-one temporal IoU >=0.5, cardinality then overlap",
+  "amplitude": "fixation-centroid angular displacement, not independent fast-saccade endpoint amplitude",
+  "temporal": "reference-only RMS pilot; population table contains support/continuity, not final metric values",
+  "aggregation": "detector table uses unweighted segment means; no inferential independence claim"
+}
