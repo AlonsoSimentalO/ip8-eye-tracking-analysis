@@ -13,6 +13,10 @@ storage. A clone supports review of the scientific evidence and code,
 and synthetic examples with the dependencies installed. Full replay
 requires the [authorized data handover](../data/README.md).
 
+The sealed protocol for the historical unfiltered event diagnostic remains
+in the original workspace. Complete integrity verification of that
+exploratory run requires its original protocol file.
+
 ## Replay from checkout artifacts
 
 The Ismini immediate-recall and Rebecca JRD participant-held-out
